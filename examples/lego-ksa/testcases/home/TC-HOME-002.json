@@ -1,0 +1,19 @@
+{
+  "id": "TC-HOME-002",
+  "title": "Page load within SLA",
+  "page": "home",
+  "feature": "page-load",
+  "priority": "p1",
+  "suites": [
+    "sanity",
+    "regression"
+  ],
+  "automation": "automated",
+  "spec": "examples/lego-ksa/tests/home/home.spec.ts",
+  "steps": [
+    "Open the home page",
+    "Read navigation timing"
+  ],
+  "expected": "DOMContentLoaded is below PAGE_LOAD_SLA_MS (default 5000 ms)",
+  "source": "manual-entry"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "TC-SMOKE-002",
+  "title": "Home page loads within SLA",
+  "page": "home",
+  "feature": "performance",
+  "priority": "p1",
+  "suites": [
+    "sanity",
+    "regression"
+  ],
+  "automation": "automated",
+  "spec": "tests/smoke/smoke.spec.ts",
+  "steps": [
+    "Open the home page",
+    "Read navigation timing"
+  ],
+  "expected": "DOMContentLoaded is below pageLoadSlaMs (default 5000 ms)",
+  "source": "manual-entry"
+}

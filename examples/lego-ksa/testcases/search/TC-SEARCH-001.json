@@ -1,0 +1,21 @@
+{
+  "id": "TC-SEARCH-001",
+  "title": "Search with full product name",
+  "page": "search",
+  "feature": "search",
+  "priority": "p0",
+  "suites": [
+    "sanity",
+    "smoke",
+    "regression"
+  ],
+  "automation": "automated",
+  "spec": "examples/lego-ksa/tests/search/search.spec.ts",
+  "steps": [
+    "Open the home page",
+    "Type \"Game Boy\" in the search box",
+    "Press Enter"
+  ],
+  "expected": "Results page heading shows the keyword and lists \"LEGO® Game Boy™\"",
+  "source": "manual-entry"
+}

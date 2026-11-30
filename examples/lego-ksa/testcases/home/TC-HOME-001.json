@@ -1,0 +1,19 @@
+{
+  "id": "TC-HOME-001",
+  "title": "Home page loads over HTTPS",
+  "page": "home",
+  "feature": "page-load",
+  "priority": "p0",
+  "suites": [
+    "sanity",
+    "smoke",
+    "regression"
+  ],
+  "automation": "automated",
+  "spec": "examples/lego-ksa/tests/home/home.spec.ts",
+  "steps": [
+    "Open the home page"
+  ],
+  "expected": "Page loads over HTTPS, logo and search box visible, title contains LEGO",
+  "source": "manual-entry"
+}

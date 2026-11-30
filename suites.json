@@ -1,0 +1,25 @@
+{
+  "$comment": "Named suites. `grep` is passed to `playwright test --grep`. The QA Forge extension edits this file when a user saves a suite.",
+  "suites": {
+    "sanity": {
+      "description": "Critical paths on every build",
+      "grep": "@sanity"
+    },
+    "smoke": {
+      "description": "Fast check that the site is up and core pages render",
+      "grep": "@smoke"
+    },
+    "regression": {
+      "description": "Everything automated",
+      "grep": "@regression"
+    },
+    "home-page": {
+      "description": "Example of a page-wise suite",
+      "grep": "@home"
+    },
+    "performance": {
+      "description": "Example of a feature-wise suite",
+      "grep": "@performance"
+    }
+  }
+}

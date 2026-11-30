@@ -1,0 +1,3 @@
+{
+  "$comment": "Project test data (search terms, coupons, store names…). Never put passwords or personal data here: use .env / CI secrets."
+}

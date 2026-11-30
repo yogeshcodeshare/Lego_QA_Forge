@@ -1,0 +1,19 @@
+{
+  "id": "TC-SEARCH-002",
+  "title": "Search with SKU",
+  "page": "search",
+  "feature": "search",
+  "priority": "p1",
+  "suites": [
+    "sanity",
+    "regression"
+  ],
+  "automation": "automated",
+  "spec": "examples/lego-ksa/tests/search/search.spec.ts",
+  "steps": [
+    "Open the home page",
+    "Search \"72046\""
+  ],
+  "expected": "Exact SKU redirects to the Game Boy product page (URL ends -72046, H1 shows the name)",
+  "source": "manual-entry"
+}

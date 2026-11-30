@@ -1,0 +1,18 @@
+{
+  "id": "TC-HOME-006",
+  "title": "No broken images above the fold",
+  "page": "home",
+  "feature": "images",
+  "priority": "p2",
+  "suites": [
+    "regression"
+  ],
+  "automation": "automated",
+  "spec": "examples/lego-ksa/tests/home/home.spec.ts",
+  "steps": [
+    "Open the home page",
+    "Wait for images to finish loading"
+  ],
+  "expected": "No visible above-the-fold image has naturalWidth 0",
+  "source": "manual-entry"
+}

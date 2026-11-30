@@ -1,0 +1,19 @@
+{
+  "id": "TC-HOME-004",
+  "title": "Product price shows SAR format",
+  "page": "home",
+  "feature": "price-format",
+  "priority": "p1",
+  "suites": [
+    "sanity",
+    "regression"
+  ],
+  "automation": "automated",
+  "spec": "examples/lego-ksa/tests/home/home.spec.ts",
+  "steps": [
+    "Open the home page",
+    "Read the first recommended product price"
+  ],
+  "expected": "Price matches \"SAR 1,234\" format",
+  "source": "manual-entry"
+}

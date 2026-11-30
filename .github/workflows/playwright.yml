@@ -1,0 +1,89 @@
+name: Playwright tests
+
+on:
+  # Button in GitHub (Actions tab) and the API the QA Forge extension calls.
+  workflow_dispatch:
+    inputs:
+      suite:
+        description: 'Suite name from suites.json (sanity, smoke, regression, …)'
+        required: true
+        default: 'sanity'
+      grep:
+        description: 'Optional raw grep, overrides suite (e.g. "@home|@search")'
+        required: false
+        default: ''
+      base_url:
+        description: 'Optional BASE_URL override (e.g. staging)'
+        required: false
+        default: ''
+  pull_request:
+  schedule:
+    - cron: '30 3 * * 1-5' # 09:00 IST, Mon–Fri: nightly sanity
+
+permissions:
+  contents: read
+
+concurrency:
+  group: playwright-${{ github.ref }}-${{ github.event.inputs.suite || 'auto' }}
+  cancel-in-progress: true
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm run verify
+
+  test:
+    needs: verify
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env:
+      CI: 'true'
+      # Empty → baseUrl from qa-forge.project.json
+      BASE_URL: ${{ github.event.inputs.base_url || vars.BASE_URL }}
+      TEST_USER_EMAIL: ${{ secrets.TEST_USER_EMAIL }}
+      TEST_USER_PASSWORD: ${{ secrets.TEST_USER_PASSWORD }}
+      GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npx playwright install --with-deps chromium
+
+      - name: Resolve grep
+        id: pick
+        shell: bash
+        run: |
+          RAW="${{ github.event.inputs.grep }}"
+          SUITE="${{ github.event.inputs.suite || 'sanity' }}"
+          if [ -n "$RAW" ]; then GREP="$RAW";
+          else GREP=$(node -e "const s=require('./suites.json').suites['$SUITE']; if(!s){console.error('Unknown suite $SUITE');process.exit(1)}; console.log(s.grep)"); fi
+          echo "grep=$GREP" >> "$GITHUB_OUTPUT"
+          echo "Running grep: $GREP"
+
+      - name: Run tests
+        run: npx playwright test --grep "${{ steps.pick.outputs.grep }}"
+
+      - name: Summarize
+        if: always()
+        run: npx tsx scripts/summarize-results.ts --ai || true
+
+      - name: Upload results
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: qa-forge-results
+          path: |
+            results/
+            playwright-report/
+          retention-days: 14

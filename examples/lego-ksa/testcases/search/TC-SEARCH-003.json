@@ -1,0 +1,18 @@
+{
+  "id": "TC-SEARCH-003",
+  "title": "No results shows a friendly message",
+  "page": "search",
+  "feature": "search",
+  "priority": "p2",
+  "suites": [
+    "regression"
+  ],
+  "automation": "automated",
+  "spec": "examples/lego-ksa/tests/search/search.spec.ts",
+  "steps": [
+    "Open the home page",
+    "Search a nonsense keyword"
+  ],
+  "expected": "\"We could not find anything\" message, zero product cards",
+  "source": "manual-entry"
+}

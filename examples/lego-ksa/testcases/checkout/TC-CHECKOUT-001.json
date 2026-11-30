@@ -1,0 +1,27 @@
+{
+  "id": "TC-CHECKOUT-001",
+  "title": "Click & Collect at Makkah Mall with mobile OTP",
+  "page": "checkout",
+  "feature": "click-and-collect",
+  "priority": "p0",
+  "suites": [
+    "sanity",
+    "regression"
+  ],
+  "automation": "manual",
+  "preconditions": [
+    "A product is in the cart",
+    "A test mobile number that receives OTP"
+  ],
+  "steps": [
+    "Go to checkout",
+    "Choose \"Click and collect\"",
+    "Select store \"LEGO - MAKKAH - MAKKAH MALL\" and click \"Select This Store\"",
+    "Click \"Continue\"",
+    "Enter mobile number and click \"Verify Mobile Number\"",
+    "Enter the OTP"
+  ],
+  "expected": "Mobile is verified and the payment step is shown",
+  "notes": "Manual until the dev team provides a fixed test OTP on staging. Then automate up to (not including) Place Order.",
+  "source": "extension-recording"
+}

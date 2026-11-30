@@ -1,0 +1,15 @@
+{
+  "$comment": "Project settings. The QA Forge extension fills this in when it creates a project repo from the template. Values in .env / CI override these.",
+  "templateVersion": "0.1.0",
+  "project": {
+    "name": "My Project",
+    "description": "",
+    "baseUrl": "https://example.com",
+    "homePath": "/",
+    "locale": "en-US",
+    "pageLoadSlaMs": 5000
+  },
+  "pages": [],
+  "features": [],
+  "createdBy": "qa-forge-template"
+}

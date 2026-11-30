@@ -1,0 +1,19 @@
+{
+  "id": "TC-HOME-003",
+  "title": "Banner CTA opens a target page",
+  "page": "home",
+  "feature": "banner",
+  "priority": "p1",
+  "suites": [
+    "sanity",
+    "regression"
+  ],
+  "automation": "automated",
+  "spec": "examples/lego-ksa/tests/home/home.spec.ts",
+  "steps": [
+    "Open the home page",
+    "Click \"Shop now\" on the hero banner"
+  ],
+  "expected": "A different page opens with a visible H1 heading",
+  "source": "manual-entry"
+}

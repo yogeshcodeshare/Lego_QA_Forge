@@ -1,0 +1,42 @@
+{
+  "name": "playwright-standard-template",
+  "version": "0.1.0",
+  "private": true,
+  "description": "QA Forge standard Playwright template: POM, tag-based suites, per-step screenshots, JSON results for the QA Forge extension.",
+  "license": "UNLICENSED",
+  "type": "commonjs",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:ui": "playwright test --ui",
+    "test:sanity": "playwright test --grep @sanity",
+    "test:smoke": "playwright test --grep @smoke",
+    "test:regression": "playwright test --grep @regression",
+    "suite": "tsx scripts/run-suite.ts",
+    "suites:list": "tsx scripts/run-suite.ts --list",
+    "testcases:validate": "tsx scripts/validate-testcases.ts",
+    "summary": "tsx scripts/summarize-results.ts",
+    "summary:ai": "tsx scripts/summarize-results.ts --ai",
+    "example:lego": "playwright test --config examples/lego-ksa/playwright.config.ts",
+    "report": "playwright show-report",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint .",
+    "lint:fix": "eslint . --fix",
+    "verify": "npm run typecheck && npm run lint && npm run testcases:validate"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.39.0",
+    "@playwright/test": "^1.57.0",
+    "@types/node": "^22.10.0",
+    "ajv": "^8.17.1",
+    "dotenv": "^16.4.7",
+    "eslint": "^9.39.0",
+    "eslint-plugin-playwright": "^2.2.0",
+    "tsx": "^4.19.2",
+    "typescript": "~5.7.2",
+    "typescript-eslint": "^8.18.0"
+  }
+}
