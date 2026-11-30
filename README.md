@@ -1,110 +1,47 @@
-# QA Forge: Standard Playwright Template
+# LEGO KSA: QA Forge test project
 
-The **standard template** for every QA Forge project.
+Playwright test suite for **https://lego.saudiblocks.com/saudi-en/** (LEGO Certified Store, Saudi Arabia).
 
-When a QA creates a project in the QA Forge Chrome extension, this repo is copied into a new **project repo** (e.g. `acme-shop-tests`). All of that project's test cases and Playwright tests then live in the project repo. This repo only holds the standard.
+Created from the QA Forge standard template: [QA_Forge_Std_Template](https://github.com/yogeshcodeshare/QA_Forge_Std_Template). Framework docs, the test-case standard and all commands are described there and in [TEMPLATE_USAGE.md](TEMPLATE_USAGE.md).
 
-**→ How to create a project from it and add test cases: [TEMPLATE_USAGE.md](TEMPLATE_USAGE.md)**
-
-**Stack:** Playwright · TypeScript · Page Object Model · tag-based suites · per-step screenshots · Playwright test agents (planner / generator / healer) · free AI failure notes (Groq / OpenRouter). **Cost: ₹0.**
-
----
-
-## Quick start (in a project repo)
+## Run
 
 ```bash
 npm ci
 npx playwright install chromium
-# set name / baseUrl / homePath in qa-forge.project.json (or BASE_URL in .env)
-npm test
+npm test                   # everything
+npm run test:sanity        # sanity suite
+npm run suite -- home-page # any suite from suites.json
+npm run report             # HTML report with step screenshots
 ```
 
-| Command | What it does |
-|---|---|
-| `npm test` | All tests in `tests/` |
-| `npm run test:sanity` / `test:smoke` / `test:regression` | Tag suites |
-| `npm run suite -- <name>` | Any suite from `suites.json` |
-| `npm run suites:list` | List suites |
-| `npm run test:headed` / `test:ui` | Watch the browser / interactive UI mode |
-| `npm run report` | HTML report (step screenshots; video and trace on failure) |
-| `npm run summary` / `summary:ai` | Pass/Fail table in `results/summary.json` + `.md` (`:ai` adds a likely-cause note per failure) |
-| `npm run verify` | Typecheck + lint + test-case ↔ spec link check |
-| `npm run example:lego` | Run the LEGO KSA reference example |
+Settings come from `qa-forge.project.json`. Override with `.env` (e.g. `BASE_URL` for staging).
 
-## Structure
+## Coverage
 
+| Page | Test cases | Automated | Manual |
+|---|---|---|---|
+| Home | TC-HOME-001 … 006 | 6 | – |
+| Search | TC-SEARCH-001 … 003 | 3 | – |
+| Checkout | TC-CHECKOUT-001 (Click & Collect + OTP) | – | 1 |
+| **Total** | **10** | **9** | **1** |
+
+Next pages to add, from the sanity checklist (~95 cases): PLP, PDP, Cart, Login/Registration, Wishlist, Checkout.
+
+## Known findings
+
+| Date | Finding | Test |
+|---|---|---|
+| 2026-11-30 | Arabic store serves `<html lang="en">`; should be `lang="ar"` (screen readers, SEO) | TC-HOME-005 (recorded as an annotation, doesn't fail the run) |
+
+## Behaviour notes
+- An exact SKU search (e.g. `72046`) redirects straight to the product page.
+- Cookie banner: tests choose **Accept Necessary Cookies**.
+- Click & Collect stays manual until a fixed test OTP is available on staging. Never place a real order on production.
+
+## Template updates
+```bash
+git fetch template
+git merge template/main
 ```
-├── qa-forge.project.json      project settings (filled by the extension)
-├── src/
-│   ├── config/env.ts          settings: .env / CI  →  qa-forge.project.json  →  defaults
-│   ├── pages/                 BasePage + generic HomePage (projects add their own)
-│   ├── fixtures/test-base.ts  `test` with page objects injected
-│   ├── utils/visualStep.ts    step + screenshot (Scribe-style evidence)
-│   ├── utils/logger.ts
-│   └── ai/llm.ts              free LLM gateway (Groq → OpenRouter fallback)
-├── tests/
-│   ├── smoke/smoke.spec.ts    2 generic starter tests (work on any site)
-│   └── seed.spec.ts           seed for the Playwright agents
-├── testcases/
-│   ├── testcase.schema.json   the test-case standard
-│   └── home/TC-SMOKE-00x.json
-├── suites.json                named suites → --grep expressions
-├── test-data/data.json
-├── specs/                     plans written by the Playwright planner agent
-├── scripts/                   run-suite · validate-testcases · summarize-results
-├── examples/lego-ksa/         full reference project (9 automated + 1 manual case)
-├── .claude/agents/            Playwright planner / generator / healer
-├── .mcp.json                  Playwright test MCP server for the agents
-├── CLAUDE.md                  rules for AI agents writing tests
-├── TEMPLATE_USAGE.md          how to create a project and add test cases
-└── .github/workflows/playwright.yml
-```
-
-## The test-case standard
-
-```jsonc
-// testcases/cart/TC-CART-001.json
-{ "id": "TC-CART-001", "title": "Add item to cart", "page": "cart", "feature": "add-to-cart",
-  "priority": "p0", "suites": ["sanity","regression"], "automation": "automated",
-  "spec": "tests/cart/cart.spec.ts", "steps": ["…"], "expected": "…" }
-```
-
-```ts
-// tests/cart/cart.spec.ts
-test('TC-CART-001 Add item to cart',
-  { tag: ['@sanity', '@regression', '@cart', '@add-to-cart', '@p0'] }, async ({ page, cartPage }) => {
-  await visualStep(page, 'Add first product', async () => { /* … */ });
-});
-```
-
-`npm run verify` (also in CI) fails if a case and its test drift apart: missing spec, missing id, or wrong tags.
-
-## Suites
-`suites.json` maps a name to a `--grep` expression:
-- page-wise: `@home`
-- feature-wise: `@performance`
-- any mix: `@cart|@checkout`
-
-The extension edits this file when a QA saves a suite.
-
-## GitHub Actions
-- **Actions → Playwright tests → Run workflow**: pick a suite (or a raw grep) and an optional `BASE_URL` (e.g. staging). The extension calls the same trigger.
-- Also runs on pull requests and every weekday at 09:00 IST (sanity).
-- Job summary = Pass/Fail table. Artifact `qa-forge-results` = `results/` + HTML report.
-- Optional secrets: `TEST_USER_EMAIL`, `TEST_USER_PASSWORD`, `GROQ_API_KEY`. Optional variable: `BASE_URL`.
-
-## Playwright test agents
-In Claude Code, from the project folder:
-1. "Use **playwright-test-planner** to plan tests for the cart page." It writes a plan to `specs/`.
-2. "Use **playwright-test-generator** to implement `specs/cart-plan.md`." It writes the tests.
-3. "Use **playwright-test-healer** to fix failing tests."
-
-They follow [CLAUDE.md](CLAUDE.md): fixtures import, TC id, tags, test-case JSON, visualStep.
-
-> `.mcp.json` launches the agent server through `cmd /c` (Windows). On macOS/Linux, change it to `"command": "npx", "args": ["playwright", "run-test-mcp-server"]`.
-
-## Rules
-- role/text locators in page objects
-- no `waitForTimeout`
-- no secrets in git
-- never place a real order on production
+(the `template` remote points to QA_Forge_Std_Template)

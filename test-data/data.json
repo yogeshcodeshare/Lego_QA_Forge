@@ -1,3 +1,11 @@
 {
-  "$comment": "Project test data (search terms, coupons, store names…). Never put passwords or personal data here: use .env / CI secrets."
+  "search": {
+    "byName": { "keyword": "Game Boy", "expectedProduct": "Game Boy" },
+    "bySku": { "sku": "72046", "expectedProduct": "Game Boy" },
+    "noResults": { "keyword": "zzqxnotaproduct" }
+  },
+  "clickAndCollect": {
+    "store": "LEGO - MAKKAH - MAKKAH MALL",
+    "mobile": "<test mobile number, set in .env or ask dev team>"
+  }
 }

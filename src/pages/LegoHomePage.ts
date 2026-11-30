@@ -1,5 +1,5 @@
 import { expect, type Locator, type Page } from '@playwright/test';
-import { HomePage } from '../../../src/pages/HomePage';
+import { HomePage } from './HomePage';
 
 /** LEGO-specific home page: extends the template's generic HomePage. */
 export class LegoHomePage extends HomePage {
@@ -34,10 +34,19 @@ export class LegoHomePage extends HomePage {
     await expect(this.searchBox).toBeVisible();
   }
 
+  /**
+   * Types the keyword and submits. The site's search script can load after the box is visible,
+   * so an early Enter is sometimes ignored. Retry the submit until the page actually navigates
+   * (to results, or straight to a product for an exact SKU).
+   */
   async search(keyword: string): Promise<void> {
     this.log.info(`search "${keyword}"`);
-    await this.searchBox.fill(keyword);
-    await this.searchBox.press('Enter');
+    const startUrl = this.page.url();
+    await expect(async () => {
+      await this.searchBox.fill(keyword);
+      await this.searchBox.press('Enter');
+      await expect(this.page).not.toHaveURL(startUrl, { timeout: 5_000 });
+    }).toPass({ timeout: 30_000 });
   }
 
   /** Price text of the first product card, e.g. "SAR 159". */

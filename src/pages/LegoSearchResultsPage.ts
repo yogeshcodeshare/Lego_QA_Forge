@@ -1,6 +1,6 @@
 import { expect, type Locator, type Page } from '@playwright/test';
-import { BasePage } from '../../../src/pages/BasePage';
-import { env } from '../../../src/config/env';
+import { BasePage } from './BasePage';
+import { env } from '../config/env';
 
 export class LegoSearchResultsPage extends BasePage {
   readonly path = `${env.pagePath}search/`;

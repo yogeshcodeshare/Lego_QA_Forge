@@ -1,6 +1,6 @@
-import { test, expect } from '../../fixtures';
-import { visualStep } from '../../../../src/utils/visualStep';
-import { env } from '../../../../src/config/env';
+import { test, expect } from '../../src/fixtures/test-base';
+import { visualStep } from '../../src/utils/visualStep';
+import { env } from '../../src/config/env';
 
 /*
  * Conventions (validated by `npm run testcases:validate`):

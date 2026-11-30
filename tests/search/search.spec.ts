@@ -1,6 +1,6 @@
-import { test, expect } from '../../fixtures';
-import { visualStep } from '../../../../src/utils/visualStep';
-import data from '../../data.json';
+import { test, expect } from '../../src/fixtures/test-base';
+import { visualStep } from '../../src/utils/visualStep';
+import data from '../../test-data/data.json';
 
 test.describe('Search', () => {
   test.beforeEach(async ({ homePage }) => {

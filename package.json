@@ -1,8 +1,8 @@
 {
-  "name": "playwright-standard-template",
+  "name": "lego-qa-forge",
   "version": "0.1.0",
   "private": true,
-  "description": "QA Forge standard Playwright template: POM, tag-based suites, per-step screenshots, JSON results for the QA Forge extension.",
+  "description": "LEGO KSA Playwright test project (QA Forge)",
   "license": "UNLICENSED",
   "type": "commonjs",
   "engines": {
@@ -20,7 +20,6 @@
     "testcases:validate": "tsx scripts/validate-testcases.ts",
     "summary": "tsx scripts/summarize-results.ts",
     "summary:ai": "tsx scripts/summarize-results.ts --ai",
-    "example:lego": "playwright test --config examples/lego-ksa/playwright.config.ts",
     "report": "playwright show-report",
     "typecheck": "tsc --noEmit",
     "lint": "eslint .",

@@ -1,8 +1,9 @@
 import { test as base, expect } from '@playwright/test';
-import { HomePage } from '../pages';
+import { LegoHomePage, LegoSearchResultsPage } from '../pages';
 
 type Pages = {
-  homePage: HomePage;
+  homePage: LegoHomePage;
+  searchPage: LegoSearchResultsPage;
 };
 
 /**
@@ -12,7 +13,10 @@ type Pages = {
  */
 export const test = base.extend<Pages>({
   homePage: async ({ page }, use) => {
-    await use(new HomePage(page));
+    await use(new LegoHomePage(page));
+  },
+  searchPage: async ({ page }, use) => {
+    await use(new LegoSearchResultsPage(page));
   },
 });
 

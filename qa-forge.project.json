@@ -2,14 +2,14 @@
   "$comment": "Project settings. The QA Forge extension fills this in when it creates a project repo from the template. Values in .env / CI override these.",
   "templateVersion": "0.1.0",
   "project": {
-    "name": "My Project",
-    "description": "",
-    "baseUrl": "https://example.com",
-    "homePath": "/",
+    "name": "LEGO KSA",
+    "description": "LEGO Certified Store, Saudi Arabia (English + Arabic storefronts)",
+    "baseUrl": "https://lego.saudiblocks.com",
+    "homePath": "/saudi-en/",
     "locale": "en-US",
     "pageLoadSlaMs": 5000
   },
-  "pages": [],
-  "features": [],
+  "pages": ["home", "search", "plp", "pdp", "cart", "checkout", "login", "wishlist"],
+  "features": ["page-load", "banner", "price-format", "language", "images", "search", "click-and-collect"],
   "createdBy": "qa-forge-template"
 }
