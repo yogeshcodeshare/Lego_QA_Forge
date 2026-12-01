@@ -128,7 +128,7 @@ Start: https://lego.saudiblocks.com/saudi-en/. Written by QA Forge from a record
 4. Press Enter
 5. Verify the page lands on the search results page for 'nonexistentproduct123'
 6. Verify the heading indicates search results for 'NONEXISTENTPRODUCT123'
-7. Verify '0 Product' is displayed, indicating no results
+7. Verify the empty-results message "We could not find anything for …" is displayed
 
 **Expected Results:**
 - The system should ideally display a clear 'No results found' message or similar validation. (As per Q2 answer, this functionality is not currently added and should be logged as a bug/enhancement). The current behavior should be documented.

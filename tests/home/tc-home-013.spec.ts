@@ -14,7 +14,7 @@ test.describe("search", () => {
 
     // 2. Click the search icon
     await visualStep(page, "Click the search icon", async () => {
-      await R.click(page, "Search icon at the right Upper side corner");
+      await R.click(page, "Enter Keyword or Item");
     });
 
     // 3. Type '40647' into the search input box

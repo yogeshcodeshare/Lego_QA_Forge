@@ -6,7 +6,10 @@ import { visualStep } from '../../src/utils/visualStep';
 import * as R from '../../src/rules/qa-forge-rules';
 
 test.describe("search", () => {
-  test("TC-HOME-008 Verify Autocomplete Behavior for Less Than 3 Characters (Bug)", { tag: ["@regression", "@home", "@search", "@p1"] }, async ({ page }) => {
+  test("TC-HOME-008 Verify Autocomplete Behavior for Less Than 3 Characters (Bug)", { tag: ["@regression", "@home", "@search", "@p1", "@known-bug"] }, async ({ page }) => {
+    // Known bug: today 1-2 characters + Enter opens a search results page. This test checks the EXPECTED behaviour,
+    // so it is marked as an expected failure; Playwright reports it as fixed ("unexpected pass") when the site is fixed.
+    test.fail(true, 'Known bug: searching 1-2 characters opens a results page');
     // 1. Open the home page
     await visualStep(page, "Open the home page", async () => {
       await R.open(page, "/saudi-en/");
@@ -14,7 +17,7 @@ test.describe("search", () => {
 
     // 2. Click the search icon
     await visualStep(page, "Click the search icon", async () => {
-      await R.click(page, "Search icon at the right Upper side corner");
+      await R.click(page, "Enter Keyword or Item");
     });
 
     // 3. Type 'bu' into the search input box
@@ -27,14 +30,9 @@ test.describe("search", () => {
       await R.press(page, "Enter");
     });
 
-    // 5. Verify the page lands on the search results page for 'bu' (Current Bug)
-    await visualStep(page, "Verify the page lands on the search results page for 'bu' (Current Bug)", async () => {
-      await R.landsOnPath(page, "/saudi-en/search/bu");
-    });
-
-    // 6. Verify the heading indicates search results for 'BU'
-    await visualStep(page, "Verify the heading indicates search results for 'BU'", async () => {
-      await R.headingContains(page, "SEARCH RESULTS FOR: 'BU'");
+    // 5. Nothing is searched: the page stays the home page (tester: "nothing should search with 1 or 2 characters")
+    await visualStep(page, "Nothing is searched: the page stays the home page", async () => {
+      await R.landsOnPath(page, "/saudi-en/");
     });
   });
 });
