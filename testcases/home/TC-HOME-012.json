@@ -1,0 +1,25 @@
+{
+  "id": "TC-HOME-012",
+  "title": "Verify Search by SKU (Item Number)",
+  "scenario": "The search feature should support searching by SKU, displaying relevant product suggestions.",
+  "description": "1. Navigate to the home page (https://lego.saudiblocks.com/saudi-en/).\n2. Click the search icon.\n3. Type '40647' (SKU for LEGO® Lotus Flowers) into the search input box.\n4. Verify that the autocomplete pop-up displays 'LEGO® Lotus Flowers' as a product suggestion.",
+  "page": "home",
+  "feature": "search",
+  "priority": "p0",
+  "suites": [
+    "sanity",
+    "regression"
+  ],
+  "automation": "automated",
+  "spec": "tests/home/tc-home-012.spec.ts",
+  "steps": [
+    "Open the home page.",
+    "Click the search icon.",
+    "Type '40647' into the search input.",
+    "Verify 'LEGO® Lotus Flowers' appears as a suggestion."
+  ],
+  "expected": "The autocomplete pop-up should display 'LEGO® Lotus Flowers' as a product suggestion when searching by its SKU '40647'.",
+  "source": "feature-recording",
+  "recording": "docs/features/search/2026-12-01-zrhgas/README.md",
+  "notes": "Proposed by AI from a feature recording and approved by the tester. Covers: R6. Plan: specs/search.plan.md scenario 1.6. Playwright code generated from the plan (rule-based)."
+}

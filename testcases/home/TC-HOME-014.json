@@ -1,0 +1,25 @@
+{
+  "id": "TC-HOME-014",
+  "title": "Verify Behavior for No Search Results (Bug/Enhancement)",
+  "scenario": "Searching for a non-existent keyword or SKU should ideally show a 'No results found' validation message. Current behavior needs to be verified.",
+  "description": "1. Navigate to the home page (https://lego.saudiblocks.com/saudi-en/).\n2. Click the search icon.\n3. Type a keyword or SKU that is known to not exist (e.g., 'nonexistentproduct123') into the search input box.\n4. Press Enter.\n5. Observe the page behavior and content.",
+  "page": "home",
+  "feature": "search",
+  "priority": "p2",
+  "suites": [
+    "regression"
+  ],
+  "automation": "automated",
+  "spec": "tests/home/tc-home-014.spec.ts",
+  "steps": [
+    "Open the home page.",
+    "Click the search icon.",
+    "Type 'nonexistentproduct123' into the search input.",
+    "Press Enter.",
+    "Verify the page content for no results."
+  ],
+  "expected": "The system should ideally display a clear 'No results found' message or similar validation. (As per Q2 answer, this functionality is not currently added and should be logged as a bug/enhancement). The current behavior should be documented.",
+  "source": "feature-recording",
+  "recording": "docs/features/search/2026-12-01-zrhgas/README.md",
+  "notes": "Proposed by AI from a feature recording and approved by the tester. Covers: -. Plan: specs/search.plan.md scenario 1.8. Playwright code generated from the plan (rule-based)."
+}

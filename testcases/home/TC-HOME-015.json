@@ -1,0 +1,25 @@
+{
+  "id": "TC-HOME-015",
+  "title": "Verify Behavior for Empty Search Input and Enter Press",
+  "scenario": "Pressing Enter with an empty search input box should not perform a search or navigate away from the current page.",
+  "description": "1. Navigate to the home page (https://lego.saudiblocks.com/saudi-en/).\n2. Click the search icon.\n3. Ensure the search input box is empty.\n4. Press Enter.\n5. Observe the page behavior.",
+  "page": "home",
+  "feature": "search",
+  "priority": "p1",
+  "suites": [
+    "regression"
+  ],
+  "automation": "automated",
+  "spec": "tests/home/tc-home-015.spec.ts",
+  "steps": [
+    "Open the home page.",
+    "Click the search icon.",
+    "Ensure the search input is empty.",
+    "Press Enter.",
+    "Verify the page remains on the home page and no search is performed."
+  ],
+  "expected": "The page should remain on the home page with the search input open, and no search operation should be performed. The page might refresh but should not navigate to a search results page.",
+  "source": "feature-recording",
+  "recording": "docs/features/search/2026-12-01-zrhgas/README.md",
+  "notes": "Proposed by AI from a feature recording and approved by the tester. Covers: -. Plan: specs/search.plan.md scenario 1.9. Playwright code generated from the plan (rule-based)."
+}

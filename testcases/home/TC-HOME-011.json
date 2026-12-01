@@ -1,0 +1,26 @@
+{
+  "id": "TC-HOME-011",
+  "title": "Verify Clear Field Functionality",
+  "scenario": "The search input box should contain a 'Clear Field' (cross) icon, and clicking it should clear the input field.",
+  "description": "1. Navigate to the home page (https://lego.saudiblocks.com/saudi-en/).\n2. Click the search icon.\n3. Type 'bumblebee' into the search input box.\n4. Locate the 'Clear Field' (cross) icon within the search input.\n5. Click the 'Clear Field' icon.\n6. Verify that the search input box is now empty.",
+  "page": "home",
+  "feature": "search",
+  "priority": "p0",
+  "suites": [
+    "sanity",
+    "regression"
+  ],
+  "automation": "automated",
+  "spec": "tests/home/tc-home-011.spec.ts",
+  "steps": [
+    "Open the home page.",
+    "Click the search icon.",
+    "Type 'bumblebee' into the search input.",
+    "Click the 'Clear Field' icon.",
+    "Verify the input field is empty."
+  ],
+  "expected": "The search input field should be cleared after clicking the 'Clear Field' icon.",
+  "source": "feature-recording",
+  "recording": "docs/features/search/2026-12-01-zrhgas/README.md",
+  "notes": "Proposed by AI from a feature recording and approved by the tester. Covers: R5. Plan: specs/search.plan.md scenario 1.5. Playwright code generated from the plan (rule-based)."
+}

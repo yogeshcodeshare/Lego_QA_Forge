@@ -1,0 +1,26 @@
+{
+  "id": "TC-HOME-013",
+  "title": "Verify Navigation to Product Detail Page from Autocomplete",
+  "scenario": "Clicking a product suggestion in the autocomplete pop-up should navigate the user to that product's Product Detail Page (PDP).",
+  "description": "1. Navigate to the home page (https://lego.saudiblocks.com/saudi-en/).\n2. Click the search icon.\n3. Type '40647' into the search input box.\n4. Click on the 'LEGO® Lotus Flowers' product suggestion in the autocomplete pop-up.\n5. Verify that the user lands on the Product Detail Page for 'LEGO® Lotus Flowers'.",
+  "page": "home",
+  "feature": "search",
+  "priority": "p0",
+  "suites": [
+    "sanity",
+    "regression"
+  ],
+  "automation": "automated",
+  "spec": "tests/home/tc-home-013.spec.ts",
+  "steps": [
+    "Open the home page.",
+    "Click the search icon.",
+    "Type '40647' into the search input.",
+    "Click 'LEGO® Lotus Flowers' suggestion.",
+    "Verify landing on the 'LEGO® Lotus Flowers' PDP."
+  ],
+  "expected": "The user should be navigated to the Product Detail Page for 'LEGO® Lotus Flowers' (URL: /saudi-en/lotus-flowers-40647).",
+  "source": "feature-recording",
+  "recording": "docs/features/search/2026-12-01-zrhgas/README.md",
+  "notes": "Proposed by AI from a feature recording and approved by the tester. Covers: R7. Plan: specs/search.plan.md scenario 1.7. Playwright code generated from the plan (rule-based)."
+}

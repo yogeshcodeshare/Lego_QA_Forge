@@ -1,0 +1,26 @@
+{
+  "id": "TC-HOME-008",
+  "title": "Verify Autocomplete Behavior for Less Than 3 Characters (Bug)",
+  "scenario": "Typing less than 3 characters into the search box should not display autocomplete suggestions. Pressing Enter should not perform a search or navigate to a search results page, as per expected behavior. Current behavior is a bug.",
+  "description": "1. Navigate to the home page (https://lego.saudiblocks.com/saudi-en/).\n2. Click the search icon.\n3. Type 'bu' into the search input box.\n4. Press Enter.\n5. Observe the page behavior.",
+  "page": "home",
+  "feature": "search",
+  "priority": "p1",
+  "suites": [
+    "regression"
+  ],
+  "automation": "automated",
+  "spec": "tests/home/tc-home-008.spec.ts",
+  "steps": [
+    "Open the home page.",
+    "Click the search icon.",
+    "Type 'bu' into the search input.",
+    "Press Enter.",
+    "Verify no autocomplete suggestions appear.",
+    "Verify the page does not navigate to a search results page."
+  ],
+  "expected": "No autocomplete suggestions should appear below the search bar. Pressing Enter should not trigger a search or navigate to a search results page. (Current behavior: Navigates to a search results page for 'BU' with 1597 products, which is a bug as per Q1 answer).",
+  "source": "feature-recording",
+  "recording": "docs/features/search/2026-12-01-zrhgas/README.md",
+  "notes": "Proposed by AI from a feature recording and approved by the tester. Covers: R3. Plan: specs/search.plan.md scenario 1.2. Playwright code generated from the plan (rule-based)."
+}

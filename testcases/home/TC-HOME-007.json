@@ -1,0 +1,25 @@
+{
+  "id": "TC-HOME-007",
+  "title": "Verify Search Icon and Input Box Appearance",
+  "scenario": "Clicking the search icon on the home page should reveal the search input box with the correct placeholder text.",
+  "description": "1. Navigate to the home page (https://lego.saudiblocks.com/saudi-en/).\n2. Locate and click the search icon in the upper right corner.\n3. Verify that a search input box appears.\n4. Verify that the placeholder text inside the input box is 'Enter Keyword or Item'.",
+  "page": "home",
+  "feature": "search",
+  "priority": "p0",
+  "suites": [
+    "sanity",
+    "regression"
+  ],
+  "automation": "automated",
+  "spec": "tests/home/tc-home-007.spec.ts",
+  "steps": [
+    "Open the home page.",
+    "Click the search icon.",
+    "Verify search input box is visible.",
+    "Verify placeholder text is 'Enter Keyword or Item'."
+  ],
+  "expected": "A search input box should appear, and its placeholder text should be 'Enter Keyword or Item'.",
+  "source": "feature-recording",
+  "recording": "docs/features/search/2026-12-01-zrhgas/README.md",
+  "notes": "Proposed by AI from a feature recording and approved by the tester. Covers: R1, R2. Plan: specs/search.plan.md scenario 1.1. Playwright code generated from the plan (rule-based)."
+}
