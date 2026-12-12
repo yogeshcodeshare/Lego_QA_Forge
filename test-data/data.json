@@ -2,7 +2,8 @@
   "search": {
     "byName": { "keyword": "Game Boy", "expectedProduct": "Game Boy" },
     "bySku": { "sku": "72046", "expectedProduct": "Game Boy" },
-    "noResults": { "keyword": "zzqxnotaproduct" }
+    "noResults": { "keyword": "zzqxnotaproduct" },
+    "suggestions": { "spellings": ["Game Boy", "Game boy", "GAME BOY", "game boy"], "expectedProduct": "Game Boy" }
   },
   "clickAndCollect": {
     "store": "LEGO - MAKKAH - MAKKAH MALL",

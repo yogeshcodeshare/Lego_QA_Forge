@@ -1,0 +1,19 @@
+{
+  "id": "TC-SEARCH-004",
+  "title": "Search suggestions ignore upper and lower case",
+  "page": "search",
+  "feature": "search",
+  "priority": "p1",
+  "suites": [
+    "regression"
+  ],
+  "automation": "automated",
+  "spec": "tests/search/search.spec.ts",
+  "steps": [
+    "Open the home page",
+    "Type \"Game Boy\" in the search box, key by key (do not press Enter)",
+    "Repeat with \"Game boy\", \"GAME BOY\" and \"game boy\""
+  ],
+  "expected": "For every spelling the suggestion box lists \"LEGO® Game Boy™\"",
+  "source": "manual-entry"
+}

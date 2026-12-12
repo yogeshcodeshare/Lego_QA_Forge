@@ -30,6 +30,19 @@ test.describe('Search', () => {
     });
   });
 
+  // Finding F2 (2026-12-10): suggestions showed the product only for some spellings. Re-checked 2026-12-13: all
+  // spellings work; this test keeps it that way.
+  test('TC-SEARCH-004 Search suggestions ignore upper and lower case', { tag: ['@regression', '@search', '@p1'] }, async ({ page, homePage }) => {
+    const { spellings, expectedProduct } = data.search.suggestions;
+    for (const [i, spelling] of spellings.entries()) {
+      if (i > 0) await homePage.open(); // a fresh page: the popup keeps the last results otherwise
+      await visualStep(page, `Type "${spelling}": suggestions list ${expectedProduct}`, async () => {
+        await homePage.typeForSuggestions(spelling);
+        await expect(homePage.suggestedProduct(new RegExp(expectedProduct, 'i')).first()).toBeVisible({ timeout: 15_000 });
+      });
+    }
+  });
+
   test('TC-SEARCH-003 No results shows a friendly message', { tag: ['@regression', '@search', '@p2'] }, async ({ page, homePage, searchPage }) => {
     const { keyword } = data.search.noResults;
     await visualStep(page, `Search "${keyword}"`, async () => {

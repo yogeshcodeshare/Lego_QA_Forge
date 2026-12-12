@@ -14,6 +14,8 @@ export class LegoHomePage extends HomePage {
   readonly heroShopNow: Locator;
   readonly mainHeading: Locator;
   readonly productCards: Locator;
+  /** The search box's suggestion popup (products + "Search for"). It has no ARIA role, hence the class. */
+  readonly suggestions: Locator;
 
   constructor(page: Page) {
     super(page);
@@ -26,6 +28,7 @@ export class LegoHomePage extends HomePage {
     this.languageSwitch = this.header.getByRole('link', { name: 'العربية' });
     this.heroShopNow = page.getByRole('main').getByRole('link', { name: /shop now/i }).first();
     this.mainHeading = page.getByRole('heading', { level: 1 });
+    this.suggestions = this.header.locator('.amsearch-result-section');
     this.productCards = page.getByRole('main').getByRole('listitem').filter({ has: page.getByRole('button', { name: /add to cart/i }) });
   }
 
@@ -47,6 +50,19 @@ export class LegoHomePage extends HomePage {
       await this.searchBox.press('Enter');
       await expect(this.page).not.toHaveURL(startUrl, { timeout: 5_000 });
     }).toPass({ timeout: 30_000 });
+  }
+
+  /** Type like a person (key by key), so the suggestion popup opens; does not submit. */
+  async typeForSuggestions(keyword: string): Promise<void> {
+    this.log.info(`type "${keyword}" for suggestions`);
+    // focus, not click: promotion pop-ups (e.g. a prize wheel) can cover the header and catch the click.
+    await this.searchBox.focus();
+    await this.searchBox.pressSequentially(keyword, { delay: 80 });
+  }
+
+  /** A product link in the suggestion popup. */
+  suggestedProduct(name: RegExp): Locator {
+    return this.suggestions.getByRole('link', { name });
   }
 
   /** Price text of the first product card, e.g. "SAR 159". */
