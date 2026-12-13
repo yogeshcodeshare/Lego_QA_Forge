@@ -7,9 +7,27 @@
     "baseUrl": "https://lego.saudiblocks.com",
     "homePath": "/saudi-en/",
     "locale": "en-US",
-    "pageLoadSlaMs": 5000
+    "pageLoadSlaMs": 5000,
+    "loginPath": "/saudi-en/customer/account/login/"
   },
-  "pages": ["home", "search", "plp", "pdp", "cart", "checkout", "login", "wishlist"],
-  "features": ["page-load", "banner", "price-format", "language", "images", "search", "click-and-collect"],
+  "pages": [
+    "home",
+    "search",
+    "plp",
+    "pdp",
+    "cart",
+    "checkout",
+    "login",
+    "wishlist"
+  ],
+  "features": [
+    "page-load",
+    "banner",
+    "price-format",
+    "language",
+    "images",
+    "search",
+    "click-and-collect"
+  ],
   "createdBy": "qa-forge-template"
 }
