@@ -29,5 +29,24 @@
     "search",
     "click-and-collect"
   ],
-  "createdBy": "qa-forge-template"
+  "createdBy": "qa-forge-template",
+  "environments": [
+    {
+      "name": "production",
+      "baseUrl": "https://lego.saudiblocks.com",
+      "production": true
+    },
+    {
+      "name": "qa",
+      "baseUrl": "https://elegoqa.me-retail.com",
+      "production": false,
+      "note": "LEGO QA site (not live): payment / destructive tests allowed"
+    },
+    {
+      "name": "dev",
+      "baseUrl": "https://elegodv.me-retail.com",
+      "production": false,
+      "note": "LEGO DEV site (not live): payment / destructive tests allowed"
+    }
+  ]
 }
