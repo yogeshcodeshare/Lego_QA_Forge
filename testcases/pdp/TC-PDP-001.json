@@ -1,0 +1,27 @@
+{
+  "id": "TC-PDP-001",
+  "title": "Recently Viewed Section Displays Previously Opened Products",
+  "scenario": "Verify that when a user opens products from different navigation paths, those products appear in the recently viewed section on product detail pages.",
+  "description": "Navigate to the home page, open a product (Doctor Doom Bust), navigate through categories/recommendations to open other products, and verify they are listed correctly under the recently viewed section.",
+  "page": "pdp",
+  "feature": "recently-view-recommended",
+  "priority": "p0",
+  "suites": [
+    "smoke",
+    "regression"
+  ],
+  "automation": "automated",
+  "spec": "tests/pdp/tc-pdp-001.spec.ts",
+  "steps": [
+    "Open /saudi-en/",
+    "go to Recommended Products section or any other section and ",
+    "Click on any item",
+    "Scroll down to verify the recently viewed section displays the opened item",
+    "Navigate to other product pages via categories or home page",
+    "Verify all recently opened items appear correctly in the recently viewed section"
+  ],
+  "expected": "The recently viewed section displays the products previously opened by the user in the correct sequence.",
+  "source": "feature-recording",
+  "recording": "docs/features/recently-view-recommended/2026-12-15-6fo836/README.md",
+  "notes": "Proposed by AI from a feature recording and approved by the tester. Covers: R1, R2. Plan: specs/recently-view-recommended.plan.md scenario 1.1. Playwright code generated from the plan (rule-based)."
+}

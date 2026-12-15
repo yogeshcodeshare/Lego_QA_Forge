@@ -1,0 +1,25 @@
+{
+  "id": "TC-PDP-002",
+  "title": "Recently Viewed Section Deduplicates Repeated Product Views",
+  "scenario": "Verify that opening the same product multiple times does not create duplicate entries in the recently viewed section.",
+  "description": "Open a product page, navigate away, reopen the exact same product page, and check the recently viewed section to ensure the item appears only once.",
+  "page": "pdp",
+  "feature": "recently-view-recommended",
+  "priority": "p1",
+  "suites": [
+    "regression"
+  ],
+  "automation": "automated",
+  "spec": "tests/pdp/tc-pdp-002.spec.ts",
+  "steps": [
+    "Open /saudi-en/",
+    "Click lon any item ",
+    "Click link 'store logo' to return home",
+    "Click on the same item which open previously from home page",
+    "Scroll down to the recently viewed section and verify the item appears only once"
+  ],
+  "expected": "The recently viewed section contains no duplicate entries for the same product.",
+  "source": "feature-recording",
+  "recording": "docs/features/recently-view-recommended/2026-12-15-6fo836/README.md",
+  "notes": "Proposed by AI from a feature recording and approved by the tester. Covers: R1. Plan: specs/recently-view-recommended.plan.md scenario 1.2. Playwright code generated from the plan (rule-based)."
+}

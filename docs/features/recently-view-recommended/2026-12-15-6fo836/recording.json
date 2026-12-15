@@ -1,0 +1,2708 @@
+{
+  "feature": "recently-view-recommended",
+  "page": "pdp",
+  "startUrl": "https://lego.saudiblocks.com/saudi-en/",
+  "recordedAt": "2026-12-15T09:00:12.570Z",
+  "steps": [
+    {
+      "idx": 1,
+      "type": "navigate",
+      "text": "Open /saudi-en/",
+      "url": "https://lego.saudiblocks.com/saudi-en/",
+      "note": "So this is a home page Right and you can go to any of the product detail Page by clicking on",
+      "screenshot": "screenshots/01.jpg"
+    },
+    {
+      "idx": 2,
+      "type": "click",
+      "text": "Click link \"Doctor Doom Bust\"",
+      "url": "https://lego.saudiblocks.com/saudi-en/",
+      "note": "Item okay just I'm clicking on one item",
+      "context": {
+        "text": "New Doctor Doom Bust SAR 229 Add to Cart ADD TO WISH LIST",
+        "images": [
+          {
+            "alt": "Doctor Doom Bust",
+            "file": "76345_p1.jpg"
+          }
+        ]
+      },
+      "screenshot": "screenshots/02.jpg"
+    },
+    {
+      "idx": 3,
+      "type": "landed",
+      "text": "Lands on product page \"Doctor Doom Bust\"",
+      "url": "https://lego.saudiblocks.com/saudi-en/doctor-doom-bust-76345",
+      "note": "It will landed on a product detail page okay so you just move to the down page",
+      "screenshot": "screenshots/03.jpg"
+    },
+    {
+      "idx": 4,
+      "type": "click",
+      "text": "Click \"Explore this set\"",
+      "url": "https://lego.saudiblocks.com/saudi-en/doctor-doom-bust-76345",
+      "note": "Okay so after you move to downward page here it is showing a recently view section Under this recently view check section Uh whatever the item we open May user open that it is showing And below it is showing recommended for you okay it is Auto generated item Uh by the system Are showing correct so We have to only check The recent view item are showing correctly or not by opening three four different items",
+      "context": {
+        "text": "Explore this set Collectible Doctor Doom building set for adults The bust and minifigure reflect the iconic character’s appearance in Marvel Studios’ Avengers: Doomsday (released December 2026). Authentically detailed display piece Drum-lac",
+        "images": [
+          {
+            "alt": "Collectible Doctor Doom building set for adults",
+            "file": "Lego-<phone>-c223dfbc-79f7-4a33-957e-b47f0045db74.jpg"
+          },
+          {
+            "alt": "Authentically detailed display piece",
+            "file": "Lego-<phone>-78c794cf-1cf5-470b-9bfd-b47f0045e298.jpg"
+          },
+          {
+            "alt": "Repositionable head and jaw",
+            "file": "Lego-<phone>-5ce6c44c-6508-45e9-b3b5-b47f0045cc59.jpg"
+          },
+          {
+            "alt": "Accompanying minifigure",
+            "file": "Lego-<phone>-5fe0c0dc-29b7-46fd-a2e3-b47f0045e989.jpg"
+          }
+        ]
+      },
+      "screenshot": "screenshots/04.jpg"
+    },
+    {
+      "idx": 5,
+      "type": "click",
+      "text": "Click link \"New\"",
+      "url": "https://lego.saudiblocks.com/saudi-en/doctor-doom-bust-76345",
+      "context": {
+        "text": "SHOP BY EXCLUSIVE NEW Wishlist 20 items 3 3items",
+        "images": [
+          {
+            "alt": "LEGO KSA",
+            "file": "LEGOKSA_LOGO.png"
+          },
+          {
+            "alt": "النمر ديربي والطائر سوزي",
+            "file": "72537_p1.jpg"
+          },
+          {
+            "alt": "جواز سفر ليجو",
+            "file": "hb-passport-mobile.jpg"
+          },
+          {
+            "alt": "سيد الخواتم: ميناس تيريث",
+            "file": "11377_p1.jpg"
+          }
+        ]
+      },
+      "screenshot": "screenshots/05.jpg"
+    },
+    {
+      "idx": 6,
+      "type": "landed",
+      "text": "Lands on category page \"NEW\"",
+      "url": "https://lego.saudiblocks.com/saudi-en/new",
+      "screenshot": "screenshots/06.jpg"
+    },
+    {
+      "idx": 7,
+      "type": "click",
+      "text": "Click link \"store logo\"",
+      "url": "https://lego.saudiblocks.com/saudi-en/downton-abbey-21373",
+      "context": {
+        "text": "",
+        "images": [
+          {
+            "alt": "LEGO KSA",
+            "file": "LEGOKSA_LOGO.png"
+          }
+        ]
+      },
+      "screenshot": "screenshots/07.jpg"
+    },
+    {
+      "idx": 8,
+      "type": "landed",
+      "text": "Lands on home page \"LEGO® KSA CERTIFIED STORE\"",
+      "url": "https://lego.saudiblocks.com/saudi-en/",
+      "screenshot": "screenshots/08.jpg"
+    },
+    {
+      "idx": 9,
+      "type": "click",
+      "text": "Click link \"LEGO® Dragonborn Paladin Key Chain\"",
+      "url": "https://lego.saudiblocks.com/saudi-en/",
+      "context": {
+        "text": "LEGO® Dragonborn Paladin Key Chain SAR 29 Add to Cart ADD TO WISH LIST",
+        "images": [
+          {
+            "alt": "LEGO® Dragonborn Paladin Key Chain",
+            "file": "854331_p1.jpg"
+          }
+        ]
+      },
+      "screenshot": "screenshots/09.jpg"
+    },
+    {
+      "idx": 10,
+      "type": "landed",
+      "text": "Lands on product page \"LEGO® Dragonborn Paladin Key Chain\"",
+      "url": "https://lego.saudiblocks.com/saudi-en/dragonborn-paladin-key-chain-854331",
+      "screenshot": "screenshots/10.jpg"
+    },
+    {
+      "idx": 11,
+      "type": "click",
+      "text": "Click element div.product-items.widget-product-grid > div.product-item.-amrelated-clicked:nth-of-type(3) > div.product-item-info > a.product-item-photo.product-carousel-click",
+      "url": "https://lego.saudiblocks.com/saudi-en/dragonborn-paladin-key-chain-854331",
+      "context": {
+        "text": "LEGO® Ferrari SF90 XX Stradale Sports Car 77254 SAR 129 Add to Cart ADD TO WISH LIST",
+        "images": [
+          {
+            "alt": "LEGO® Ferrari SF90 XX Stradale Sports Car",
+            "file": "77254_P1.jpg"
+          }
+        ]
+      },
+      "screenshot": "screenshots/11.jpg"
+    },
+    {
+      "idx": 12,
+      "type": "landed",
+      "text": "Lands on product page \"LEGO® Ferrari SF90 XX Stradale Sports Car\"",
+      "url": "https://lego.saudiblocks.com/saudi-en/ferrari-sf90-xx-stradale-sports-car-77254",
+      "screenshot": "screenshots/12.jpg"
+    },
+    {
+      "idx": 13,
+      "type": "click",
+      "text": "Click element div.menu-container.horizontal-menu > div.menu.horizontal > ul.md-top-menu-items > li.showonclick.dropdown:nth-of-type(1)",
+      "url": "https://lego.saudiblocks.com/saudi-en/ferrari-sf90-xx-stradale-sports-car-77254",
+      "context": {
+        "text": "SHOP BY Themes Interests Age Price LEGO® Merchandise Occasions Hard to find Retiring Soon Coming soon EXCLUSIVE NEW",
+        "images": []
+      },
+      "screenshot": "screenshots/13.jpg"
+    },
+    {
+      "idx": 14,
+      "type": "click",
+      "text": "Click link \"Interests\"",
+      "url": "https://lego.saudiblocks.com/saudi-en/ferrari-sf90-xx-stradale-sports-car-77254",
+      "context": {
+        "text": "Themes Interests Age Price LEGO® Merchandise Occasions Hard to find Retiring Soon Coming soon",
+        "images": []
+      },
+      "screenshot": "screenshots/14.jpg"
+    },
+    {
+      "idx": 15,
+      "type": "click",
+      "text": "Click link \"Adults Welcome\"",
+      "url": "https://lego.saudiblocks.com/saudi-en/ferrari-sf90-xx-stradale-sports-car-77254",
+      "context": {
+        "text": "Accessories Adults Welcome Animals Big toys Buildings Cars Dragons Fantasy Formula 1® Gaming Home décor Learn to build Nature toys Ninjas Preschool Princesses Real Life Heroes Small sets Space Sports STEM Trains Seasonal Vehicles",
+        "images": []
+      },
+      "screenshot": "screenshots/15.jpg"
+    },
+    {
+      "idx": 16,
+      "type": "landed",
+      "text": "Lands on category page \"ADULTS WELCOME\"",
+      "url": "https://lego.saudiblocks.com/saudi-en/shop-by/interest/adults-welcome",
+      "screenshot": "screenshots/16.jpg"
+    },
+    {
+      "idx": 17,
+      "type": "click",
+      "text": "Click element ol.products.list > li.item.product:nth-of-type(4) > div.product-item-info > a.product.photo",
+      "url": "https://lego.saudiblocks.com/saudi-en/shop-by/interest/adults-welcome",
+      "context": {
+        "text": "New 11390 Dragon Ball: Shenron & Goku SAR 659 PreOrder",
+        "images": [
+          {
+            "alt": "Dragon Ball: Shenron & Goku",
+            "file": "11390-p1.jpg"
+          }
+        ]
+      },
+      "screenshot": "screenshots/17.jpg"
+    },
+    {
+      "idx": 18,
+      "type": "landed",
+      "text": "Lands on product page \"Dragon Ball: Shenron & Goku\"",
+      "url": "https://lego.saudiblocks.com/saudi-en/dragon-ball-shenron-goku-11390",
+      "screenshot": "screenshots/18.jpg"
+    },
+    {
+      "idx": 19,
+      "type": "click",
+      "text": "Click element div.product-items.widget-product-grid > div.product-item.-amrelated-clicked:nth-of-type(3) > div.product-item-info > a.product-item-photo.product-carousel-click",
+      "url": "https://lego.saudiblocks.com/saudi-en/dragon-ball-shenron-goku-11390",
+      "context": {
+        "text": "LEGO® Epic Battle: Spider-Man vs. Sandman 76334 SAR 109 Add to Cart ADD TO WISH LIST",
+        "images": [
+          {
+            "alt": "LEGO® Epic Battle: Spider-Man vs. Sandman",
+            "file": "76334_p1.jpg"
+          }
+        ]
+      },
+      "screenshot": "screenshots/19.jpg"
+    },
+    {
+      "idx": 20,
+      "type": "landed",
+      "text": "Lands on product page \"LEGO® Epic Battle: Spider-Man vs. Sandman\"",
+      "url": "https://lego.saudiblocks.com/saudi-en/epic-battle-spider-man-vs-sandman-76334",
+      "note": "See uh see I am clicked on many different ways like I selected some item from recommended For you section I go to some category and open some item Or I go to the home page and open Uh some items so those are item I open are show in the recently view We have Or verify this thing okay Yes do this assertion",
+      "screenshot": "screenshots/20.jpg"
+    }
+  ],
+  "transcript": [
+    {
+      "atMs": 49831,
+      "text": "So this is a home page",
+      "stepIdx": 1
+    },
+    {
+      "atMs": 57177,
+      "text": "Right and you can go to any of the product detail Page by clicking on",
+      "stepIdx": 1
+    },
+    {
+      "atMs": 62627,
+      "text": "Item okay just I'm clicking on one item",
+      "stepIdx": 2
+    },
+    {
+      "atMs": 69792,
+      "text": "It will landed on a product detail page okay so you just move to the down page",
+      "stepIdx": 3
+    },
+    {
+      "atMs": 83028,
+      "text": "Okay so after you move to downward page here it is showing a recently view section",
+      "stepIdx": 4
+    },
+    {
+      "atMs": 85914,
+      "text": "Under this recently view check section",
+      "stepIdx": 4
+    },
+    {
+      "atMs": 92479,
+      "text": "Uh whatever the item we open May user open that it is showing",
+      "stepIdx": 4
+    },
+    {
+      "atMs": 98842,
+      "text": "And below it is showing recommended for you okay it is Auto generated item",
+      "stepIdx": 4
+    },
+    {
+      "atMs": 100797,
+      "text": "Uh by the system",
+      "stepIdx": 4
+    },
+    {
+      "atMs": 103741,
+      "text": "Are showing correct so",
+      "stepIdx": 4
+    },
+    {
+      "atMs": 106923,
+      "text": "We have to only check",
+      "stepIdx": 4
+    },
+    {
+      "atMs": 115144,
+      "text": "The recent view item are showing correctly or not by opening three four different items",
+      "stepIdx": 4
+    },
+    {
+      "atMs": 215527,
+      "text": "See uh see I am clicked on many different ways like I selected some item from recommended",
+      "stepIdx": 20
+    },
+    {
+      "atMs": 222041,
+      "text": "For you section I go to some category and open some item",
+      "stepIdx": 20
+    },
+    {
+      "atMs": 225844,
+      "text": "Or I go to the home page and open",
+      "stepIdx": 20
+    },
+    {
+      "atMs": 232946,
+      "text": "Uh some items so those are item I open are show in the recently view",
+      "stepIdx": 20
+    },
+    {
+      "atMs": 234102,
+      "text": "We have",
+      "stepIdx": 20
+    },
+    {
+      "atMs": 236744,
+      "text": "Or verify this thing okay",
+      "stepIdx": 20
+    },
+    {
+      "atMs": 242033,
+      "text": "Yes do this assertion",
+      "stepIdx": 20
+    }
+  ],
+  "pageFacts": [
+    {
+      "url": "https://lego.saudiblocks.com/saudi-en/doctor-doom-bust-76345",
+      "title": "Doctor Doom Bust 76345 | LEGO® KSA",
+      "kind": "product",
+      "heading": "Doctor Doom Bust",
+      "links": [
+        {
+          "text": "Skip to the end of the images gallery",
+          "href": "/saudi-en/doctor-doom-bust-76345"
+        },
+        {
+          "text": "Skip to the beginning of the images gallery",
+          "href": "/saudi-en/doctor-doom-bust-76345"
+        },
+        {
+          "text": "Learn More",
+          "href": "/saudi-en/new"
+        },
+        {
+          "text": "-",
+          "href": "(button)"
+        },
+        {
+          "text": "+",
+          "href": "(button)"
+        },
+        {
+          "text": "Add to Cart",
+          "href": "(button)"
+        },
+        {
+          "text": "Add to Wish List",
+          "href": "void(0)"
+        },
+        {
+          "text": "Deliveries and Returns",
+          "href": "/saudi-en/delivery-information"
+        },
+        {
+          "text": "LEGO® Drift & Raven Figures",
+          "href": "/saudi-en/drift-and-raven-figures-40884"
+        },
+        {
+          "text": "Add To Cart",
+          "href": "(button)"
+        },
+        {
+          "text": "ADD TO WISHLIST",
+          "href": "(button)"
+        },
+        {
+          "text": "LEGO® Mando and Grogu's N-1 Starfighter™",
+          "href": "/saudi-en/mando-and-grogus-n-1-starfighter-75410"
+        },
+        {
+          "text": "ADD TO WISH LIST",
+          "href": "/saudi-en/doctor-doom-bust-76345"
+        },
+        {
+          "text": "Forest Tea Party",
+          "href": "/saudi-en/forest-tea-party-42690"
+        },
+        {
+          "text": "LEGO® Mario Kart™ – Wario & King Boo",
+          "href": "/saudi-en/mario-kart-wario-and-king-boo-72038"
+        },
+        {
+          "text": "LEGO® Up-Scaled LEGO® Minifigure",
+          "href": "/saudi-en/up-scaled-lego-minifigure-40649"
+        },
+        {
+          "text": "Ghast Station",
+          "href": "/saudi-en/ghast-station-21597"
+        },
+        {
+          "text": "Hanging Golden Pothos",
+          "href": "/saudi-en/hanging-golden-pothos-11512"
+        },
+        {
+          "text": "LEGO® ARC-170 Starfighter™",
+          "href": "/saudi-en/arc-170-starfighter-75402"
+        },
+        {
+          "text": "LEGO® The Mandalorian & Grogu's Speeder Bike™",
+          "href": "/saudi-en/the-mandalorian-and-grogus-speeder-bike-75436"
+        },
+        {
+          "text": "LEGO® Toy Story Slinky Dog Bookends",
+          "href": "/saudi-en/toy-story-slinky-dog-bookends-43301"
+        },
+        {
+          "text": "LEGO® Mario Kart™ – Mario & Standard Kart",
+          "href": "/saudi-en/mario-kart-mario-and-standard-kart-72037"
+        }
+      ],
+      "images": [
+        {
+          "alt": "Doctor Doom Bust",
+          "file": "76345_p1.jpg"
+        },
+        {
+          "alt": "Doctor Doom Bust",
+          "file": "76345_p10.jpg"
+        },
+        {
+          "alt": "Doctor Doom Bust",
+          "file": "76345_p2.jpg"
+        },
+        {
+          "alt": "Doctor Doom Bust",
+          "file": "76345_p1.jpg"
+        },
+        {
+          "alt": "Doctor Doom Bust",
+          "file": "76345_p2.jpg"
+        },
+        {
+          "alt": "Doctor Doom Bust",
+          "file": "76345_p3.jpg"
+        },
+        {
+          "alt": "Doctor Doom Bust",
+          "file": "76345_p4.jpg"
+        },
+        {
+          "alt": "Doctor Doom Bust",
+          "file": "76345_p5.jpg"
+        },
+        {
+          "alt": "Doctor Doom Bust",
+          "file": "76345_p6.jpg"
+        },
+        {
+          "alt": "Doctor Doom Bust",
+          "file": "76345_p7.jpg"
+        },
+        {
+          "alt": "Doctor Doom Bust",
+          "file": "76345_p8.jpg"
+        },
+        {
+          "alt": "Doctor Doom Bust",
+          "file": "76345_p9.jpg"
+        },
+        {
+          "alt": "Doctor Doom Bust",
+          "file": "76345_p10.jpg"
+        },
+        {
+          "alt": "",
+          "file": "marvel_logo_1.png"
+        },
+        {
+          "alt": "",
+          "file": "40758_P1.jpg"
+        },
+        {
+          "alt": "",
+          "file": "store.svg"
+        },
+        {
+          "alt": "Doctor Doom Bust",
+          "file": "76345_p2.jpg"
+        },
+        {
+          "alt": "LEGO® Drift & Raven Figures",
+          "file": "40884_p1.jpg"
+        },
+        {
+          "alt": "LEGO® Mando and Grogu's N-1 Starfighter™",
+          "file": "75410_P1.jpg"
+        },
+        {
+          "alt": "Forest Tea Party",
+          "file": "42690_p1.jpg"
+        }
+      ],
+      "products": [
+        "LEGO® Drift & Raven Figures",
+        "LEGO® Mando and Grogu's N-1 Starfighter™",
+        "Forest Tea Party",
+        "LEGO® Mario Kart™ – Wario & King Boo",
+        "LEGO® Up-Scaled LEGO® Minifigure",
+        "Ghast Station",
+        "Hanging Golden Pothos",
+        "LEGO® ARC-170 Starfighter™",
+        "LEGO® The Mandalorian & Grogu's Speeder Bike™",
+        "LEGO® Toy Story Slinky Dog Bookends",
+        "LEGO® Mario Kart™ – Mario & Standard Kart"
+      ],
+      "price": "SAR 250",
+      "addToCart": true
+    },
+    {
+      "url": "https://lego.saudiblocks.com/saudi-en/new",
+      "title": "Shop New LEGO® Sets Online – Latest Releases | Official LEGO® Shop KSA",
+      "kind": "category",
+      "heading": "NEW",
+      "links": [
+        {
+          "text": "Home",
+          "href": "/saudi-en/"
+        },
+        {
+          "text": "new LEGO® sets",
+          "href": "/saudi-en/new"
+        },
+        {
+          "text": "cars",
+          "href": "/saudi-en/shop-by/interest/cars"
+        },
+        {
+          "text": "LEGO® Ninjago",
+          "href": "/saudi-en/shop-by/themes/lego-ninjago"
+        },
+        {
+          "text": "LEGO® Harry Potter™",
+          "href": "/saudi-en/shop-by/themes/lego-harry-potter"
+        },
+        {
+          "text": "LEGO® Marvel",
+          "href": "/saudi-en/shop-by/themes/lego-marvel"
+        },
+        {
+          "text": "age",
+          "href": "/saudi-en/age"
+        },
+        {
+          "text": "price",
+          "href": "/saudi-en/price"
+        },
+        {
+          "text": "LEGO® Exclusive Sets",
+          "href": "/saudi-en/exclusive"
+        },
+        {
+          "text": "LEGO® Bestsellers",
+          "href": "/saudi-en/bestsellers"
+        },
+        {
+          "text": "Read More",
+          "href": "void(0)"
+        },
+        {
+          "text": "PlayStation™",
+          "href": "/saudi-en/playstation-72306"
+        },
+        {
+          "text": "Add to Cart",
+          "href": "(button)"
+        },
+        {
+          "text": "Add to Wish List",
+          "href": "void(0)"
+        },
+        {
+          "text": "Donkey Kong™ Arcade",
+          "href": "/saudi-en/donkey-kong-arcade-72051"
+        },
+        {
+          "text": "Doctor Doom Bust",
+          "href": "/saudi-en/doctor-doom-bust-76345"
+        },
+        {
+          "text": "The X-Files",
+          "href": "/saudi-en/the-x-files-21369"
+        },
+        {
+          "text": "The Lord of the Rings: Minas Tirith™",
+          "href": "/saudi-en/the-lord-of-the-rings-minas-tirith-11377"
+        },
+        {
+          "text": "Olivia Rodrigo's Vinyl",
+          "href": "/saudi-en/olivia-rodrigos-vinyl-43028"
+        },
+        {
+          "text": "Holiday House",
+          "href": "/saudi-en/holiday-house"
+        },
+        {
+          "text": "Derpy Tiger and Sussie Bird",
+          "href": "/saudi-en/derpy-tiger-and-sussie-bird-72537"
+        },
+        {
+          "text": "Boba Fett™",
+          "href": "/saudi-en/boba-fett-75455"
+        },
+        {
+          "text": "The Ministry of Magic™ – Collectors' Edition",
+          "href": "/saudi-en/the-ministry-of-magictm-collectors-edition-76476"
+        },
+        {
+          "text": "Downton Abbey",
+          "href": "/saudi-en/downton-abbey-21373"
+        },
+        {
+          "text": "Shrek, Donkey & Puss in Boots",
+          "href": "/saudi-en/shrek-donkey-and-puss-in-boots-72423"
+        },
+        {
+          "text": "Wednesday Backpack",
+          "href": "/saudi-en/wednesday-backpack-76787"
+        },
+        {
+          "text": "LEGO® Tony Tony Chopper",
+          "href": "/saudi-en/tony-tony-chopper-75643"
+        },
+        {
+          "text": "Floral Decor Perfume Bottle",
+          "href": "/saudi-en/floral-decor-perfume-bottle-31383"
+        },
+        {
+          "text": "Woodland Mushrooms",
+          "href": "/saudi-en/woodland-mushrooms-11505"
+        },
+        {
+          "text": "Main Street, U.S.A.",
+          "href": "/saudi-en/main-street-usa-43302"
+        },
+        {
+          "text": "Mario Kart™ – Luigi & Mach 8",
+          "href": "/saudi-en/mario-kart-luigi-mach-8-72050"
+        },
+        {
+          "text": "LEGO® Tintin® Moon Rocket",
+          "href": "/saudi-en/tintin-moon-rocket-21367"
+        },
+        {
+          "text": "Nevermore Academy",
+          "href": "/saudi-en/nevermore-academy-76788"
+        },
+        {
+          "text": "Avengers: Doomsday Quinjet",
+          "href": "/saudi-en/avengers-doomsday-quinjet-76347"
+        },
+        {
+          "text": "Epic Battle: Avengers: Doomsday",
+          "href": "/saudi-en/epic-battle-avengers-doomsday-76348"
+        },
+        {
+          "text": "Avengers: Doomsday New Avengers Tower",
+          "href": "/saudi-en/avengers-doomsday-new-avengers-tower-76352"
+        },
+        {
+          "text": "Mayor Manor",
+          "href": "/saudi-en/mayor-manor-11383"
+        },
+        {
+          "text": "2",
+          "href": "/saudi-en/new"
+        },
+        {
+          "text": "3",
+          "href": "/saudi-en/new"
+        },
+        {
+          "text": "4",
+          "href": "/saudi-en/new"
+        },
+        {
+          "text": "5",
+          "href": "/saudi-en/new"
+        },
+        {
+          "text": "11",
+          "href": "/saudi-en/new"
+        },
+        {
+          "text": "Next",
+          "href": "/saudi-en/new"
+        },
+        {
+          "text": "In Stock Online 202",
+          "href": "/saudi-en/new"
+        },
+        {
+          "text": "1½+ 4",
+          "href": "/saudi-en/new"
+        },
+        {
+          "text": "2+ 10",
+          "href": "/saudi-en/new"
+        },
+        {
+          "text": "3+ 3",
+          "href": "/saudi-en/new"
+        },
+        {
+          "text": "4+ 16",
+          "href": "/saudi-en/new"
+        },
+        {
+          "text": "5+ 7",
+          "href": "/saudi-en/new"
+        },
+        {
+          "text": "6+ 21",
+          "href": "/saudi-en/new"
+        },
+        {
+          "text": "7+ 18",
+          "href": "/saudi-en/new"
+        },
+        {
+          "text": "8+ 21",
+          "href": "/saudi-en/new"
+        },
+        {
+          "text": "9+ 45",
+          "href": "/saudi-en/new"
+        },
+        {
+          "text": "10+ 37",
+          "href": "/saudi-en/new"
+        },
+        {
+          "text": "11+ 1",
+          "href": "/saudi-en/new"
+        },
+        {
+          "text": "12+ 13",
+          "href": "/saudi-en/new"
+        },
+        {
+          "text": "14+ 4",
+          "href": "/saudi-en/new"
+        },
+        {
+          "text": "18+ 46",
+          "href": "/saudi-en/new"
+        },
+        {
+          "text": "LEGO® BLUEY 3",
+          "href": "/saudi-en/new"
+        },
+        {
+          "text": "LEGO® EDITIONS 11",
+          "href": "/saudi-en/new"
+        }
+      ],
+      "images": [
+        {
+          "alt": "PlayStation™",
+          "file": "72306_p1_1.jpg"
+        },
+        {
+          "alt": "Donkey Kong™ Arcade",
+          "file": "72051_p1.jpg"
+        },
+        {
+          "alt": "Doctor Doom Bust",
+          "file": "76345_p1.jpg"
+        },
+        {
+          "alt": "The X-Files",
+          "file": "21369_p1.jpg"
+        },
+        {
+          "alt": "The Lord of the Rings: Minas Tirith™",
+          "file": "11377_p1.jpg"
+        },
+        {
+          "alt": "Olivia Rodrigo's Vinyl",
+          "file": "43028_p1.jpg"
+        },
+        {
+          "alt": "Holiday House",
+          "file": "11387-p1.jpg"
+        },
+        {
+          "alt": "Derpy Tiger and Sussie Bird",
+          "file": "72537_p1.jpg"
+        },
+        {
+          "alt": "Boba Fett™",
+          "file": "75455_p1.jpg"
+        },
+        {
+          "alt": "The Ministry of Magic™ – Collectors' Edition",
+          "file": "76476_p1.jpg"
+        },
+        {
+          "alt": "Downton Abbey",
+          "file": "21373-p1.jpg"
+        },
+        {
+          "alt": "Shrek, Donkey & Puss in Boots",
+          "file": "72423_p1.jpg"
+        },
+        {
+          "alt": "Wednesday Backpack",
+          "file": "76787-p2.jpg"
+        },
+        {
+          "alt": "LEGO® Tony Tony Chopper",
+          "file": "75643_p1.jpg"
+        },
+        {
+          "alt": "Floral Decor Perfume Bottle",
+          "file": "31383_p1.jpg"
+        },
+        {
+          "alt": "Woodland Mushrooms",
+          "file": "11505_p1.jpg"
+        },
+        {
+          "alt": "Main Street, U.S.A.",
+          "file": "43302_p1.jpg"
+        },
+        {
+          "alt": "Mario Kart™ – Luigi & Mach 8",
+          "file": "72050_p1.jpg"
+        },
+        {
+          "alt": "LEGO® Tintin® Moon Rocket",
+          "file": "21367_p1.jpg"
+        },
+        {
+          "alt": "Nevermore Academy",
+          "file": "76788-p2_3.jpg"
+        }
+      ],
+      "productCount": 246,
+      "products": [
+        "PlayStation™",
+        "Donkey Kong™ Arcade",
+        "Doctor Doom Bust",
+        "The X-Files",
+        "The Lord of the Rings: Minas Tirith™",
+        "Olivia Rodrigo's Vinyl",
+        "Holiday House",
+        "Derpy Tiger and Sussie Bird",
+        "Boba Fett™",
+        "The Ministry of Magic™ – Collectors' Edition",
+        "Downton Abbey",
+        "Shrek, Donkey & Puss in Boots",
+        "Wednesday Backpack",
+        "LEGO® Tony Tony Chopper",
+        "Floral Decor Perfume Bottle",
+        "Woodland Mushrooms",
+        "Main Street, U.S.A.",
+        "Mario Kart™ – Luigi & Mach 8",
+        "LEGO® Tintin® Moon Rocket",
+        "Nevermore Academy"
+      ]
+    },
+    {
+      "url": "https://lego.saudiblocks.com/saudi-en/downton-abbey-21373",
+      "title": "Downton Abbey 21373 | LEGO® KSA",
+      "kind": "product",
+      "heading": "Downton Abbey",
+      "links": [
+        {
+          "text": "Skip to the end of the images gallery",
+          "href": "/saudi-en/downton-abbey-21373"
+        },
+        {
+          "text": "Skip to the beginning of the images gallery",
+          "href": "/saudi-en/downton-abbey-21373"
+        },
+        {
+          "text": "Learn More",
+          "href": "/saudi-en/new"
+        },
+        {
+          "text": "-",
+          "href": "(button)"
+        },
+        {
+          "text": "+",
+          "href": "(button)"
+        },
+        {
+          "text": "Add to Cart",
+          "href": "(button)"
+        },
+        {
+          "text": "Add to Wish List",
+          "href": "void(0)"
+        },
+        {
+          "text": "Deliveries and Returns",
+          "href": "/saudi-en/delivery-information"
+        },
+        {
+          "text": "Doctor Doom Bust",
+          "href": "/saudi-en/doctor-doom-bust-76345"
+        },
+        {
+          "text": "Add To Cart",
+          "href": "(button)"
+        },
+        {
+          "text": "ADD TO WISHLIST",
+          "href": "(button)"
+        },
+        {
+          "text": "LEGO® Drift & Raven Figures",
+          "href": "/saudi-en/drift-and-raven-figures-40884"
+        },
+        {
+          "text": "PlayStation™",
+          "href": "/saudi-en/playstation-72306"
+        },
+        {
+          "text": "ADD TO WISH LIST",
+          "href": "void(0)"
+        },
+        {
+          "text": "Mighty Machines",
+          "href": "/saudi-en/mighty-machines-42233"
+        },
+        {
+          "text": "LEGO® Italian Riviera",
+          "href": "/saudi-en/italian-riviera-21359"
+        },
+        {
+          "text": "LEGO® Mateo's Spray Paint Truck",
+          "href": "/saudi-en/mateos-spray-paint-truck-71499"
+        },
+        {
+          "text": "Dump Truck & Front End Loader",
+          "href": "/saudi-en/dump-truck-and-front-end-loader-60494"
+        },
+        {
+          "text": "LEGO® The Guardian Dragon",
+          "href": "/saudi-en/the-guardian-dragon-71847"
+        },
+        {
+          "text": "LEGO® F1® Pit Stop & Pit Crew with Ferrari Car",
+          "href": "/saudi-en/f1-pit-stop-and-pit-crew-with-ferrari-car-60443"
+        },
+        {
+          "text": "LEGO® Angel",
+          "href": "/saudi-en/angel-43257"
+        },
+        {
+          "text": "LEGO® Death Trooper & Night Trooper Battle Pack",
+          "href": "/saudi-en/death-trooper-and-night-trooper-battle-pack-75412"
+        },
+        {
+          "text": "LEGO® Hedwig™ at 4 Privet Drive",
+          "href": "/saudi-en/hedwig-at-4-privet-drive-76425"
+        }
+      ],
+      "images": [
+        {
+          "alt": "Downton Abbey",
+          "file": "21373-p1.jpg"
+        },
+        {
+          "alt": "Downton Abbey",
+          "file": "21373-p12.jpg"
+        },
+        {
+          "alt": "Downton Abbey",
+          "file": "21373-p2.jpg"
+        },
+        {
+          "alt": "Downton Abbey",
+          "file": "21373-p1.jpg"
+        },
+        {
+          "alt": "Downton Abbey",
+          "file": "21373-p2.jpg"
+        },
+        {
+          "alt": "Downton Abbey",
+          "file": "21373-p3.jpg"
+        },
+        {
+          "alt": "Downton Abbey",
+          "file": "21373-p4.jpg"
+        },
+        {
+          "alt": "Downton Abbey",
+          "file": "21373-p5.jpg"
+        },
+        {
+          "alt": "Downton Abbey",
+          "file": "21373-p6.jpg"
+        },
+        {
+          "alt": "Downton Abbey",
+          "file": "21373-p7.jpg"
+        },
+        {
+          "alt": "Downton Abbey",
+          "file": "21373-p8.jpg"
+        },
+        {
+          "alt": "Downton Abbey",
+          "file": "21373-p9.jpg"
+        },
+        {
+          "alt": "Downton Abbey",
+          "file": "21373-p10.jpg"
+        },
+        {
+          "alt": "Downton Abbey",
+          "file": "21373-p11.jpg"
+        },
+        {
+          "alt": "Downton Abbey",
+          "file": "21373-p12.jpg"
+        },
+        {
+          "alt": "",
+          "file": "ideas_logo_1.png"
+        },
+        {
+          "alt": "",
+          "file": "40758_P1.jpg"
+        },
+        {
+          "alt": "",
+          "file": "store.svg"
+        },
+        {
+          "alt": "Downton Abbey",
+          "file": "21373-p2.jpg"
+        },
+        {
+          "alt": "Doctor Doom Bust",
+          "file": "76345_p1.jpg"
+        }
+      ],
+      "products": [
+        "Doctor Doom Bust",
+        "LEGO® Drift & Raven Figures",
+        "PlayStation™",
+        "Mighty Machines",
+        "LEGO® Italian Riviera",
+        "LEGO® Mateo's Spray Paint Truck",
+        "Dump Truck & Front End Loader",
+        "LEGO® The Guardian Dragon",
+        "LEGO® F1® Pit Stop & Pit Crew with Ferrari Car",
+        "LEGO® Angel",
+        "LEGO® Death Trooper & Night Trooper Battle Pack",
+        "LEGO® Hedwig™ at 4 Privet Drive"
+      ],
+      "price": "SAR 250",
+      "addToCart": true
+    },
+    {
+      "url": "https://lego.saudiblocks.com/saudi-en/11394",
+      "title": "404 Not Found",
+      "kind": "page",
+      "heading": "",
+      "links": [
+        {
+          "text": "Store Home",
+          "href": "/saudi-en/"
+        },
+        {
+          "text": "My Account",
+          "href": "/saudi-en/customer/account/"
+        }
+      ],
+      "images": []
+    },
+    {
+      "url": "https://lego.saudiblocks.com/saudi-en/",
+      "title": "Home | Official LEGO® Shop KSA",
+      "kind": "home",
+      "heading": "LEGO® KSA CERTIFIED STORE",
+      "links": [
+        {
+          "text": "Shop now",
+          "href": "/saudi-en/new"
+        },
+        {
+          "text": "New",
+          "href": "/saudi-en/new"
+        },
+        {
+          "text": "Exclusive",
+          "href": "/saudi-en/exclusive"
+        },
+        {
+          "text": "Bestsellers",
+          "href": "/saudi-en/bestsellers"
+        },
+        {
+          "text": "Hard to find",
+          "href": "/saudi-en/shop-by/hard-to-find"
+        },
+        {
+          "text": "Coming soon",
+          "href": "/saudi-en/shop-by/coming-soon"
+        },
+        {
+          "text": "Offers",
+          "href": "/saudi-en/lego-offers-sale"
+        },
+        {
+          "text": "View All",
+          "href": "/saudi-en/bestsellers"
+        },
+        {
+          "text": "Advent Calendar 2026",
+          "href": "/saudi-en/advent-calendar-<phone>"
+        },
+        {
+          "text": "Add to Cart",
+          "href": "(button)"
+        },
+        {
+          "text": "ADD TO WISH LIST",
+          "href": "void(0)"
+        },
+        {
+          "text": "PlayStation™",
+          "href": "/saudi-en/playstation-72306"
+        },
+        {
+          "text": "LEGO® 2 Fast 2 Furious Honda S2000",
+          "href": "/saudi-en/2-fast-2-furious-honda-s2000-77241"
+        },
+        {
+          "text": "LEGO® FIFA World Cup™ Official Trophy",
+          "href": "/saudi-en/fifa-world-cup-official-trophy-43020"
+        },
+        {
+          "text": "LEGO® Vincent van Gogh - The Starry Night",
+          "href": "/saudi-en/vincent-van-gogh-the-starry-night-21333"
+        },
+        {
+          "text": "LEGO® Retro Camera",
+          "href": "/saudi-en/retro-camera-31147"
+        },
+        {
+          "text": "SEGA® Genesis™ Console",
+          "href": "/saudi-en/sega-genesis-console-40926"
+        },
+        {
+          "text": "Peanuts: Snoopy's Doghouse",
+          "href": "/saudi-en/peanuts-snoopy-s-doghouse-21368"
+        },
+        {
+          "text": "LEGO® Porsche 911",
+          "href": "/saudi-en/porsche-<phone>"
+        },
+        {
+          "text": "LEGO® How to Train Your Dragon: Toothless",
+          "href": "/saudi-en/how-to-train-your-dragon-toothless-10375"
+        },
+        {
+          "text": "LEGO® Bouquet of Pink Roses",
+          "href": "/saudi-en/bouquet-of-pink-roses-10374"
+        },
+        {
+          "text": "LEGO® The Going Merry Pirate Ship",
+          "href": "/saudi-en/the-going-merry-pirate-ship-75639"
+        },
+        {
+          "text": "LEGO® The Creeper™",
+          "href": "/saudi-en/the-creeper-21276"
+        },
+        {
+          "text": "Ken Block's '65 Ford Mustang Hoonicorn V1",
+          "href": "/saudi-en/ken-blocks-65-ford-mustang-hoonicorn-v1-77262"
+        },
+        {
+          "text": "Jaguar E-Type",
+          "href": "/saudi-en/jaguar-e-type-11381"
+        },
+        {
+          "text": "Donkey Kong™ Arcade",
+          "href": "/saudi-en/donkey-kong-arcade-72051"
+        },
+        {
+          "text": "Shop now",
+          "href": "/saudi-en/shop-by/themes/lego-art"
+        },
+        {
+          "text": "Shop now",
+          "href": "/saudi-en/shop-by/themes/lego-speed-champions"
+        },
+        {
+          "text": "Shop now",
+          "href": "/saudi-en/shop-by/themes/botanical-collection"
+        },
+        {
+          "text": "Shop now",
+          "href": "/saudi-en/shop-by/themes/lego-one-piece"
+        },
+        {
+          "text": "Adults gifts",
+          "href": "/saudi-en/adults-gifts"
+        },
+        {
+          "text": "Kids gifts",
+          "href": "/saudi-en/kids-gifts"
+        },
+        {
+          "text": "View All",
+          "href": "/saudi-en/new"
+        },
+        {
+          "text": "Doctor Doom Bust",
+          "href": "/saudi-en/doctor-doom-bust-76345"
+        },
+        {
+          "text": "The X-Files",
+          "href": "/saudi-en/the-x-files-21369"
+        },
+        {
+          "text": "The Lord of the Rings: Minas Tirith™",
+          "href": "/saudi-en/the-lord-of-the-rings-minas-tirith-11377"
+        },
+        {
+          "text": "Olivia Rodrigo's Vinyl",
+          "href": "/saudi-en/olivia-rodrigos-vinyl-43028"
+        },
+        {
+          "text": "Holiday House",
+          "href": "/saudi-en/holiday-house"
+        },
+        {
+          "text": "Derpy Tiger and Sussie Bird",
+          "href": "/saudi-en/derpy-tiger-and-sussie-bird-72537"
+        },
+        {
+          "text": "Boba Fett™",
+          "href": "/saudi-en/boba-fett-75455"
+        },
+        {
+          "text": "The Ministry of Magic™ – Collectors' Edition",
+          "href": "/saudi-en/the-ministry-of-magictm-collectors-edition-76476"
+        },
+        {
+          "text": "Downton Abbey",
+          "href": "/saudi-en/downton-abbey-21373"
+        },
+        {
+          "text": "Shrek, Donkey & Puss in Boots",
+          "href": "/saudi-en/shrek-donkey-and-puss-in-boots-72423"
+        },
+        {
+          "text": "Wednesday Backpack",
+          "href": "/saudi-en/wednesday-backpack-76787"
+        },
+        {
+          "text": "LEGO® Tony Tony Chopper",
+          "href": "/saudi-en/tony-tony-chopper-75643"
+        },
+        {
+          "text": "Floral Decor Perfume Bottle",
+          "href": "/saudi-en/floral-decor-perfume-bottle-31383"
+        },
+        {
+          "text": "Woodland Mushrooms",
+          "href": "/saudi-en/woodland-mushrooms-11505"
+        },
+        {
+          "text": "Shop now",
+          "href": "/saudi-en/dragon-ball-shenron-goku-11390"
+        },
+        {
+          "text": "Shop all new",
+          "href": "/saudi-en/new"
+        },
+        {
+          "text": "View All",
+          "href": "/saudi-en/shop-by/coming-soon"
+        },
+        {
+          "text": "Doctor Doom Collectors Edition",
+          "href": "/saudi-en/doctor-doom-collectors-edition-67021"
+        },
+        {
+          "text": "PreOrder",
+          "href": "(button)"
+        },
+        {
+          "text": "French Bulldog Puppy",
+          "href": "/saudi-en/11394"
+        },
+        {
+          "text": "Vincent van Gogh – Almond Blossom",
+          "href": "/saudi-en/31222"
+        },
+        {
+          "text": "The Joker™ Wall Art Comic Cover",
+          "href": "/saudi-en/the-joker-wall-art-comic-cover-67012"
+        },
+        {
+          "text": "Dragon Ball: Shenron & Goku",
+          "href": "/saudi-en/dragon-ball-shenron-goku-11390"
+        },
+        {
+          "text": "Venetian Neighbourhood",
+          "href": "/saudi-en/venetian-neighbourhood-11388"
+        },
+        {
+          "text": "Darth Vader™ 2 in 1 Wall Art",
+          "href": "/saudi-en/darth-vader-2-in-1-wall-art-75466"
+        },
+        {
+          "text": "A New Hope Movie Poster",
+          "href": "/saudi-en/a-new-hope-movie-poster-75467"
+        },
+        {
+          "text": "Sagrada Família",
+          "href": "/saudi-en/sagrada-familia-21065"
+        }
+      ],
+      "images": [
+        {
+          "alt": "Desktop banner",
+          "file": "Celebration_GWP_Website_Desktop_EN.png"
+        },
+        {
+          "alt": "lego thumbnail1",
+          "file": "Thumbnail_New_3.jpg"
+        },
+        {
+          "alt": "lego thumbnail2",
+          "file": "Thumbnail_Exclusive_3.jpg"
+        },
+        {
+          "alt": "lego thumbnail3",
+          "file": "Best_seller.jpg"
+        },
+        {
+          "alt": "lego thumbnail4",
+          "file": "Thumbnail_HardToFind_3.jpg"
+        },
+        {
+          "alt": "lego thumbnail5",
+          "file": "Thumbnail_ComingSoon_3.jpg"
+        },
+        {
+          "alt": "lego thumbnail6",
+          "file": "Thumbnail_Offers_3.jpg"
+        },
+        {
+          "alt": "Advent Calendar 2026",
+          "file": "76340-p1.jpg"
+        },
+        {
+          "alt": "PlayStation™",
+          "file": "72306_p1_1.jpg"
+        },
+        {
+          "alt": "LEGO® 2 Fast 2 Furious Honda S2000",
+          "file": "77241_P1.jpg"
+        },
+        {
+          "alt": "LEGO® FIFA World Cup™ Official Trophy",
+          "file": "43020_P1.jpg"
+        },
+        {
+          "alt": "LEGO® Vincent van Gogh - The Starry Night",
+          "file": "216631590_1_.jpg"
+        },
+        {
+          "alt": "Donkey Kong™ Arcade",
+          "file": "72051_p1.jpg"
+        },
+        {
+          "alt": "LEGO Trending sets 1",
+          "file": "Featured_Sets_1.jpg"
+        },
+        {
+          "alt": "LEGO Trending sets 2",
+          "file": "Featured_Sets_2.jpg"
+        },
+        {
+          "alt": "LEGO Trending sets 3",
+          "file": "Featured_Sets_3.jpg"
+        },
+        {
+          "alt": "LEGO Trending sets 2",
+          "file": "Featured_Sets_4.jpg"
+        },
+        {
+          "alt": "Desktop banner",
+          "file": "LEGO-ALL-ENG-HP-2Oct26-Gifting-DesktopBanner-v2.jpg"
+        },
+        {
+          "alt": "PlayStation™",
+          "file": "72306_p1_1.jpg"
+        },
+        {
+          "alt": "Donkey Kong™ Arcade",
+          "file": "72051_p1.jpg"
+        }
+      ],
+      "products": [
+        "Advent Calendar 2026",
+        "PlayStation™",
+        "LEGO® 2 Fast 2 Furious Honda S2000",
+        "LEGO® FIFA World Cup™ Official Trophy",
+        "LEGO® Vincent van Gogh - The Starry Night",
+        "LEGO® Retro Camera",
+        "SEGA® Genesis™ Console",
+        "Peanuts: Snoopy's Doghouse",
+        "LEGO® Porsche 911",
+        "LEGO® How to Train Your Dragon: Toothless",
+        "LEGO® Bouquet of Pink Roses",
+        "LEGO® The Going Merry Pirate Ship",
+        "LEGO® The Creeper™",
+        "Ken Block's '65 Ford Mustang Hoonicorn V1",
+        "Jaguar E-Type",
+        "Donkey Kong™ Arcade",
+        "Doctor Doom Bust",
+        "The X-Files",
+        "The Lord of the Rings: Minas Tirith™",
+        "Olivia Rodrigo's Vinyl"
+      ]
+    },
+    {
+      "url": "https://lego.saudiblocks.com/saudi-en/dragonborn-paladin-key-chain-854331",
+      "title": "Dragonborn Paladin Key Chain 854331 | Buy online at the Official LEGO® Shop KSA",
+      "kind": "product",
+      "heading": "LEGO® Dragonborn Paladin Key Chain",
+      "links": [
+        {
+          "text": "Skip to the end of the images gallery",
+          "href": "/saudi-en/dragonborn-paladin-key-chain-854331"
+        },
+        {
+          "text": "Skip to the beginning of the images gallery",
+          "href": "/saudi-en/dragonborn-paladin-key-chain-854331"
+        },
+        {
+          "text": "Learn More",
+          "href": "/saudi-en/new"
+        },
+        {
+          "text": "-",
+          "href": "(button)"
+        },
+        {
+          "text": "+",
+          "href": "(button)"
+        },
+        {
+          "text": "Add to Cart",
+          "href": "(button)"
+        },
+        {
+          "text": "Add to Wish List",
+          "href": "void(0)"
+        },
+        {
+          "text": "Deliveries and Returns",
+          "href": "/saudi-en/delivery-information"
+        },
+        {
+          "text": "Downton Abbey",
+          "href": "/saudi-en/downton-abbey-21373"
+        },
+        {
+          "text": "Add To Cart",
+          "href": "(button)"
+        },
+        {
+          "text": "ADD TO WISHLIST",
+          "href": "(button)"
+        },
+        {
+          "text": "Doctor Doom Bust",
+          "href": "/saudi-en/doctor-doom-bust-76345"
+        },
+        {
+          "text": "LEGO® Drift & Raven Figures",
+          "href": "/saudi-en/drift-and-raven-figures-40884"
+        },
+        {
+          "text": "McLaren Mastercard F1® Team Oscar Piastri Helmet",
+          "href": "/saudi-en/mclaren-mastercard-f1-team-oscar-piastri-helmet-43017"
+        },
+        {
+          "text": "ADD TO WISH LIST",
+          "href": "void(0)"
+        },
+        {
+          "text": "LEGO® The Pillager Outpost and Ravager",
+          "href": "/saudi-en/the-pillager-outpost-and-ravager-21278"
+        },
+        {
+          "text": "LEGO® Ferrari SF90 XX Stradale Sports Car",
+          "href": "/saudi-en/ferrari-sf90-xx-stradale-sports-car-77254"
+        },
+        {
+          "text": "LEGO® Bluey's Family House",
+          "href": "/saudi-en/blueys-family-house-11203"
+        },
+        {
+          "text": "LEGO® Captain Toad's Camp",
+          "href": "/saudi-en/captain-toads-camp-72040"
+        },
+        {
+          "text": "LEGO® C-3PO™",
+          "href": "/saudi-en/c-3po-75398"
+        },
+        {
+          "text": "Hanging Golden Pothos",
+          "href": "/saudi-en/hanging-golden-pothos-11512"
+        },
+        {
+          "text": "LEGO® Helicopter, Fire Truck & Submarine Remix",
+          "href": "/saudi-en/helicopter-fire-truck-and-submarine-remix-60462"
+        },
+        {
+          "text": "LEGO® Glinda & Elphaba Visit Munchkinland",
+          "href": "/saudi-en/glinda-and-elphaba-visit-munchkinland-75690"
+        },
+        {
+          "text": "LEGO® Heihei",
+          "href": "/saudi-en/heihei-43272"
+        }
+      ],
+      "images": [
+        {
+          "alt": "LEGO® Dragonborn Paladin Key Chain",
+          "file": "854331_p1.jpg"
+        },
+        {
+          "alt": "LEGO® Dragonborn Paladin Key Chain",
+          "file": "854331_p3.jpg"
+        },
+        {
+          "alt": "LEGO® Dragonborn Paladin Key Chain",
+          "file": "854331_p2.jpg"
+        },
+        {
+          "alt": "LEGO® Dragonborn Paladin Key Chain",
+          "file": "854331_p1.jpg"
+        },
+        {
+          "alt": "LEGO® Dragonborn Paladin Key Chain",
+          "file": "854331_p2.jpg"
+        },
+        {
+          "alt": "LEGO® Dragonborn Paladin Key Chain",
+          "file": "854331_p3.jpg"
+        },
+        {
+          "alt": "",
+          "file": "40758_P1.jpg"
+        },
+        {
+          "alt": "",
+          "file": "store.svg"
+        },
+        {
+          "alt": "LEGO® Dragonborn Paladin Key Chain",
+          "file": "854331_p2.jpg"
+        },
+        {
+          "alt": "Downton Abbey",
+          "file": "21373-p1.jpg"
+        },
+        {
+          "alt": "Doctor Doom Bust",
+          "file": "76345_p1.jpg"
+        },
+        {
+          "alt": "LEGO® Drift & Raven Figures",
+          "file": "40884_p1.jpg"
+        },
+        {
+          "alt": "McLaren Mastercard F1® Team Oscar Piastri Helmet",
+          "file": "43017_p1.jpg"
+        },
+        {
+          "alt": "LEGO® The Pillager Outpost and Ravager",
+          "file": "21278_P1.jpg"
+        },
+        {
+          "alt": "LEGO® Ferrari SF90 XX Stradale Sports Car",
+          "file": "77254_P1.jpg"
+        },
+        {
+          "alt": "LEGO® Bluey's Family House",
+          "file": "11203_P1.jpg"
+        },
+        {
+          "alt": "LEGO® Captain Toad's Camp",
+          "file": "72040_P1.jpg"
+        },
+        {
+          "alt": "LEGO® C-3PO™",
+          "file": "75398_P1.jpg"
+        },
+        {
+          "alt": "Hanging Golden Pothos",
+          "file": "11512_p1.jpg"
+        },
+        {
+          "alt": "LEGO® Helicopter, Fire Truck & Submarine Remix",
+          "file": "60462_P1.jpg"
+        }
+      ],
+      "products": [
+        "Downton Abbey",
+        "Doctor Doom Bust",
+        "LEGO® Drift & Raven Figures",
+        "McLaren Mastercard F1® Team Oscar Piastri Helmet",
+        "LEGO® The Pillager Outpost and Ravager",
+        "LEGO® Ferrari SF90 XX Stradale Sports Car",
+        "LEGO® Bluey's Family House",
+        "LEGO® Captain Toad's Camp",
+        "LEGO® C-3PO™",
+        "Hanging Golden Pothos",
+        "LEGO® Helicopter, Fire Truck & Submarine Remix",
+        "LEGO® Glinda & Elphaba Visit Munchkinland",
+        "LEGO® Heihei"
+      ],
+      "price": "SAR 250",
+      "addToCart": true
+    },
+    {
+      "url": "https://lego.saudiblocks.com/saudi-en/ferrari-sf90-xx-stradale-sports-car-77254",
+      "title": "LEGO Speed Champions Ferrari SF90 XX Stradale Sports Car 77254",
+      "kind": "product",
+      "heading": "LEGO® Ferrari SF90 XX Stradale Sports Car",
+      "links": [
+        {
+          "text": "Skip to the end of the images gallery",
+          "href": "/saudi-en/ferrari-sf90-xx-stradale-sports-car-77254"
+        },
+        {
+          "text": "Skip to the beginning of the images gallery",
+          "href": "/saudi-en/ferrari-sf90-xx-stradale-sports-car-77254"
+        },
+        {
+          "text": "Learn More",
+          "href": "/saudi-en/new"
+        },
+        {
+          "text": "-",
+          "href": "(button)"
+        },
+        {
+          "text": "+",
+          "href": "(button)"
+        },
+        {
+          "text": "Add to Cart",
+          "href": "(button)"
+        },
+        {
+          "text": "Add to Wish List",
+          "href": "void(0)"
+        },
+        {
+          "text": "Deliveries and Returns",
+          "href": "/saudi-en/delivery-information"
+        },
+        {
+          "text": "LEGO® Dragonborn Paladin Key Chain",
+          "href": "/saudi-en/dragonborn-paladin-key-chain-854331"
+        },
+        {
+          "text": "Add To Cart",
+          "href": "(button)"
+        },
+        {
+          "text": "ADD TO WISHLIST",
+          "href": "(button)"
+        },
+        {
+          "text": "Downton Abbey",
+          "href": "/saudi-en/downton-abbey-21373"
+        },
+        {
+          "text": "Doctor Doom Bust",
+          "href": "/saudi-en/doctor-doom-bust-76345"
+        },
+        {
+          "text": "LEGO® Drift & Raven Figures",
+          "href": "/saudi-en/drift-and-raven-figures-40884"
+        },
+        {
+          "text": "LEGO® Willy Wonka & the Chocolate Factory",
+          "href": "/saudi-en/willy-wonka-and-the-chocolate-factory-21360"
+        },
+        {
+          "text": "ADD TO WISH LIST",
+          "href": "void(0)"
+        },
+        {
+          "text": "LEGO® High-Speed Train",
+          "href": "/saudi-en/high-speed-train-40518"
+        },
+        {
+          "text": "LEGO® Kai's Elemental Fire Mech",
+          "href": "/saudi-en/kais-elemental-fire-mech-71808"
+        },
+        {
+          "text": "LEGO® Mario Kart™ – Toad's Garage",
+          "href": "/saudi-en/mario-kart-toads-garage-72035"
+        },
+        {
+          "text": "LEGO® Police Prisoner Transport Van",
+          "href": "/saudi-en/police-prisoner-transport-van-60479"
+        },
+        {
+          "text": "LEGO® 3in1 space shuttle adventure",
+          "href": "/saudi-en/3in1-space-shuttle-adventure-10422"
+        },
+        {
+          "text": "LEGO® 3 in 1 Modern Family House with Figures",
+          "href": "/saudi-en/3-in-1-modern-family-house-with-figures-10470"
+        },
+        {
+          "text": "BMW M3 (E30)",
+          "href": "/saudi-en/bmw-m3-e30-77263"
+        },
+        {
+          "text": "LEGO® Eeyore Key Chain",
+          "href": "/saudi-en/eeyore-key-chain-854203"
+        },
+        {
+          "text": "LEGO® Monster Jam™ ThunderROARus™ Pull-Back",
+          "href": "/saudi-en/monster-jam-thunderroarus-pull-back-42200"
+        }
+      ],
+      "images": [
+        {
+          "alt": "LEGO® Ferrari SF90 XX Stradale Sports Car",
+          "file": "77254_P1.jpg"
+        },
+        {
+          "alt": "LEGO® Ferrari SF90 XX Stradale Sports Car",
+          "file": "77254_P10.jpg"
+        },
+        {
+          "alt": "LEGO® Ferrari SF90 XX Stradale Sports Car",
+          "file": "77254_P2.jpg"
+        },
+        {
+          "alt": "LEGO® Ferrari SF90 XX Stradale Sports Car",
+          "file": "77254_P1.jpg"
+        },
+        {
+          "alt": "LEGO® Ferrari SF90 XX Stradale Sports Car",
+          "file": "77254_P2.jpg"
+        },
+        {
+          "alt": "LEGO® Ferrari SF90 XX Stradale Sports Car",
+          "file": "77254_P3.jpg"
+        },
+        {
+          "alt": "LEGO® Ferrari SF90 XX Stradale Sports Car",
+          "file": "77254_P4.jpg"
+        },
+        {
+          "alt": "LEGO® Ferrari SF90 XX Stradale Sports Car",
+          "file": "77254_P5.jpg"
+        },
+        {
+          "alt": "LEGO® Ferrari SF90 XX Stradale Sports Car",
+          "file": "77254_P6.jpg"
+        },
+        {
+          "alt": "LEGO® Ferrari SF90 XX Stradale Sports Car",
+          "file": "77254_P7.jpg"
+        },
+        {
+          "alt": "LEGO® Ferrari SF90 XX Stradale Sports Car",
+          "file": "77254_P8.jpg"
+        },
+        {
+          "alt": "LEGO® Ferrari SF90 XX Stradale Sports Car",
+          "file": "77254_P9.jpg"
+        },
+        {
+          "alt": "LEGO® Ferrari SF90 XX Stradale Sports Car",
+          "file": "77254_P10.jpg"
+        },
+        {
+          "alt": "",
+          "file": "speedchampions_logo_1.png"
+        },
+        {
+          "alt": "",
+          "file": "40758_P1.jpg"
+        },
+        {
+          "alt": "",
+          "file": "store.svg"
+        },
+        {
+          "alt": "LEGO® Ferrari SF90 XX Stradale Sports Car",
+          "file": "77254_P3.jpg"
+        },
+        {
+          "alt": "LEGO® Dragonborn Paladin Key Chain",
+          "file": "854331_p1.jpg"
+        },
+        {
+          "alt": "Downton Abbey",
+          "file": "21373-p1.jpg"
+        },
+        {
+          "alt": "Doctor Doom Bust",
+          "file": "76345_p1.jpg"
+        }
+      ],
+      "products": [
+        "LEGO® Dragonborn Paladin Key Chain",
+        "Downton Abbey",
+        "Doctor Doom Bust",
+        "LEGO® Drift & Raven Figures",
+        "LEGO® Willy Wonka & the Chocolate Factory",
+        "LEGO® High-Speed Train",
+        "LEGO® Kai's Elemental Fire Mech",
+        "LEGO® Mario Kart™ – Toad's Garage",
+        "LEGO® Police Prisoner Transport Van",
+        "LEGO® 3in1 space shuttle adventure",
+        "LEGO® 3 in 1 Modern Family House with Figures",
+        "BMW M3 (E30)",
+        "LEGO® Eeyore Key Chain",
+        "LEGO® Monster Jam™ ThunderROARus™ Pull-Back"
+      ],
+      "price": "SAR 250",
+      "addToCart": true
+    },
+    {
+      "url": "https://lego.saudiblocks.com/saudi-en/shop-by/interest/adults-welcome",
+      "title": "Shop LEGO® Sets for Adults | Official LEGO® Shop KSA",
+      "kind": "category",
+      "heading": "ADULTS WELCOME",
+      "links": [
+        {
+          "text": "Home",
+          "href": "/saudi-en/"
+        },
+        {
+          "text": "Shop by",
+          "href": "/saudi-en/shop-by"
+        },
+        {
+          "text": "Interests",
+          "href": "/saudi-en/shop-by/interest"
+        },
+        {
+          "text": "adults",
+          "href": "/saudi-en/shop-by/interest/adults-welcome"
+        },
+        {
+          "text": "LEGO® Technic",
+          "href": "/saudi-en/shop-by/themes/lego-technic"
+        },
+        {
+          "text": "cars",
+          "href": "/saudi-en/shop-by/interest/cars"
+        },
+        {
+          "text": "LEGO® Architecture",
+          "href": "/saudi-en/shop-by/themes/lego-architecture"
+        },
+        {
+          "text": "LEGO® Art",
+          "href": "/saudi-en/shop-by/themes/lego-art"
+        },
+        {
+          "text": "LEGO® Botanical Collection",
+          "href": "/saudi-en/shop-by/themes/botanical-collection"
+        },
+        {
+          "text": "Star Wars™",
+          "href": "/saudi-en/shop-by/themes/lego-star-wars"
+        },
+        {
+          "text": "Doctor Doom Collectors Edition",
+          "href": "/saudi-en/doctor-doom-collectors-edition-67021"
+        },
+        {
+          "text": "PreOrder",
+          "href": "(button)"
+        },
+        {
+          "text": "Add to Wish List",
+          "href": "void(0)"
+        },
+        {
+          "text": "Vincent van Gogh – Almond Blossom",
+          "href": "/saudi-en/vincent-van-gogh-almond-blossom-31222"
+        },
+        {
+          "text": "French Bulldog Puppy",
+          "href": "/saudi-en/french-bulldog-puppy-11394"
+        },
+        {
+          "text": "Dragon Ball: Shenron & Goku",
+          "href": "/saudi-en/dragon-ball-shenron-goku-11390"
+        },
+        {
+          "text": "Venetian Neighbourhood",
+          "href": "/saudi-en/venetian-neighbourhood-11388"
+        },
+        {
+          "text": "The Joker™ Wall Art Comic Cover",
+          "href": "/saudi-en/the-joker-wall-art-comic-cover-67012"
+        },
+        {
+          "text": "Darth Vader™ 2 in 1 Wall Art",
+          "href": "/saudi-en/darth-vader-2-in-1-wall-art-75466"
+        },
+        {
+          "text": "Sagrada Família",
+          "href": "/saudi-en/sagrada-familia-21065"
+        },
+        {
+          "text": "Mayor Manor",
+          "href": "/saudi-en/mayor-manor-11383"
+        },
+        {
+          "text": "Add to Cart",
+          "href": "(button)"
+        },
+        {
+          "text": "LEGO® Tintin® Moon Rocket",
+          "href": "/saudi-en/tintin-moon-rocket-21367"
+        },
+        {
+          "text": "Mario Kart™ – Luigi & Mach 8",
+          "href": "/saudi-en/mario-kart-luigi-mach-8-72050"
+        },
+        {
+          "text": "Yoda™ Bust",
+          "href": "/saudi-en/yoda-bust-75438"
+        },
+        {
+          "text": "LEGO® Toy Story Slinky Dog Bookends",
+          "href": "/saudi-en/toy-story-slinky-dog-bookends-43301"
+        },
+        {
+          "text": "Peanuts: Snoopy's Doghouse",
+          "href": "/saudi-en/peanuts-snoopy-s-doghouse-21368"
+        },
+        {
+          "text": "S.H.I.E.L.D. Helicarrier",
+          "href": "/saudi-en/shield-helicarrier-76354"
+        },
+        {
+          "text": "LEGO® Young T. rex Transport Truck",
+          "href": "/saudi-en/young-t-rex-transport-truck-77978"
+        },
+        {
+          "text": "Jurassic Park Jeep® Wrangler",
+          "href": "/saudi-en/jurassic-park-jeep-wrangler-77984"
+        },
+        {
+          "text": "Road Bike",
+          "href": "/saudi-en/road-bike-11380"
+        },
+        {
+          "text": "Woodland Mushrooms",
+          "href": "/saudi-en/woodland-mushrooms-11505"
+        },
+        {
+          "text": "New York City – The Big Apple",
+          "href": "/saudi-en/new-york-city-the-big-apple-21066"
+        },
+        {
+          "text": "Fast and Furious Dodge Charger R/T Car",
+          "href": "/saudi-en/fast-and-furious-dodge-charger-rt-car-42231"
+        },
+        {
+          "text": "Shrek, Donkey & Puss in Boots",
+          "href": "/saudi-en/shrek-donkey-and-puss-in-boots-72423"
+        },
+        {
+          "text": "The Mandalorian's N-1 Starfighter™",
+          "href": "/saudi-en/the-mandalorians-n-1-starfighter-75442"
+        },
+        {
+          "text": "The Lord of the Rings: Minas Tirith™",
+          "href": "/saudi-en/the-lord-of-the-rings-minas-tirith-11377"
+        },
+        {
+          "text": "2",
+          "href": "/saudi-en/shop-by/interest/adults-welcome"
+        },
+        {
+          "text": "3",
+          "href": "/saudi-en/shop-by/interest/adults-welcome"
+        },
+        {
+          "text": "4",
+          "href": "/saudi-en/shop-by/interest/adults-welcome"
+        },
+        {
+          "text": "5",
+          "href": "/saudi-en/shop-by/interest/adults-welcome"
+        },
+        {
+          "text": "10",
+          "href": "/saudi-en/shop-by/interest/adults-welcome"
+        },
+        {
+          "text": "Next",
+          "href": "/saudi-en/shop-by/interest/adults-welcome"
+        },
+        {
+          "text": "In Stock Online 123",
+          "href": "/saudi-en/shop-by/interest/adults-welcome"
+        },
+        {
+          "text": "4+ 1",
+          "href": "/saudi-en/shop-by/interest/adults-welcome"
+        },
+        {
+          "text": "8+ 3",
+          "href": "/saudi-en/shop-by/interest/adults-welcome"
+        },
+        {
+          "text": "12+ 1",
+          "href": "/saudi-en/shop-by/interest/adults-welcome"
+        },
+        {
+          "text": "16+ 1",
+          "href": "/saudi-en/shop-by/interest/adults-welcome"
+        },
+        {
+          "text": "18+ 224",
+          "href": "/saudi-en/shop-by/interest/adults-welcome"
+        },
+        {
+          "text": "LEGO® POKéMON™ 7",
+          "href": "/saudi-en/shop-by/interest/adults-welcome"
+        },
+        {
+          "text": "SUPER HEROES 2",
+          "href": "/saudi-en/shop-by/interest/adults-welcome"
+        },
+        {
+          "text": "Architecture 10",
+          "href": "/saudi-en/shop-by/interest/adults-welcome"
+        },
+        {
+          "text": "Batman™ 1",
+          "href": "/saudi-en/shop-by/interest/adults-welcome"
+        },
+        {
+          "text": "Botanical Collection 23",
+          "href": "/saudi-en/shop-by/interest/adults-welcome"
+        },
+        {
+          "text": "DC 1",
+          "href": "/saudi-en/shop-by/interest/adults-welcome"
+        },
+        {
+          "text": "Disney™ 11",
+          "href": "/saudi-en/shop-by/interest/adults-welcome"
+        },
+        {
+          "text": "Harry Potter™ 6",
+          "href": "/saudi-en/shop-by/interest/adults-welcome"
+        },
+        {
+          "text": "Ideas 34",
+          "href": "/saudi-en/shop-by/interest/adults-welcome"
+        },
+        {
+          "text": "Jurassic World™ 4",
+          "href": "/saudi-en/shop-by/interest/adults-welcome"
+        },
+        {
+          "text": "LEGO® Art 12",
+          "href": "/saudi-en/shop-by/interest/adults-welcome"
+        }
+      ],
+      "images": [
+        {
+          "alt": "Doctor Doom Collectors Edition",
+          "file": "67021-p1.jpg"
+        },
+        {
+          "alt": "Vincent van Gogh – Almond Blossom",
+          "file": "31222-p1.jpg"
+        },
+        {
+          "alt": "French Bulldog Puppy",
+          "file": "11394-p1.jpg"
+        },
+        {
+          "alt": "Dragon Ball: Shenron & Goku",
+          "file": "11390-p1.jpg"
+        },
+        {
+          "alt": "Venetian Neighbourhood",
+          "file": "11388-p1.jpg"
+        },
+        {
+          "alt": "The Joker™ Wall Art Comic Cover",
+          "file": "67012-p1.jpg"
+        },
+        {
+          "alt": "Darth Vader™ 2 in 1 Wall Art",
+          "file": "75466-p1.jpg"
+        },
+        {
+          "alt": "Sagrada Família",
+          "file": "21065_p1.jpg"
+        },
+        {
+          "alt": "Mayor Manor",
+          "file": "11383-p1.jpg"
+        },
+        {
+          "alt": "LEGO® Tintin® Moon Rocket",
+          "file": "21367_p1.jpg"
+        },
+        {
+          "alt": "Mario Kart™ – Luigi & Mach 8",
+          "file": "72050_p1.jpg"
+        },
+        {
+          "alt": "Yoda™ Bust",
+          "file": "75438_p1.jpg"
+        },
+        {
+          "alt": "LEGO® Toy Story Slinky Dog Bookends",
+          "file": "43301_p1_1.jpg"
+        },
+        {
+          "alt": "Peanuts: Snoopy's Doghouse",
+          "file": "21368_p1.jpg"
+        },
+        {
+          "alt": "S.H.I.E.L.D. Helicarrier",
+          "file": "76354_p1.jpg"
+        },
+        {
+          "alt": "LEGO® Young T. rex Transport Truck",
+          "file": "77978_p1.jpg"
+        },
+        {
+          "alt": "Jurassic Park Jeep® Wrangler",
+          "file": "77984_p1.jpg"
+        },
+        {
+          "alt": "Road Bike",
+          "file": "11380_p1.jpg"
+        }
+      ],
+      "productCount": 230,
+      "products": [
+        "Doctor Doom Collectors Edition",
+        "Vincent van Gogh – Almond Blossom",
+        "French Bulldog Puppy",
+        "Dragon Ball: Shenron & Goku",
+        "Venetian Neighbourhood",
+        "The Joker™ Wall Art Comic Cover",
+        "Darth Vader™ 2 in 1 Wall Art",
+        "Sagrada Família",
+        "Mayor Manor",
+        "LEGO® Tintin® Moon Rocket",
+        "Mario Kart™ – Luigi & Mach 8",
+        "Yoda™ Bust",
+        "LEGO® Toy Story Slinky Dog Bookends",
+        "Peanuts: Snoopy's Doghouse",
+        "S.H.I.E.L.D. Helicarrier",
+        "LEGO® Young T. rex Transport Truck",
+        "Jurassic Park Jeep® Wrangler",
+        "Road Bike",
+        "Woodland Mushrooms",
+        "New York City – The Big Apple"
+      ]
+    },
+    {
+      "url": "https://lego.saudiblocks.com/saudi-en/dragon-ball-shenron-goku-11390",
+      "title": "Dragon Ball: Shenron & Goku 11390 | LEGO® KSA",
+      "kind": "product",
+      "heading": "Dragon Ball: Shenron & Goku",
+      "links": [
+        {
+          "text": "Skip to the end of the images gallery",
+          "href": "/saudi-en/dragon-ball-shenron-goku-11390"
+        },
+        {
+          "text": "Skip to the beginning of the images gallery",
+          "href": "/saudi-en/dragon-ball-shenron-goku-11390"
+        },
+        {
+          "text": "Learn More",
+          "href": "/saudi-en/new"
+        },
+        {
+          "text": "-",
+          "href": "(button)"
+        },
+        {
+          "text": "+",
+          "href": "(button)"
+        },
+        {
+          "text": "PreOrder",
+          "href": "(button)"
+        },
+        {
+          "text": "Add to Wish List",
+          "href": "void(0)"
+        },
+        {
+          "text": "Deliveries and Returns",
+          "href": "/saudi-en/delivery-information"
+        },
+        {
+          "text": "LEGO® Ferrari SF90 XX Stradale Sports Car",
+          "href": "/saudi-en/ferrari-sf90-xx-stradale-sports-car-77254"
+        },
+        {
+          "text": "Add To Cart",
+          "href": "(button)"
+        },
+        {
+          "text": "ADD TO WISHLIST",
+          "href": "(button)"
+        },
+        {
+          "text": "LEGO® Dragonborn Paladin Key Chain",
+          "href": "/saudi-en/dragonborn-paladin-key-chain-854331"
+        },
+        {
+          "text": "Downton Abbey",
+          "href": "/saudi-en/downton-abbey-21373"
+        },
+        {
+          "text": "Doctor Doom Bust",
+          "href": "/saudi-en/doctor-doom-bust-76345"
+        },
+        {
+          "text": "LEGO® Drift & Raven Figures",
+          "href": "/saudi-en/drift-and-raven-figures-40884"
+        },
+        {
+          "text": "LEGO® Rides – Gaming Race Car",
+          "href": "/saudi-en/rides-gaming-race-car-60484"
+        },
+        {
+          "text": "Add to Cart",
+          "href": "(button)"
+        },
+        {
+          "text": "ADD TO WISH LIST",
+          "href": "void(0)"
+        },
+        {
+          "text": "McLaren Mastercard F1® Team Lando Norris Helmet",
+          "href": "/saudi-en/mclaren-mastercard-f1-team-lando-norris-helmet-43023"
+        },
+        {
+          "text": "LEGO® Epic Battle: Spider-Man vs. Sandman",
+          "href": "/saudi-en/epic-battle-spider-man-vs-sandman-76334"
+        },
+        {
+          "text": "LEGO® Monster Jam™ Sparkle Smash™ Pull-Back",
+          "href": "/saudi-en/monster-jam-sparkle-smash-pull-back-42220"
+        },
+        {
+          "text": "Pizza Delivery Experience with Vehicles",
+          "href": "/saudi-en/pizza-delivery-experience-with-vehicles-60496"
+        },
+        {
+          "text": "Hanging Golden Pothos",
+          "href": "/saudi-en/hanging-golden-pothos-11512"
+        },
+        {
+          "text": "LEGO® Visa Cash App RB VCARB 01 F1® Race Car",
+          "href": "/saudi-en/visa-cash-app-rb-vcarb-01-f1-race-car-77246"
+        },
+        {
+          "text": "LEGO® The Pale Garden",
+          "href": "/saudi-en/the-pale-garden-21586"
+        },
+        {
+          "text": "LEGO® Express Passenger Train",
+          "href": "/saudi-en/express-passenger-train-60337"
+        },
+        {
+          "text": "75691",
+          "href": "/saudi-en/75691"
+        }
+      ],
+      "images": [
+        {
+          "alt": "Dragon Ball: Shenron & Goku",
+          "file": "11390-p1.jpg"
+        },
+        {
+          "alt": "Dragon Ball: Shenron & Goku",
+          "file": "11390-p10.jpg"
+        },
+        {
+          "alt": "Dragon Ball: Shenron & Goku",
+          "file": "11390-p2.jpg"
+        },
+        {
+          "alt": "Dragon Ball: Shenron & Goku",
+          "file": "11390-p1.jpg"
+        },
+        {
+          "alt": "Dragon Ball: Shenron & Goku",
+          "file": "11390-p2.jpg"
+        },
+        {
+          "alt": "Dragon Ball: Shenron & Goku",
+          "file": "11390-p3.jpg"
+        },
+        {
+          "alt": "Dragon Ball: Shenron & Goku",
+          "file": "11390-p4.jpg"
+        },
+        {
+          "alt": "Dragon Ball: Shenron & Goku",
+          "file": "11390-p5.jpg"
+        },
+        {
+          "alt": "Dragon Ball: Shenron & Goku",
+          "file": "11390-p6.jpg"
+        },
+        {
+          "alt": "Dragon Ball: Shenron & Goku",
+          "file": "11390-p7.jpg"
+        },
+        {
+          "alt": "Dragon Ball: Shenron & Goku",
+          "file": "11390-p8.jpg"
+        },
+        {
+          "alt": "Dragon Ball: Shenron & Goku",
+          "file": "11390-p9.jpg"
+        },
+        {
+          "alt": "Dragon Ball: Shenron & Goku",
+          "file": "11390-p10.jpg"
+        },
+        {
+          "alt": "",
+          "file": "ICONS_theme_logo.png"
+        },
+        {
+          "alt": "",
+          "file": "40758_P1.jpg"
+        },
+        {
+          "alt": "",
+          "file": "store.svg"
+        },
+        {
+          "alt": "Dragon Ball: Shenron & Goku",
+          "file": "11390-p2.jpg"
+        },
+        {
+          "alt": "LEGO® Ferrari SF90 XX Stradale Sports Car",
+          "file": "77254_P1.jpg"
+        },
+        {
+          "alt": "LEGO® Dragonborn Paladin Key Chain",
+          "file": "854331_p1.jpg"
+        },
+        {
+          "alt": "Downton Abbey",
+          "file": "21373-p1.jpg"
+        }
+      ],
+      "products": [
+        "LEGO® Ferrari SF90 XX Stradale Sports Car",
+        "LEGO® Dragonborn Paladin Key Chain",
+        "Downton Abbey",
+        "Doctor Doom Bust",
+        "LEGO® Drift & Raven Figures",
+        "LEGO® Rides – Gaming Race Car",
+        "McLaren Mastercard F1® Team Lando Norris Helmet",
+        "LEGO® Epic Battle: Spider-Man vs. Sandman",
+        "LEGO® Monster Jam™ Sparkle Smash™ Pull-Back",
+        "Pizza Delivery Experience with Vehicles",
+        "Hanging Golden Pothos",
+        "LEGO® Visa Cash App RB VCARB 01 F1® Race Car",
+        "LEGO® The Pale Garden",
+        "LEGO® Express Passenger Train",
+        "75691"
+      ],
+      "price": "SAR 250",
+      "addToCart": true
+    },
+    {
+      "url": "https://lego.saudiblocks.com/saudi-en/epic-battle-spider-man-vs-sandman-76334",
+      "title": "LEGO ǀ Marvel Epic Battle: Spider-Man vs. Sandman Set 76334",
+      "kind": "product",
+      "heading": "LEGO® Epic Battle: Spider-Man vs. Sandman",
+      "links": [
+        {
+          "text": "Skip to the end of the images gallery",
+          "href": "/saudi-en/epic-battle-spider-man-vs-sandman-76334"
+        },
+        {
+          "text": "Skip to the beginning of the images gallery",
+          "href": "/saudi-en/epic-battle-spider-man-vs-sandman-76334"
+        },
+        {
+          "text": "Learn More",
+          "href": "/saudi-en/new"
+        },
+        {
+          "text": "-",
+          "href": "(button)"
+        },
+        {
+          "text": "+",
+          "href": "(button)"
+        },
+        {
+          "text": "Add to Cart",
+          "href": "(button)"
+        },
+        {
+          "text": "Add to Wish List",
+          "href": "void(0)"
+        },
+        {
+          "text": "Deliveries and Returns",
+          "href": "/saudi-en/delivery-information"
+        },
+        {
+          "text": "Dragon Ball: Shenron & Goku",
+          "href": "/saudi-en/dragon-ball-shenron-goku-11390"
+        },
+        {
+          "text": "PreOrder",
+          "href": "(button)"
+        },
+        {
+          "text": "ADD TO WISHLIST",
+          "href": "(button)"
+        },
+        {
+          "text": "LEGO® Ferrari SF90 XX Stradale Sports Car",
+          "href": "/saudi-en/ferrari-sf90-xx-stradale-sports-car-77254"
+        },
+        {
+          "text": "Add To Cart",
+          "href": "(button)"
+        },
+        {
+          "text": "LEGO® Dragonborn Paladin Key Chain",
+          "href": "/saudi-en/dragonborn-paladin-key-chain-854331"
+        },
+        {
+          "text": "Downton Abbey",
+          "href": "/saudi-en/downton-abbey-21373"
+        },
+        {
+          "text": "Doctor Doom Bust",
+          "href": "/saudi-en/doctor-doom-bust-76345"
+        },
+        {
+          "text": "LEGO® Drift & Raven Figures",
+          "href": "/saudi-en/drift-and-raven-figures-40884"
+        },
+        {
+          "text": "Avengers: Doomsday Quinjet",
+          "href": "/saudi-en/avengers-doomsday-quinjet-76347"
+        },
+        {
+          "text": "ADD TO WISH LIST",
+          "href": "void(0)"
+        },
+        {
+          "text": "LEGO® Typewriter with Flowers",
+          "href": "/saudi-en/typewriter-with-flowers-31169"
+        },
+        {
+          "text": "LEGO® Loki Key Chain",
+          "href": "/saudi-en/loki-key-chain-854294"
+        },
+        {
+          "text": "LEGO® Lucky & Penny 101 Dalmatians Puppies",
+          "href": "/saudi-en/lucky-and-penny-101-dalmatians-puppies-43271"
+        },
+        {
+          "text": "Music Decor Piano with Cat",
+          "href": "/saudi-en/music-decor-piano-with-cat-31392"
+        },
+        {
+          "text": "LEGO® Nether & End Portal Journey",
+          "href": "/saudi-en/nether-and-end-portal-journey-21584"
+        },
+        {
+          "text": "LEGO® Ice Cream & Balloon Stand",
+          "href": "/saudi-en/ice-cream-and-balloon-stand-42692"
+        },
+        {
+          "text": "LEGO® Panda Sanctuary Animal Care",
+          "href": "/saudi-en/panda-sanctuary-animal-care-42648"
+        },
+        {
+          "text": "LEGO® 3in1 space shuttle adventure",
+          "href": "/saudi-en/3in1-space-shuttle-adventure-10422"
+        },
+        {
+          "text": "LEGO® Peely & Sparkplug's Camp",
+          "href": "/saudi-en/peely-and-sparkplugs-camp-77075"
+        }
+      ],
+      "images": [
+        {
+          "alt": "LEGO® Epic Battle: Spider-Man vs. Sandman",
+          "file": "76334_p1.jpg"
+        },
+        {
+          "alt": "LEGO® Epic Battle: Spider-Man vs. Sandman",
+          "file": "76334_p9.jpg"
+        },
+        {
+          "alt": "LEGO® Epic Battle: Spider-Man vs. Sandman",
+          "file": "76334_p2.jpg"
+        },
+        {
+          "alt": "LEGO® Epic Battle: Spider-Man vs. Sandman",
+          "file": "76334_p1.jpg"
+        },
+        {
+          "alt": "LEGO® Epic Battle: Spider-Man vs. Sandman",
+          "file": "76334_p2.jpg"
+        },
+        {
+          "alt": "LEGO® Epic Battle: Spider-Man vs. Sandman",
+          "file": "76334_p3.jpg"
+        },
+        {
+          "alt": "LEGO® Epic Battle: Spider-Man vs. Sandman",
+          "file": "76334_p4.jpg"
+        },
+        {
+          "alt": "LEGO® Epic Battle: Spider-Man vs. Sandman",
+          "file": "76334_p5.jpg"
+        },
+        {
+          "alt": "LEGO® Epic Battle: Spider-Man vs. Sandman",
+          "file": "76334_p6.jpg"
+        },
+        {
+          "alt": "LEGO® Epic Battle: Spider-Man vs. Sandman",
+          "file": "76334_p7.jpg"
+        },
+        {
+          "alt": "LEGO® Epic Battle: Spider-Man vs. Sandman",
+          "file": "76334_p8.jpg"
+        },
+        {
+          "alt": "LEGO® Epic Battle: Spider-Man vs. Sandman",
+          "file": "76334_p9.jpg"
+        },
+        {
+          "alt": "",
+          "file": "marvel_logo_1.png"
+        },
+        {
+          "alt": "",
+          "file": "40758_P1.jpg"
+        },
+        {
+          "alt": "",
+          "file": "store.svg"
+        },
+        {
+          "alt": "LEGO® Epic Battle: Spider-Man vs. Sandman",
+          "file": "76334_p2.jpg"
+        },
+        {
+          "alt": "Dragon Ball: Shenron & Goku",
+          "file": "11390-p1.jpg"
+        },
+        {
+          "alt": "LEGO® Ferrari SF90 XX Stradale Sports Car",
+          "file": "77254_P1.jpg"
+        },
+        {
+          "alt": "LEGO® Dragonborn Paladin Key Chain",
+          "file": "854331_p1.jpg"
+        },
+        {
+          "alt": "Downton Abbey",
+          "file": "21373-p1.jpg"
+        }
+      ],
+      "products": [
+        "Dragon Ball: Shenron & Goku",
+        "LEGO® Ferrari SF90 XX Stradale Sports Car",
+        "LEGO® Dragonborn Paladin Key Chain",
+        "Downton Abbey",
+        "Doctor Doom Bust",
+        "LEGO® Drift & Raven Figures",
+        "Avengers: Doomsday Quinjet",
+        "LEGO® Typewriter with Flowers",
+        "LEGO® Loki Key Chain",
+        "LEGO® Lucky & Penny 101 Dalmatians Puppies",
+        "Music Decor Piano with Cat",
+        "LEGO® Nether & End Portal Journey",
+        "LEGO® Ice Cream & Balloon Stand",
+        "LEGO® Panda Sanctuary Animal Care",
+        "LEGO® 3in1 space shuttle adventure",
+        "LEGO® Peely & Sparkplug's Camp"
+      ],
+      "price": "SAR 250",
+      "addToCart": true
+    }
+  ],
+  "ai": {
+    "understanding": {
+      "summary": "The recently-viewed feature tracks products opened by the user across the website (from categories, home page, or recommendations) and displays them in a recently viewed section on product detail pages. The system should correctly update and show these previously visited items in sequence as the user navigates through different pages.",
+      "rules": [
+        {
+          "id": "R1",
+          "text": "When a user visits a product detail page, a recently viewed section must appear further down the page displaying the items the user previously opened.",
+          "quote": "after you move to downward page here it is showing a recently view section Under this recently view check section Uh whatever the item we open May user open that it is showing"
+        },
+        {
+          "id": "R2",
+          "text": "Opening items through different navigation paths (such as the home page, categories, or recommendation sections) must still correctly record and display those items in the recently viewed section.",
+          "quote": "I am clicked on many different ways like I selected some item from recommended For you section I go to some category and open some item Or I go to the home page and open Uh some items so those are item I open are show in the recently view"
+        }
+      ],
+      "questions": [
+        {
+          "id": "Q1",
+          "text": "What is the maximum number of items that should be stored and displayed in the recently viewed section?",
+          "why": "Knowing the capacity limit ensures we test boundary conditions when the list exceeds its maximum capacity."
+        },
+        {
+          "id": "Q2",
+          "text": "Should duplicate visits to the same product update its position to the front of the recently viewed list, or should each product only appear once?",
+          "why": "This defines the exact sorting and deduplication logic expected of the recently viewed component."
+        }
+      ]
+    },
+    "answers": {
+      "Q1": "that i also dont know but you can try for 10 item ",
+      "Q2": "no duplicate should allown to show in the recently view section\nyes check the sorting and deduplication as well "
+    },
+    "chosenChecks": [],
+    "feedback": []
+  },
+  "testCases": [
+    "TC-PDP-001",
+    "TC-PDP-002",
+    "TC-PDP-003"
+  ]
+}
