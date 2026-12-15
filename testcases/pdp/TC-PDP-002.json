@@ -12,14 +12,16 @@
   "automation": "automated",
   "spec": "tests/pdp/tc-pdp-002.spec.ts",
   "steps": [
-    "Open /saudi-en/",
-    "Click lon any item ",
-    "Click link 'store logo' to return home",
-    "Click on the same item which open previously from home page",
-    "Scroll down to the recently viewed section and verify the item appears only once"
+    "Open the home page",
+    "Open any product",
+    "Open any product from \"Recommended For You\"",
+    "Open the first product again",
+    "Open a third product from \"Recommended For You\"",
+    "\"Recently Viewed\" lists the products opened before",
+    "No product is listed twice in \"Recently Viewed\""
   ],
-  "expected": "The recently viewed section contains no duplicate entries for the same product.",
+  "expected": "Every opened product is listed once in Recently Viewed, even the one opened twice.",
   "source": "feature-recording",
   "recording": "docs/features/recently-view-recommended/2026-12-15-6fo836/README.md",
-  "notes": "Proposed by AI from a feature recording and approved by the tester. Covers: R1. Plan: specs/recently-view-recommended.plan.md scenario 1.2. Playwright code generated from the plan (rule-based)."
+  "notes": "Proposed by AI from a feature recording and approved by the tester. Covers: R1. Plan: specs/recently-view-recommended.plan.md scenario 1.2. Playwright code generated from the plan (rule-based). Rewritten 2026-12-15: opens ANY product at run time (home-page products change), and checks the Recently Viewed block against the products really opened."
 }

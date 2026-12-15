@@ -12,19 +12,34 @@ test.describe("recently-view-recommended", () => {
       await R.open(page, "/saudi-en/");
     });
 
-    // 2. Open Doctor Doom Bust product
-    await visualStep(page, "Open Doctor Doom Bust product", async () => {
-      await R.click(page, "Doctor Doom Bust");
+    // 2. Open any product
+    await visualStep(page, "Open any product", async () => {
+      await R.openAnyProduct(page);
     });
 
-    // 3. Return to home page
-    await visualStep(page, "Return to home page", async () => {
-      await R.open(page, "/saudi-en/");
+    // 3. Open any product from "Recommended For You"
+    await visualStep(page, "Open any product from \"Recommended For You\"", async () => {
+      await R.openAnyProduct(page, "Recommended For You");
     });
 
-    // 4. Open Doctor Doom Bust product a second time
-    await visualStep(page, "Open Doctor Doom Bust product a second time", async () => {
-      await R.click(page, "Doctor Doom Bust");
+    // 4. Open the first product again
+    await visualStep(page, "Open the first product again", async () => {
+      await R.reopenProduct(page, 1);
+    });
+
+    // 5. Open a third product from "Recommended For You"
+    await visualStep(page, "Open a third product from \"Recommended For You\"", async () => {
+      await R.openAnyProduct(page, "Recommended For You");
+    });
+
+    // 6. "Recently Viewed" lists the products opened before
+    await visualStep(page, "\"Recently Viewed\" lists the products opened before", async () => {
+      await R.sectionShowsOpened(page, "Recently Viewed");
+    });
+
+    // 7. No product is listed twice in "Recently Viewed"
+    await visualStep(page, "No product is listed twice in \"Recently Viewed\"", async () => {
+      await R.sectionNoDuplicates(page, "Recently Viewed");
     });
   });
 });

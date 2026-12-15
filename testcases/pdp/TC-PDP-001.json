@@ -13,15 +13,15 @@
   "automation": "automated",
   "spec": "tests/pdp/tc-pdp-001.spec.ts",
   "steps": [
-    "Open /saudi-en/",
-    "go to Recommended Products section or any other section and ",
-    "Click on any item",
-    "Scroll down to verify the recently viewed section displays the opened item",
-    "Navigate to other product pages via categories or home page",
-    "Verify all recently opened items appear correctly in the recently viewed section"
+    "Open the home page",
+    "Open any product from the home page",
+    "Open any product from \"Recommended For You\"",
+    "Go back to the home page",
+    "Open another product from the home page",
+    "\"Recently Viewed\" lists the products opened before"
   ],
-  "expected": "The recently viewed section displays the products previously opened by the user in the correct sequence.",
+  "expected": "The Recently Viewed block lists every product opened in this test (the product open now may be left out).",
   "source": "feature-recording",
   "recording": "docs/features/recently-view-recommended/2026-12-15-6fo836/README.md",
-  "notes": "Proposed by AI from a feature recording and approved by the tester. Covers: R1, R2. Plan: specs/recently-view-recommended.plan.md scenario 1.1. Playwright code generated from the plan (rule-based)."
+  "notes": "Proposed by AI from a feature recording and approved by the tester. Covers: R1, R2. Plan: specs/recently-view-recommended.plan.md scenario 1.1. Playwright code generated from the plan (rule-based). Rewritten 2026-12-15: opens ANY product at run time (home-page products change), and checks the Recently Viewed block against the products really opened."
 }

@@ -12,14 +12,29 @@ test.describe("recently-view-recommended", () => {
       await R.open(page, "/saudi-en/");
     });
 
-    // 2. Click on Doctor Doom Bust product link
-    await visualStep(page, "Click on Doctor Doom Bust product link", async () => {
-      await R.click(page, "Doctor Doom Bust");
+    // 2. Open any product from the home page
+    await visualStep(page, "Open any product from the home page", async () => {
+      await R.openAnyProduct(page);
     });
 
-    // 3. Verify landing on product detail page
-    await visualStep(page, "Verify landing on product detail page", async () => {
-      await R.expectPageKind(page, "product");
+    // 3. Open any product from "Recommended For You"
+    await visualStep(page, "Open any product from \"Recommended For You\"", async () => {
+      await R.openAnyProduct(page, "Recommended For You");
+    });
+
+    // 4. Go back to the home page
+    await visualStep(page, "Go back to the home page", async () => {
+      await R.open(page, "/saudi-en/");
+    });
+
+    // 5. Open another product from the home page
+    await visualStep(page, "Open another product from the home page", async () => {
+      await R.openAnyProduct(page);
+    });
+
+    // 6. "Recently Viewed" lists the products opened before
+    await visualStep(page, "\"Recently Viewed\" lists the products opened before", async () => {
+      await R.sectionShowsOpened(page, "Recently Viewed");
     });
   });
 });
