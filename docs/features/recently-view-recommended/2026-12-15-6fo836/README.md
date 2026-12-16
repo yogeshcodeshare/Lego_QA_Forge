@@ -23,9 +23,9 @@ yes check the sorting and deduplication as well
 
 ## Test cases created
 
-- [TC-PDP-001](../../../../testcases/pdp/TC-PDP-001.json) Recently Viewed Section Displays Previously Opened Products
-- [TC-PDP-002](../../../../testcases/pdp/TC-PDP-002.json) Recently Viewed Section Deduplicates Repeated Product Views
-- [TC-PDP-003](../../../../testcases/pdp/TC-PDP-003.json) Recently Viewed Section Maximum Item Limit
+- [TC-PDP-RECENTLYVIEW-001](../../../../testcases/pdp/TC-PDP-RECENTLYVIEW-001.json) Recently Viewed Section Displays Previously Opened Products
+- [TC-PDP-RECENTLYVIEW-002](../../../../testcases/pdp/TC-PDP-RECENTLYVIEW-002.json) Recently Viewed Section Deduplicates Repeated Product Views
+- [TC-PDP-RECENTLYVIEW-003](../../../../testcases/pdp/TC-PDP-RECENTLYVIEW-003.json) Recently Viewed Section Maximum Item Limit
 
 ## Steps
 

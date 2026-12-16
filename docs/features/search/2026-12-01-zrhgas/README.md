@@ -37,15 +37,15 @@ no search result pop up
 
 ## Test cases created
 
-- [TC-HOME-007](../../../../testcases/home/TC-HOME-007.json) Verify Search Icon and Input Box Appearance
-- [TC-HOME-008](../../../../testcases/home/TC-HOME-008.json) Verify Autocomplete Behavior for Less Than 3 Characters (Bug)
-- [TC-HOME-009](../../../../testcases/home/TC-HOME-009.json) Verify Autocomplete Suggestions for 3+ Characters (Keywords and Products)
-- [TC-HOME-010](../../../../testcases/home/TC-HOME-010.json) Verify Autocomplete for a Complete Keyword
-- [TC-HOME-011](../../../../testcases/home/TC-HOME-011.json) Verify Clear Field Functionality
-- [TC-HOME-012](../../../../testcases/home/TC-HOME-012.json) Verify Search by SKU (Item Number)
-- [TC-HOME-013](../../../../testcases/home/TC-HOME-013.json) Verify Navigation to Product Detail Page from Autocomplete
-- [TC-HOME-014](../../../../testcases/home/TC-HOME-014.json) Verify Behavior for No Search Results (Bug/Enhancement)
-- [TC-HOME-015](../../../../testcases/home/TC-HOME-015.json) Verify Behavior for Empty Search Input and Enter Press
+- [TC-HOME-SEARCH-001](../../../../testcases/home/TC-HOME-SEARCH-001.json) Verify Search Icon and Input Box Appearance
+- [TC-HOME-SEARCH-002](../../../../testcases/home/TC-HOME-SEARCH-002.json) Verify Autocomplete Behavior for Less Than 3 Characters (Bug)
+- [TC-HOME-SEARCH-003](../../../../testcases/home/TC-HOME-SEARCH-003.json) Verify Autocomplete Suggestions for 3+ Characters (Keywords and Products)
+- [TC-HOME-SEARCH-004](../../../../testcases/home/TC-HOME-SEARCH-004.json) Verify Autocomplete for a Complete Keyword
+- [TC-HOME-SEARCH-005](../../../../testcases/home/TC-HOME-SEARCH-005.json) Verify Clear Field Functionality
+- [TC-HOME-SEARCH-006](../../../../testcases/home/TC-HOME-SEARCH-006.json) Verify Search by SKU (Item Number)
+- [TC-HOME-SEARCH-007](../../../../testcases/home/TC-HOME-SEARCH-007.json) Verify Navigation to Product Detail Page from Autocomplete
+- [TC-HOME-SEARCH-008](../../../../testcases/home/TC-HOME-SEARCH-008.json) Verify Behavior for No Search Results (Bug/Enhancement)
+- [TC-HOME-SEARCH-009](../../../../testcases/home/TC-HOME-SEARCH-009.json) Verify Behavior for Empty Search Input and Enter Press
 
 ## Steps
 

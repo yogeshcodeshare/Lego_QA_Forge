@@ -1286,14 +1286,14 @@
     "feedback": []
   },
   "testCases": [
-    "TC-HOME-007",
-    "TC-HOME-008",
-    "TC-HOME-009",
-    "TC-HOME-010",
-    "TC-HOME-011",
-    "TC-HOME-012",
-    "TC-HOME-013",
-    "TC-HOME-014",
-    "TC-HOME-015"
+    "TC-HOME-SEARCH-001",
+    "TC-HOME-SEARCH-002",
+    "TC-HOME-SEARCH-003",
+    "TC-HOME-SEARCH-004",
+    "TC-HOME-SEARCH-005",
+    "TC-HOME-SEARCH-006",
+    "TC-HOME-SEARCH-007",
+    "TC-HOME-SEARCH-008",
+    "TC-HOME-SEARCH-009"
   ]
 }

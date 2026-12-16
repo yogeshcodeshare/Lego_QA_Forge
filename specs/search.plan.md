@@ -12,7 +12,7 @@ Start: https://lego.saudiblocks.com/saudi-en/. Written by QA Forge from a record
 
 **Seed:** `tests/seed.spec.ts`
 
-#### 1.1 TC-HOME-007 Verify Search Icon and Input Box Appearance
+#### 1.1 TC-HOME-SEARCH-001 Verify Search Icon and Input Box Appearance
 
 **Scenario:** Clicking the search icon on the home page should reveal the search input box with the correct placeholder text.  
 **Priority:** p0 · **Suites:** sanity, regression · **Covers:** R1, R2
@@ -25,7 +25,7 @@ Start: https://lego.saudiblocks.com/saudi-en/. Written by QA Forge from a record
 **Expected Results:**
 - A search input box should appear, and its placeholder text should be 'Enter Keyword or Item'.
 
-#### 1.2 TC-HOME-008 Verify Autocomplete Behavior for Less Than 3 Characters (Bug)
+#### 1.2 TC-HOME-SEARCH-002 Verify Autocomplete Behavior for Less Than 3 Characters (Bug)
 
 **Scenario:** Typing less than 3 characters into the search box should not display autocomplete suggestions. Pressing Enter should not perform a search or navigate to a search results page, as per expected behavior. Current behavior is a bug.  
 **Priority:** p1 · **Suites:** regression · **Covers:** R3
@@ -41,7 +41,7 @@ Start: https://lego.saudiblocks.com/saudi-en/. Written by QA Forge from a record
 **Expected Results:**
 - No autocomplete suggestions should appear below the search bar. Pressing Enter should not trigger a search or navigate to a search results page. (Current behavior: Navigates to a search results page for 'BU' with 1597 products, which is a bug as per Q1 answer).
 
-#### 1.3 TC-HOME-009 Verify Autocomplete Suggestions for 3+ Characters (Keywords and Products)
+#### 1.3 TC-HOME-SEARCH-003 Verify Autocomplete Suggestions for 3+ Characters (Keywords and Products)
 
 **Scenario:** Typing 3 or more characters into the search box should display autocomplete suggestions, including both products and keywords.  
 **Priority:** p0 · **Suites:** sanity, regression · **Covers:** R3, R4
@@ -56,7 +56,7 @@ Start: https://lego.saudiblocks.com/saudi-en/. Written by QA Forge from a record
 **Expected Results:**
 - An autocomplete pop-up should appear, displaying product suggestions (with names and prices) and keyword suggestions related to 'bum'.
 
-#### 1.4 TC-HOME-010 Verify Autocomplete for a Complete Keyword
+#### 1.4 TC-HOME-SEARCH-004 Verify Autocomplete for a Complete Keyword
 
 **Scenario:** Typing a complete and relevant keyword should display specific product suggestions related to that keyword.  
 **Priority:** p1 · **Suites:** regression · **Covers:** R4
@@ -71,7 +71,7 @@ Start: https://lego.saudiblocks.com/saudi-en/. Written by QA Forge from a record
 **Expected Results:**
 - The autocomplete pop-up should display product suggestions like 'LEGO® Bumblebee Robot & Vehicle', 'LEGO® Costume Party with Unicorn & Fairy', and 'LEGO® Bumblebee'.
 
-#### 1.5 TC-HOME-011 Verify Clear Field Functionality
+#### 1.5 TC-HOME-SEARCH-005 Verify Clear Field Functionality
 
 **Scenario:** The search input box should contain a 'Clear Field' (cross) icon, and clicking it should clear the input field.  
 **Priority:** p0 · **Suites:** sanity, regression · **Covers:** R5
@@ -86,7 +86,7 @@ Start: https://lego.saudiblocks.com/saudi-en/. Written by QA Forge from a record
 **Expected Results:**
 - The search input field should be cleared after clicking the 'Clear Field' icon.
 
-#### 1.6 TC-HOME-012 Verify Search by SKU (Item Number)
+#### 1.6 TC-HOME-SEARCH-006 Verify Search by SKU (Item Number)
 
 **Scenario:** The search feature should support searching by SKU, displaying relevant product suggestions.  
 **Priority:** p0 · **Suites:** sanity, regression · **Covers:** R6
@@ -100,7 +100,7 @@ Start: https://lego.saudiblocks.com/saudi-en/. Written by QA Forge from a record
 **Expected Results:**
 - The autocomplete pop-up should display 'LEGO® Lotus Flowers' as a product suggestion when searching by its SKU '40647'.
 
-#### 1.7 TC-HOME-013 Verify Navigation to Product Detail Page from Autocomplete
+#### 1.7 TC-HOME-SEARCH-007 Verify Navigation to Product Detail Page from Autocomplete
 
 **Scenario:** Clicking a product suggestion in the autocomplete pop-up should navigate the user to that product's Product Detail Page (PDP).  
 **Priority:** p0 · **Suites:** sanity, regression · **Covers:** R7
@@ -116,7 +116,7 @@ Start: https://lego.saudiblocks.com/saudi-en/. Written by QA Forge from a record
 **Expected Results:**
 - The user should be navigated to the Product Detail Page for 'LEGO® Lotus Flowers' (URL: /saudi-en/lotus-flowers-40647).
 
-#### 1.8 TC-HOME-014 Verify Behavior for No Search Results (Bug/Enhancement)
+#### 1.8 TC-HOME-SEARCH-008 Verify Behavior for No Search Results (Bug/Enhancement)
 
 **Scenario:** Searching for a non-existent keyword or SKU should ideally show a 'No results found' validation message. Current behavior needs to be verified.  
 **Priority:** p2 · **Suites:** regression
@@ -133,7 +133,7 @@ Start: https://lego.saudiblocks.com/saudi-en/. Written by QA Forge from a record
 **Expected Results:**
 - The system should ideally display a clear 'No results found' message or similar validation. (As per Q2 answer, this functionality is not currently added and should be logged as a bug/enhancement). The current behavior should be documented.
 
-#### 1.9 TC-HOME-015 Verify Behavior for Empty Search Input and Enter Press
+#### 1.9 TC-HOME-SEARCH-009 Verify Behavior for Empty Search Input and Enter Press
 
 **Scenario:** Pressing Enter with an empty search input box should not perform a search or navigate away from the current page.  
 **Priority:** p1 · **Suites:** regression

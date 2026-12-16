@@ -1,0 +1,19 @@
+{
+  "id": "TC-HOME-LANGUAGE-001",
+  "title": "Language switch to Arabic",
+  "page": "home",
+  "feature": "language",
+  "priority": "p2",
+  "suites": [
+    "regression"
+  ],
+  "automation": "automated",
+  "spec": "tests/home/home.spec.ts",
+  "steps": [
+    "Open the home page",
+    "Click \"العربية\" in the header"
+  ],
+  "expected": "Arabic store (saudi-ar) opens, H1 in Arabic, layout right-to-left. Known finding: <html lang> is \"en\", should be \"ar\"",
+  "source": "manual-entry",
+  "legacyId": "TC-HOME-005"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "TC-HOME-IMAGES-001",
+  "title": "No broken images above the fold",
+  "page": "home",
+  "feature": "images",
+  "priority": "p2",
+  "suites": [
+    "regression"
+  ],
+  "automation": "automated",
+  "spec": "tests/home/home.spec.ts",
+  "steps": [
+    "Open the home page",
+    "Wait for images to finish loading"
+  ],
+  "expected": "No visible above-the-fold image has naturalWidth 0",
+  "source": "manual-entry",
+  "legacyId": "TC-HOME-006"
+}

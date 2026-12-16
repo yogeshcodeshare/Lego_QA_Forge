@@ -7,7 +7,7 @@ test.describe('Search', () => {
     await homePage.open();
   });
 
-  test('TC-SEARCH-001 Search with full product name', { tag: ['@sanity', '@smoke', '@regression', '@search', '@p0'] }, async ({ page, homePage, searchPage }) => {
+  test('TC-SEARCH-GEN-001 Search with full product name', { tag: ['@sanity', '@smoke', '@regression', '@search', '@p0'] }, async ({ page, homePage, searchPage }) => {
     const { keyword, expectedProduct } = data.search.byName;
     await visualStep(page, `Search "${keyword}"`, async () => {
       await homePage.search(keyword);
@@ -18,7 +18,7 @@ test.describe('Search', () => {
     });
   });
 
-  test('TC-SEARCH-002 Search with SKU', { tag: ['@sanity', '@regression', '@search', '@p1'] }, async ({ page, homePage }) => {
+  test('TC-SEARCH-GEN-002 Search with SKU', { tag: ['@sanity', '@regression', '@search', '@p1'] }, async ({ page, homePage }) => {
     const { sku, expectedProduct } = data.search.bySku;
     await visualStep(page, `Search SKU ${sku}`, async () => {
       await homePage.search(sku);
@@ -32,7 +32,7 @@ test.describe('Search', () => {
 
   // Finding F2 (2026-12-10): suggestions showed the product only for some spellings. Re-checked 2026-12-13: all
   // spellings work; this test keeps it that way.
-  test('TC-SEARCH-004 Search suggestions ignore upper and lower case', { tag: ['@regression', '@search', '@p1'] }, async ({ page, homePage }) => {
+  test('TC-SEARCH-GEN-004 Search suggestions ignore upper and lower case', { tag: ['@regression', '@search', '@p1'] }, async ({ page, homePage }) => {
     const { spellings, expectedProduct } = data.search.suggestions;
     for (const [i, spelling] of spellings.entries()) {
       if (i > 0) await homePage.open(); // a fresh page: the popup keeps the last results otherwise
@@ -43,7 +43,7 @@ test.describe('Search', () => {
     }
   });
 
-  test('TC-SEARCH-003 No results shows a friendly message', { tag: ['@regression', '@search', '@p2'] }, async ({ page, homePage, searchPage }) => {
+  test('TC-SEARCH-GEN-003 No results shows a friendly message', { tag: ['@regression', '@search', '@p2'] }, async ({ page, homePage, searchPage }) => {
     const { keyword } = data.search.noResults;
     await visualStep(page, `Search "${keyword}"`, async () => {
       await homePage.search(keyword);
