@@ -13,6 +13,8 @@ npm test                   # everything
 npm run test:sanity        # sanity suite
 npm run suite -- home-page # any suite from suites.json
 npm run report             # HTML report with step screenshots
+npm run report:allure      # Allure report of the last run (one HTML file); report:allure:pdf adds a PDF
+npm run aaa                # tests not laid out as Arrange / Act / Assert (also in npm run verify)
 ```
 
 Settings come from `qa-forge.project.json`. Override with `.env` (e.g. `BASE_URL` for staging).

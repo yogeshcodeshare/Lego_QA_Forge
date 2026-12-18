@@ -22,6 +22,11 @@
       "pattern": "^TC-[A-Z0-9]+(-[A-Z0-9]+)?-\\d{3}$",
       "description": "TC-<PAGE>-<FEATURE>-<NNN>, e.g. TC-HOME-SEARCH-001 (GEN when there is no feature). Older ids TC-<PAGE>-<NNN> stay valid. Must appear at the start of the Playwright test title."
     },
+    "legacyId": {
+      "type": "string",
+      "pattern": "^TC-[A-Z0-9]+(-[A-Z0-9]+)?-\\d{3}$",
+      "description": "The id this case had before it was renamed to TC-<PAGE>-<FEATURE>-<NNN>."
+    },
     "title": {
       "type": "string",
       "minLength": 3
@@ -98,11 +103,7 @@
       "type": "string"
     },
     "risk": {
-      "enum": [
-        "payment",
-        "destructive",
-        "none"
-      ],
+      "enum": ["payment", "destructive", "none"],
       "description": "Production guard: payment = pays / orders (never runs on production); destructive = changes real data (production only when confirmed); none = the tester said it is safe. The spec carries @payment / @destructive."
     },
     "technique": {
@@ -110,11 +111,7 @@
       "description": "Test-design technique the case applies (happy path, invalid input, limits, input classes, order of actions, failures)."
     },
     "riskBy": {
-      "enum": [
-        "rules",
-        "ai",
-        "tester"
-      ],
+      "enum": ["rules", "ai", "tester"],
       "description": "Who set the risk."
     },
     "login": {
@@ -125,32 +122,16 @@
       "type": "object",
       "description": "Planned cases: automate now / later / keep manual, with the reason (QA Forge: Library → Sort planned).",
       "properties": {
-        "decision": {
-          "enum": [
-            "now",
-            "later",
-            "manual"
-          ]
-        },
-        "reason": {
-          "type": "string"
-        },
-        "by": {
-          "enum": [
-            "rules",
-            "ai"
-          ]
-        }
+        "decision": { "enum": ["now", "later", "manual"] },
+        "reason": { "type": "string" },
+        "by": { "enum": ["rules", "ai"] }
       },
-      "required": [
-        "decision",
-        "reason"
-      ],
+      "required": ["decision", "reason"],
       "additionalProperties": false
     },
     "sourceId": {
       "type": "string",
-      "description": "The id this case has in an imported checklist (e.g. LEGO-042), so a re-import matches it instead of adding a copy."
+      "description": "The id this case has in an imported checklist (e.g. CHK-042), so a re-import matches it instead of adding a copy."
     },
     "source": {
       "enum": [
@@ -165,11 +146,6 @@
     "recording": {
       "type": "string",
       "description": "Feature recording document this case came from, e.g. docs/features/banner/2026-12-01-ab12cd/README.md"
-    },
-    "legacyId": {
-      "type": "string",
-      "pattern": "^TC-[A-Z0-9]+(-[A-Z0-9]+)?-\\d{3}$",
-      "description": "The id this case had before it was renamed to TC-<PAGE>-<FEATURE>-<NNN>."
     }
   },
   "if": {
