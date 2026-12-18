@@ -1,6 +1,6 @@
 # LEGO KSA Web Automation Document
 
-> Built from the repository on 2026-12-18 (commit 47e74a3). Do not edit: run `npm run doc:automation`. Rules: docs/automation/RULES.md.
+> Built from the repository on 2026-12-18 (commit d6bfacb). Do not edit: run `npm run doc:automation`. Rules: docs/automation/RULES.md.
 
 ## Contents
 
@@ -52,6 +52,8 @@ This document describes the automated testing of **LEGO KSA** (LEGO Certified St
 | @types/node | 22.10.0 | Node.js types for TypeScript. |
 | @types/nodemailer | 8.0.2 | Types for nodemailer. |
 | ajv | 8.17.1 | Checks every test case JSON against testcases/testcase.schema.json. |
+| allure | 3.34.1 | – |
+| allure-playwright | 3.16.0 | – |
 | dotenv | 16.4.7 | Reads settings from .env (never committed). |
 | eslint | 9.39.0 | Code checks (lint). |
 | eslint-plugin-playwright | 2.2.0 | Playwright rules for ESLint (missing await, fixed waits, focused tests …). |
@@ -104,8 +106,8 @@ A test imports `test` from the fixtures, gets its page objects, runs its steps t
 docs/                         Documents: recordings of features, this automation document. (41 files)
   automation/                 The Web Automation Document and its rules. (3 files)
   features/                   Feature recordings: steps with screenshots. (38 files)
-scripts/                      Command-line tools: run a suite, check test cases, summaries. (10 files)
-  qa-forge/                   QA Forge tools (CLI, MCP server, notifications, this document). (7 files)
+scripts/                      Command-line tools: run a suite, check test cases, summaries. (11 files)
+  qa-forge/                   QA Forge tools (CLI, MCP server, notifications, this document). (8 files)
 specs/                        Test plans (AI planner format). (3 files)
 src/                          Framework code. (24 files)
   ai/                         AI helpers (optional summaries). (1 file)
@@ -287,7 +289,7 @@ Only features found in the code are listed, with the number of files using them.
 | Assertion time limit | 10000 ms |
 | Action / navigation time limit | 15000 / 45000 ms |
 | Screenshot · video · trace | only-on-failure · retain-on-failure · retain-on-failure |
-| Reports | list, html, json |
+| Reports | list, html, json, allure-playwright |
 | Default browsers | chromium, mobile-chrome |
 | Browsers available (QA_BROWSERS) | chromium, mobile-chrome, webkit, mobile-safari, firefox |
 
@@ -418,6 +420,8 @@ Fixed test data lives in `test-data/` (names below; values in the file). Account
 | npm run qa | `tsx scripts/qa-forge/cli.ts` |
 | npm run qa:mcp | `tsx scripts/qa-forge/mcp.ts` |
 | npm run report | `playwright show-report` |
+| npm run report:allure | `tsx scripts/qa-forge/allure-report.ts` |
+| npm run report:allure:pdf | `tsx scripts/qa-forge/allure-report.ts --pdf` |
 | npm run typecheck | `tsc --noEmit` |
 | npm run lint | `eslint .` |
 | npm run lint:fix | `eslint . --fix` |
