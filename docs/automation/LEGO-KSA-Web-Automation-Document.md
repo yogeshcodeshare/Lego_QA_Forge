@@ -1,6 +1,6 @@
 # LEGO KSA Web Automation Document
 
-> Built from the repository on 2026-12-18 (commit 9c5dd29). Do not edit: run `npm run doc:automation`. Rules: docs/automation/RULES.md.
+> Built from the repository on 2026-12-18 (commit 945f95e). Do not edit: run `npm run doc:automation`. Rules: docs/automation/RULES.md.
 
 ## Contents
 
@@ -107,13 +107,14 @@ docs/                         Documents: recordings of features, this automation
 scripts/                      Command-line tools: run a suite, check test cases, summaries. (10 files)
   qa-forge/                   QA Forge tools (CLI, MCP server, notifications, this document). (7 files)
 specs/                        Test plans (AI planner format). (3 files)
-src/                          Framework code. (20 files)
+src/                          Framework code. (23 files)
   ai/                         AI helpers (optional summaries). (1 file)
+  components/                 Components: parts shown on many pages (header, search box), used by the page objects. (4 files)
   config/                     Configuration: base URL, environment, settings from .env. (1 file)
   constants/                  Shared timeouts, assertion messages and tags. (1 file)
   data/                       Test data made on the fly (factory) and data rows for data-driven tests. (2 files)
   fixtures/                   Fixtures: setup and cleanup for every test. (3 files)
-  pages/                      Page objects. (6 files)
+  pages/                      Page objects. (5 files)
   rules/                      QA Forge rules library: reusable checks for generated tests. (1 file)
   utils/                      Utilities: logger, visual steps, combined UI actions, error kinds. (4 files)
 test-data/                    Test data. (1 file)
@@ -163,11 +164,18 @@ tsconfig.json                 TypeScript settings (strict).
 
 | Page object | Extends | Actions | About |
 | --- | --- | --- | --- |
-| BasePage | – | open, dismissOverlays, expectUrlContains | Parent of every page object. |
-| HomePage | BasePage | expectLoaded | Generic home page that works on any site. |
-| LegoHomePage | HomePage | expectLoaded, search, typeForSuggestions, firstPriceText | LEGO-specific home page: extends the template's generic HomePage. |
-| LegoSearchResultsPage | BasePage | expectResultsFor | The LegoSearchResults page. |
+| BasePage | – | open, dismissOverlays | Parent of every page object. |
+| HomePage | BasePage | expectLoaded, search, searchFor, typeForSuggestions, firstPriceText | LEGO KSA home page (one class: the template's generic HomePage and the LEGO version are merged, GAP-4). |
 | LoginPage | BasePage | login, expectLoggedIn | The site's sign-in page, used once per worker by the `@auth` login (src/fixtures/test-base.ts). |
+| SearchResultsPage | BasePage | productNames | LEGO KSA search results page. |
+
+### Components (parts shown on many pages)
+
+| Component | Extends | Actions | About |
+| --- | --- | --- | --- |
+| BaseComponent | – | isShown | A part of the site that shows on many pages (header, search box, mini-cart, cookie banner). |
+| SearchBox | BaseComponent | submit, type | The site's search box (in the header on most sites). |
+| SiteHeader | BaseComponent | – | The header shown on every page: logo, search, sign-in, cart. |
 
 ### Rules library (49 reusable steps and checks)
 
@@ -244,13 +252,13 @@ Only features found in the code are listed, with the number of files using them.
 | Feature | What we use it for | Files |
 | --- | --- | --- |
 | Fixtures (test.extend) | Page objects, sign-in, pop-ups and the production guard are given to each test (replaces BaseTest). | 1 |
-| getByRole | Find elements by role and accessible name (first choice). | 9 |
+| getByRole | Find elements by role and accessible name (first choice). | 11 |
 | getByLabel | Find form fields by their label. | 2 |
 | getByPlaceholder | Find inputs by their placeholder. | 1 |
 | getByText | Find elements by visible text. | 2 |
 | locator.filter / has / hasText | Narrow a locator to the right element. | 10 |
 | Auto-waiting actions | click, fill, selectOption … wait until the element is ready (no explicit waits). | 17 |
-| Web-first assertions | expect(locator).toBeVisible / toHaveText / toHaveURL … retry until true. | 9 |
+| Web-first assertions | expect(locator).toBeVisible / toHaveText / toHaveURL … retry until true. | 5 |
 | expect.soft | Report several failed checks in one test. | 1 |
 | expect.poll | Retry a custom check until it passes. | 2 |
 | test.step | Named steps in the report (visualStep adds a screenshot to each). | 2 |
@@ -426,21 +434,24 @@ Reports: the HTML report (`npm run report`) with step screenshots, plus video an
 ## 15. Framework rules
 
 1. **AAA in every test.** Each test has one Arrange section (open the page, data, sign-in), one Act section (the user actions) and one Assert section (the checks), marked `// Arrange`, `// Act`, `// Assert`, each step inside `visualStep`. No going back and forth between Act and Assert: a check the flow needs before it can go on stays in Act, marked `// guard check`. `npm run aaa` lists tests that don't follow it (part of `npm run verify`); `npm run aaa -- --fix` lays out tests QA Forge generated.
-2. **Page Object Model.** One class per page in `src/pages`, extending `BasePage`. Locators are private to the page; tests call page methods, never `page.locator()` directly.
-3. **Single responsibility.** Tests describe behaviour, page objects know the page, fixtures do setup and cleanup, the rules library holds reusable checks, utilities hold helpers.
-4. **Locators, in this order:** role and accessible name → label → placeholder → visible text → test id → short CSS. Never XPath, never positions like `nth(3)` unless the order itself is tested.
-5. **No fixed waits.** Use Playwright's auto-waiting and web-first assertions (`await expect(locator).toBeVisible()`), never `waitForTimeout`.
-6. **Fixtures, not before/after hooks, for setup.** Import `test` and `expect` from `src/fixtures/test-base`, never from `@playwright/test`.
-7. **One test case, one test.** The test title starts with the test case id (`TC-<PAGE>-<FEATURE>-<NNN> …`) and carries its tags: suites (`@sanity`, `@smoke`, `@regression`), `@<page>`, `@<feature>`, `@<priority>`. `npm run testcases:validate` checks this.
-8. **Test data outside the tests.** Fixed values in `test-data/`, settings in `.env` (never committed). No passwords, card numbers or tokens in the repo.
-9. **Production safety.** Tests that pay or place orders are tagged `@payment` and never run on production; tests that change real data are tagged `@destructive`. The production guard blocks payment requests on the live site anyway.
-10. **Independent tests.** Each test runs on its own, in any order and in parallel. No test depends on another test's result.
-11. **Clean code.** `npm run verify` (TypeScript strict, ESLint with the Playwright plugin, test case check) must pass before a change is merged.
-12. **Shared values and helpers, not copies.** Timeouts and assertion messages from `src/constants`; combined actions (pick a suggestion, custom drop-down, price as a number, a block that loads late) from `src/utils/ui.ts`; data made on the fly (unique e-mail, person, address) from `src/data/factory.ts`, on test environments only.
-13. **Clear failures.** Page objects throw the error kinds in `src/utils/errors.ts` (setup missing, site changed, bad data, production guard), so the report says what kind of problem it is and what to do.
-14. **Soft checks for one screen.** Independent checks of the same screen (fields of a form, parts of a card) use `expect.soft`, so one run reports every one that fails.
-15. **Data-driven tests.** Rows in `test-data/<name>.csv` or `.json`; `dataRows('<name>')` makes one test per row, all with the same test case id.
-16. **Test design.** Each rule gets a positive case, plus negative, boundary, equivalence, state and error cases where they apply; the test case records its `technique`.
+2. **Page Object Model with components.** Parts shown on many pages (header, search box, mini-cart) are components in `src/components`, used by the page objects. Page methods return data or the next page object (`homePage.searchFor()` gives the results page); checks stay in the tests, except `expectLoaded()`.
+
+**Pages:** One class per page in `src/pages`, extending `BasePage`. Locators are defined once, in the page (readonly fields); tests use the page's locators and methods for their actions and checks, never `page.locator()` directly.
+
+1. **Single responsibility.** Tests describe behaviour, page objects know the page, fixtures do setup and cleanup, the rules library holds reusable checks, utilities hold helpers.
+2. **Locators, in this order:** role and accessible name → label → placeholder → visible text → test id → short CSS. Never XPath, never positions like `nth(3)` unless the order itself is tested.
+3. **No fixed waits.** Use Playwright's auto-waiting and web-first assertions (`await expect(locator).toBeVisible()`), never `waitForTimeout`.
+4. **Fixtures, not before/after hooks, for setup.** Import `test` and `expect` from `src/fixtures/test-base`, never from `@playwright/test`.
+5. **One test case, one test.** The test title starts with the test case id (`TC-<PAGE>-<FEATURE>-<NNN> …`) and carries its tags: suites (`@sanity`, `@smoke`, `@regression`), `@<page>`, `@<feature>`, `@<priority>`. `npm run testcases:validate` checks this.
+6. **Test data outside the tests.** Fixed values in `test-data/`, settings in `.env` (never committed). No passwords, card numbers or tokens in the repo.
+7. **Production safety.** Tests that pay or place orders are tagged `@payment` and never run on production; tests that change real data are tagged `@destructive`. The production guard blocks payment requests on the live site anyway.
+8. **Independent tests.** Each test runs on its own, in any order and in parallel. No test depends on another test's result.
+9. **Clean code.** `npm run verify` (TypeScript strict, ESLint with the Playwright plugin, test case check) must pass before a change is merged.
+10. **Shared values and helpers, not copies.** Timeouts and assertion messages from `src/constants`; combined actions (pick a suggestion, custom drop-down, price as a number, a block that loads late) from `src/utils/ui.ts`; data made on the fly (unique e-mail, person, address) from `src/data/factory.ts`, on test environments only.
+11. **Clear failures.** Page objects throw the error kinds in `src/utils/errors.ts` (setup missing, site changed, bad data, production guard), so the report says what kind of problem it is and what to do.
+12. **Soft checks for one screen.** Independent checks of the same screen (fields of a form, parts of a card) use `expect.soft`, so one run reports every one that fails.
+13. **Data-driven tests.** Rows in `test-data/<name>.csv` or `.json`; `dataRows('<name>')` makes one test per row, all with the same test case id.
+14. **Test design.** Each rule gets a positive case, plus negative, boundary, equivalence, state and error cases where they apply; the test case records its `technique`.
 
 ## 16. How-to guides
 
