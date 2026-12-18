@@ -1,6 +1,6 @@
 # LEGO KSA Web Automation Document
 
-> Built from the repository on 2026-12-18 (commit d6bfacb). Do not edit: run `npm run doc:automation`. Rules: docs/automation/RULES.md.
+> Built from the repository on 2026-12-18 (commit 798c017). Do not edit: run `npm run doc:automation`. Rules: docs/automation/RULES.md.
 
 ## Contents
 
