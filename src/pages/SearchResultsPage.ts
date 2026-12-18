@@ -1,10 +1,12 @@
-import { expect, type Locator, type Page } from '@playwright/test';
+import type { Locator, Page } from '@playwright/test';
 import { BasePage } from './BasePage';
+import { SiteHeader } from '../components';
 import { env } from '../config/env';
 
-export class LegoSearchResultsPage extends BasePage {
+/** LEGO KSA search results page. Gives tests what is on the page; the checks are in the tests (GAP-14). */
+export class SearchResultsPage extends BasePage {
   readonly path = `${env.pagePath}search/`;
-
+  readonly header: SiteHeader;
   readonly heading: Locator;
   readonly resultCount: Locator;
   readonly sortBy: Locator;
@@ -12,8 +14,9 @@ export class LegoSearchResultsPage extends BasePage {
   readonly noResultsMessage: Locator;
 
   constructor(page: Page) {
-    super(page, 'LegoSearchResultsPage');
+    super(page, 'SearchResultsPage');
     const main = page.getByRole('main');
+    this.header = new SiteHeader(page, { searchBox: page.getByRole('combobox', { name: /enter keyword or item/i }) });
     this.heading = main.getByRole('heading', { level: 1, name: /search results for/i });
     this.resultCount = main.getByText(/showing \d+ product/i);
     this.sortBy = main.getByRole('combobox', { name: /sort by/i });
@@ -25,8 +28,8 @@ export class LegoSearchResultsPage extends BasePage {
     return this.productCards.getByRole('heading').getByRole('link', { name });
   }
 
-  async expectResultsFor(keyword: string): Promise<void> {
-    await expect(this.heading).toContainText(keyword);
-    await expect(this.productCards.first()).toBeVisible();
+  /** The product names shown, for checks like "every result mentions the keyword". */
+  async productNames(): Promise<string[]> {
+    return (await this.productCards.getByRole('heading').allInnerTexts()).map((t) => t.trim()).filter(Boolean);
   }
 }

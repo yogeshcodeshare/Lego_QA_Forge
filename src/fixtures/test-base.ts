@@ -2,13 +2,13 @@ import { test as base, expect } from '@playwright/test';
 import * as fs from 'fs';
 import * as path from 'path';
 import { env, hasUser } from '../config/env';
-import { LegoHomePage, LegoSearchResultsPage, LoginPage } from '../pages';
+import { HomePage, LoginPage, SearchResultsPage } from '../pages';
 import { blockedRequest, PAY_PATH } from './production-guard';
 import { closeMarketingPopups } from './popups';
 
 type Pages = {
-  homePage: LegoHomePage;
-  searchPage: LegoSearchResultsPage;
+  homePage: HomePage;
+  searchPage: SearchResultsPage;
   loginPage: LoginPage;
   /**
    * G8: a value only the site team can give (a test OTP, a test card on staging, a CAPTCHA test key…).
@@ -109,10 +109,10 @@ export const test = base.extend<Pages, Workers>({
     });
   },
   homePage: async ({ page }, use) => {
-    await use(new LegoHomePage(page));
+    await use(new HomePage(page));
   },
   searchPage: async ({ page }, use) => {
-    await use(new LegoSearchResultsPage(page));
+    await use(new SearchResultsPage(page));
   },
   loginPage: async ({ page }, use) => {
     await use(new LoginPage(page));

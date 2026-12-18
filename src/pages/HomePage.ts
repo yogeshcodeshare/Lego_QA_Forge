@@ -1,22 +1,67 @@
-import { expect, type Locator, type Page } from '@playwright/test';
+import { type Locator, type Page } from '@playwright/test';
 import { BasePage } from './BasePage';
+import { SearchResultsPage } from './SearchResultsPage';
+import { SiteHeader } from '../components';
 import { env } from '../config/env';
 
 /**
- * Generic home page that works on any site. Projects extend or replace it with
- * site-specific locators (see examples/lego-ksa/pages/LegoHomePage.ts).
+ * LEGO KSA home page (one class: the template's generic HomePage and the LEGO version are merged, GAP-4).
+ * The shared SiteHeader component gets this site's search box. Methods return data or the next page;
+ * the checks are in the tests (GAP-14).
  */
 export class HomePage extends BasePage {
   readonly path = env.pagePath;
-  readonly body: Locator;
+  readonly header: SiteHeader;
+  readonly searchBox: Locator;
+  readonly languageSwitch: Locator;
+  readonly heroShopNow: Locator;
+  readonly mainHeading: Locator;
+  readonly productCards: Locator;
+  /** The search box's suggestion popup (products + "Search for"). It has no ARIA role, hence the class. */
+  readonly suggestions: Locator;
 
   constructor(page: Page) {
     super(page, 'HomePage');
-    this.body = page.locator('body');
+    this.header = new SiteHeader(page, { searchBox: page.getByRole('combobox', { name: /enter keyword or item/i }) });
+    this.searchBox = this.header.search.box;
+    this.languageSwitch = this.header.root.getByRole('link', { name: 'العربية' });
+    this.heroShopNow = page.getByRole('main').getByRole('link', { name: /shop now/i }).first();
+    this.mainHeading = page.getByRole('heading', { level: 1 });
+    this.suggestions = this.header.root.locator('.amsearch-result-section');
+    this.productCards = page.getByRole('main').getByRole('listitem').filter({ has: page.getByRole('button', { name: /add to cart/i }) });
   }
 
   async expectLoaded(): Promise<void> {
-    await expect(this.body).toBeVisible();
-    await expect(this.page).toHaveTitle(/\S/);
+    await this.header.root.getByRole('link', { name: /store logo/i }).waitFor();
+    await this.searchBox.waitFor();
+  }
+
+  /** Searches and stays on whatever page the site opens (results, or a product for an exact SKU). */
+  async search(keyword: string): Promise<void> {
+    await this.header.search.submit(keyword);
+  }
+
+  /** Searches and hands over the results page. */
+  async searchFor(keyword: string): Promise<SearchResultsPage> {
+    await this.search(keyword);
+    return new SearchResultsPage(this.page);
+  }
+
+  /** Types key by key so the suggestion popup opens; does not submit. */
+  async typeForSuggestions(keyword: string): Promise<void> {
+    await this.header.search.type(keyword);
+  }
+
+  /** A product link in the suggestion popup. */
+  suggestedProduct(name: RegExp): Locator {
+    return this.suggestions.getByRole('link', { name });
+  }
+
+  /** Price text of the first product card, e.g. "SAR 159". */
+  async firstPriceText(): Promise<string> {
+    const card = this.productCards.first();
+    await card.waitFor();
+    const text = (await card.innerText()).replace(/\s+/g, ' ');
+    return text.match(/SAR\s?[\d,]+(\.\d+)?/)?.[0] ?? '';
   }
 }
