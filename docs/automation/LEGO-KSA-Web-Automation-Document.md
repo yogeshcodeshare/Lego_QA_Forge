@@ -1,6 +1,6 @@
 # LEGO KSA Web Automation Document
 
-> Built from the repository on 2026-12-18 (commit 798c017). Do not edit: run `npm run doc:automation`. Rules: docs/automation/RULES.md.
+> Built from the repository on 2026-12-18 (commit 8f2410a). Do not edit: run `npm run doc:automation`. Rules: docs/automation/RULES.md.
 
 ## Contents
 
@@ -18,8 +18,9 @@
 12. Test data
 13. CI/CD, commands and reports
 14. AI agents
-15. Framework rules
-16. How-to guides
+15. Project kit
+16. Framework rules
+17. How-to guides
 
 ## 1. Project notes
 
@@ -103,6 +104,7 @@ A test imports `test` from the fixtures, gets its page objects, runs its steps t
   prompts/                    Prompts for the AI agents. (4 files)
 .github/                      (3 files)
   workflows/                  CI/CD: GitHub Actions workflows. (3 files)
+.qa-forge/                    (1 file)
 docs/                         Documents: recordings of features, this automation document. (41 files)
   automation/                 The Web Automation Document and its rules. (3 files)
   features/                   Feature recordings: steps with screenshots. (38 files)
@@ -330,6 +332,12 @@ Only features found in the code are listed, with the number of files using them.
 | automated | 21 |
 | manual | 2 |
 
+| By test design technique | Cases |
+| --- | --- |
+| not set | 23 |
+
+Every case is a happy path so far: add negative, boundary or error cases for the important rules (QA Forge proposes them per rule).
+
 **Arrange / Act / Assert:** 21 of 21 tests follow it ✔
 
 ### Page: checkout
@@ -430,7 +438,7 @@ Fixed test data lives in `test-data/` (names below; values in the file). Account
 | npm run doc:automation | `tsx scripts/qa-forge/automation-doc.ts` |
 | npm run verify | `npm run typecheck && npm run lint && npm run testcases:validate && npm run aaa && npm run test:framework` |
 
-Reports: the HTML report (`npm run report`) with step screenshots, plus video and trace of failed tests; `results/results.json` for QA Forge (results, alerts, bug drafts); `npm run summary` for a plain summary.
+Reports: the HTML report (`npm run report`) with step screenshots, plus video and trace of failed tests; the Allure report (`npm run report:allure`, one HTML file) and its PDF (`npm run report:allure:pdf`), built by GitHub for every run; `results/results.json` for QA Forge (results, alerts, bug drafts); `npm run summary` for a plain summary.
 
 ## 14. AI agents
 
@@ -438,7 +446,11 @@ Reports: the HTML report (`npm run report`) with step screenshots, plus video an
 - **MCP servers** (.mcp.json): playwright-test, qa-forge.
 - **Rules for AI:** CLAUDE.md (same rules as this document).
 
-## 15. Framework rules
+## 15. Project kit
+
+This project is on the QA Forge kit **v3**: 18 framework files QA Forge keeps up to date in every project (a newer kit comes as a pull request; files the team changed are never overwritten).
+
+## 16. Framework rules
 
 1. **AAA in every test.** Each test has one Arrange section (open the page, data, sign-in), one Act section (the user actions) and one Assert section (the checks), marked `// Arrange`, `// Act`, `// Assert`, each step inside `visualStep`. No going back and forth between Act and Assert: a check the flow needs before it can go on stays in Act, marked `// guard check`. `npm run aaa` lists tests that don't follow it (part of `npm run verify`); `npm run aaa -- --fix` lays out tests QA Forge generated.
 2. **Page Object Model with components.** Parts shown on many pages (header, search box, mini-cart) are components in `src/components`, used by the page objects. Page methods return data or the next page object (`homePage.searchFor()` gives the results page); checks stay in the tests, except `expectLoaded()`.
@@ -463,7 +475,7 @@ Reports: the HTML report (`npm run report`) with step screenshots, plus video an
 16. **Logs in the report.** Page objects and components log with `Logger`; each test's log is attached to its report entry automatically.
 17. **Generated tests use the locator and keyword layers.** Tests QA Forge writes from a recording keep a page's locators in `src/pages/locators/<page>.locators.ts` (with recorded backups); tests from an AI plan call the rules library (`src/rules`). Hand-written tests use the page objects and components.
 
-## 16. How-to guides
+## 17. How-to guides
 
 ### Run tests
 
