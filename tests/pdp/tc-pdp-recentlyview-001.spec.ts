@@ -7,6 +7,7 @@ import * as R from '../../src/rules/qa-forge-rules';
 
 test.describe("recently-view-recommended", () => {
   test("TC-PDP-RECENTLYVIEW-001 Recently Viewed Section Displays Previously Opened Products", { tag: ["@smoke", "@regression", "@pdp", "@recently-view-recommended", "@p0"] }, async ({ page }) => {
+    test.slow(); // opens several pages
     // Arrange
     // 1. Open the home page
     await visualStep(page, "Open the home page", async () => {
