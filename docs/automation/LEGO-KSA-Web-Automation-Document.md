@@ -1,6 +1,6 @@
 # LEGO KSA Web Automation Document
 
-> Built from the repository on 2026-12-18 (commit 945f95e). Do not edit: run `npm run doc:automation`. Rules: docs/automation/RULES.md.
+> Built from the repository on 2026-12-18 (commit 47e74a3). Do not edit: run `npm run doc:automation`. Rules: docs/automation/RULES.md.
 
 ## Contents
 
@@ -107,8 +107,9 @@ docs/                         Documents: recordings of features, this automation
 scripts/                      Command-line tools: run a suite, check test cases, summaries. (10 files)
   qa-forge/                   QA Forge tools (CLI, MCP server, notifications, this document). (7 files)
 specs/                        Test plans (AI planner format). (3 files)
-src/                          Framework code. (23 files)
+src/                          Framework code. (24 files)
   ai/                         AI helpers (optional summaries). (1 file)
+  api/                        API helper on Playwright request: test data on test environments; reads only on production. (1 file)
   components/                 Components: parts shown on many pages (header, search box), used by the page objects. (4 files)
   config/                     Configuration: base URL, environment, settings from .env. (1 file)
   constants/                  Shared timeouts, assertion messages and tags. (1 file)
@@ -156,6 +157,7 @@ tsconfig.json                 TypeScript settings (strict).
 | testValue | A value only the site team can give (a test OTP, a test card on staging, a CAPTCHA test key…). |
 | homePage | The home page object, ready to use. |
 | searchPage | The search page object, ready to use. |
+| api | The site's API (Playwright request, base address = BASE_URL); on production it only reads. |
 | loginPage | The login page object, ready to use. |
 | popups.ts | Marketing pop-ups ("Spin & Win!", newsletter, discount offers) appear at random moments and cover the page, so a click waits behind them until it times out. |
 | production-guard.ts | QA Forge production network guard (Phase 0.5). |
@@ -239,6 +241,7 @@ tsconfig.json                 TypeScript settings (strict).
 | src/utils/logger.ts | Tiny scoped logger with no dependency. |
 | src/utils/ui.ts | A few combined actions sites need again and again. |
 | src/utils/visualStep.ts | Runs `body` as a named Playwright step and attaches a screenshot when it ends. |
+| src/api/ApiClient.ts | Calls the site's API with Playwright's request context (no browser): prepare or clean test data on a test environment, or check a link or endpoint answers. |
 | src/constants/index.ts | Shared numbers and wording in one place, so a test never hard-codes a timeout or repeats a message. |
 | src/data/factory.ts | Test data made on the fly, without a package. |
 | src/data/rows.ts | Data-driven tests. |
@@ -262,14 +265,14 @@ Only features found in the code are listed, with the number of files using them.
 | expect.soft | Report several failed checks in one test. | 1 |
 | expect.poll | Retry a custom check until it passes. | 2 |
 | test.step | Named steps in the report (visualStep adds a screenshot to each). | 2 |
-| testInfo.attach | Screenshots and notes attached to the report. | 1 |
+| testInfo.attach | Screenshots and notes attached to the report. | 2 |
 | Annotations | Reasons shown on a test (known bug, production guard). | 3 |
 | Tags | Suites, page, feature and priority on each test; runs pick tests by tag (--grep). | 14 |
 | Network routing (route) | Production guard: blocks payment requests on the live site. | 1 |
 | storageState | Sign in once and reuse the session. | 1 |
 | addLocatorHandler | Closes pop-ups automatically when they cover the page. | 1 |
 | waitForLoadState | Wait for the page to settle instead of a fixed time. | 1 |
-| APIRequestContext (request) | Check links and responses without the browser. | 1 |
+| APIRequestContext (request) | Check links and responses without the browser. | 2 |
 | Frames (frameLocator) | Work inside iframes. | 1 |
 
 ## 9. Test execution settings
@@ -452,6 +455,9 @@ Reports: the HTML report (`npm run report`) with step screenshots, plus video an
 12. **Soft checks for one screen.** Independent checks of the same screen (fields of a form, parts of a card) use `expect.soft`, so one run reports every one that fails.
 13. **Data-driven tests.** Rows in `test-data/<name>.csv` or `.json`; `dataRows('<name>')` makes one test per row, all with the same test case id.
 14. **Test design.** Each rule gets a positive case, plus negative, boundary, equivalence, state and error cases where they apply; the test case records its `technique`.
+15. **API for setup, not for checks the user sees.** The `api` fixture (`src/api/ApiClient.ts`, Playwright's request) prepares or cleans test data on test environments; on production it only reads. What the user sees is still checked in the browser.
+16. **Logs in the report.** Page objects and components log with `Logger`; each test's log is attached to its report entry automatically.
+17. **Generated tests use the locator and keyword layers.** Tests QA Forge writes from a recording keep a page's locators in `src/pages/locators/<page>.locators.ts` (with recorded backups); tests from an AI plan call the rules library (`src/rules`). Hand-written tests use the page objects and components.
 
 ## 16. How-to guides
 
