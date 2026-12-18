@@ -1,6 +1,6 @@
 # LEGO KSA Web Automation Document
 
-> Built from the repository on 2026-12-18 (commit 55bdc10). Do not edit: run `npm run doc:automation`. Rules: docs/automation/RULES.md.
+> Built from the repository on 2026-12-18 (commit 7fe18a8). Do not edit: run `npm run doc:automation`. Rules: docs/automation/RULES.md.
 
 ## Contents
 
@@ -104,8 +104,8 @@ A test imports `test` from the fixtures, gets its page objects, runs its steps t
 docs/                         Documents: recordings of features, this automation document. (41 files)
   automation/                 The Web Automation Document and its rules. (3 files)
   features/                   Feature recordings: steps with screenshots. (38 files)
-scripts/                      Command-line tools: run a suite, check test cases, summaries. (9 files)
-  qa-forge/                   QA Forge tools (CLI, MCP server, notifications, this document). (6 files)
+scripts/                      Command-line tools: run a suite, check test cases, summaries. (10 files)
+  qa-forge/                   QA Forge tools (CLI, MCP server, notifications, this document). (7 files)
 specs/                        Test plans (AI planner format). (3 files)
 src/                          Framework code. (14 files)
   ai/                         AI helpers (optional summaries). (1 file)
@@ -310,6 +310,8 @@ Only features found in the code are listed, with the number of files using them.
 | automated | 21 |
 | manual | 2 |
 
+**Arrange / Act / Assert:** 21 of 21 tests follow it ✔
+
 ### Page: checkout
 
 | Id | Title | Priority | Suites | Automation | Test file |
@@ -401,8 +403,9 @@ Fixed test data lives in `test-data/` (names below; values in the file). Account
 | npm run typecheck | `tsc --noEmit` |
 | npm run lint | `eslint .` |
 | npm run lint:fix | `eslint . --fix` |
+| npm run aaa | `tsx scripts/qa-forge/aaa.ts` |
 | npm run doc:automation | `tsx scripts/qa-forge/automation-doc.ts` |
-| npm run verify | `npm run typecheck && npm run lint && npm run testcases:validate` |
+| npm run verify | `npm run typecheck && npm run lint && npm run testcases:validate && npm run aaa` |
 
 Reports: the HTML report (`npm run report`) with step screenshots, plus video and trace of failed tests; `results/results.json` for QA Forge (results, alerts, bug drafts); `npm run summary` for a plain summary.
 
@@ -414,7 +417,7 @@ Reports: the HTML report (`npm run report`) with step screenshots, plus video an
 
 ## 15. Framework rules
 
-1. **AAA in every test.** Each test has one Arrange section (open the page, data, sign-in), one Act section (the user actions) and one Assert section (the checks), marked `// Arrange`, `// Act`, `// Assert`, each step inside `visualStep`. No going back and forth between Act and Assert.
+1. **AAA in every test.** Each test has one Arrange section (open the page, data, sign-in), one Act section (the user actions) and one Assert section (the checks), marked `// Arrange`, `// Act`, `// Assert`, each step inside `visualStep`. No going back and forth between Act and Assert: a check the flow needs before it can go on stays in Act, marked `// guard check`. `npm run aaa` lists tests that don't follow it (part of `npm run verify`); `npm run aaa -- --fix` lays out tests QA Forge generated.
 2. **Page Object Model.** One class per page in `src/pages`, extending `BasePage`. Locators are private to the page; tests call page methods, never `page.locator()` directly.
 3. **Single responsibility.** Tests describe behaviour, page objects know the page, fixtures do setup and cleanup, the rules library holds reusable checks, utilities hold helpers.
 4. **Locators, in this order:** role and accessible name → label → placeholder → visible text → test id → short CSS. Never XPath, never positions like `nth(3)` unless the order itself is tested.

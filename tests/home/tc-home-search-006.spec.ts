@@ -7,11 +7,13 @@ import * as R from '../../src/rules/qa-forge-rules';
 
 test.describe("search", () => {
   test("TC-HOME-SEARCH-006 Verify Search by SKU (Item Number)", { tag: ["@sanity", "@regression", "@home", "@search", "@p0"] }, async ({ page }) => {
+    // Arrange
     // 1. Open the home page
     await visualStep(page, "Open the home page", async () => {
       await R.open(page, "/saudi-en/");
     });
 
+    // Act
     // 2. Click the search icon
     await visualStep(page, "Click the search icon", async () => {
       await R.click(page, "Enter Keyword or Item");
@@ -22,6 +24,7 @@ test.describe("search", () => {
       await R.fill(page, "Enter Keyword or Item", "40647");
     });
 
+    // Assert
     // 4. Verify 'LEGO® Lotus Flowers' product suggestion is visible
     await visualStep(page, "Verify 'LEGO® Lotus Flowers' product suggestion is visible", async () => {
       await R.visible(page, "LEGO® Lotus Flowers");

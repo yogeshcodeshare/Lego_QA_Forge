@@ -7,11 +7,13 @@ import * as R from '../../src/rules/qa-forge-rules';
 
 test.describe("search", () => {
   test("TC-HOME-SEARCH-005 Verify Clear Field Functionality", { tag: ["@sanity", "@regression", "@home", "@search", "@p0"] }, async ({ page }) => {
+    // Arrange
     // 1. Open the home page
     await visualStep(page, "Open the home page", async () => {
       await R.open(page, "/saudi-en/");
     });
 
+    // Act
     // 2. Click the search icon
     await visualStep(page, "Click the search icon", async () => {
       await R.click(page, "Enter Keyword or Item");
@@ -27,6 +29,7 @@ test.describe("search", () => {
       await R.click(page, "Clear Field");
     });
 
+    // Assert
     // 5. Verify the placeholder 'Enter Keyword or Item' is visible, indicating the field is empty
     await visualStep(page, "Verify the placeholder 'Enter Keyword or Item' is visible, indicating the field is empty", async () => {
       await R.visible(page, "Enter Keyword or Item");

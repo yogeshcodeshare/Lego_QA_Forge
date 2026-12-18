@@ -7,11 +7,13 @@ import * as R from '../../src/rules/qa-forge-rules';
 
 test.describe("search", () => {
   test("TC-HOME-SEARCH-007 Verify Navigation to Product Detail Page from Autocomplete", { tag: ["@sanity", "@regression", "@home", "@search", "@p0"] }, async ({ page }) => {
+    // Arrange
     // 1. Open the home page
     await visualStep(page, "Open the home page", async () => {
       await R.open(page, "/saudi-en/");
     });
 
+    // Act
     // 2. Click the search icon
     await visualStep(page, "Click the search icon", async () => {
       await R.click(page, "Enter Keyword or Item");
@@ -27,6 +29,7 @@ test.describe("search", () => {
       await R.click(page, "LEGO® Lotus Flowers");
     });
 
+    // Assert
     // 5. Verify the page lands on the 'LEGO® Lotus Flowers' product detail page
     await visualStep(page, "Verify the page lands on the 'LEGO® Lotus Flowers' product detail page", async () => {
       await R.landsOnPath(page, "/saudi-en/lotus-flowers-40647");

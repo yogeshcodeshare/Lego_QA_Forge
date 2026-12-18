@@ -7,11 +7,13 @@ import * as R from '../../src/rules/qa-forge-rules';
 
 test.describe("search", () => {
   test("TC-HOME-SEARCH-004 Verify Autocomplete for a Complete Keyword", { tag: ["@regression", "@home", "@search", "@p1"] }, async ({ page }) => {
+    // Arrange
     // 1. Open the home page
     await visualStep(page, "Open the home page", async () => {
       await R.open(page, "/saudi-en/");
     });
 
+    // Act
     // 2. Click the search icon
     await visualStep(page, "Click the search icon", async () => {
       await R.click(page, "Enter Keyword or Item");
@@ -22,6 +24,7 @@ test.describe("search", () => {
       await R.fill(page, "Enter Keyword or Item", "bumblebee");
     });
 
+    // Assert
     // 4. Verify product suggestion 'LEGO® Bumblebee Robot & Vehicle' is visible
     await visualStep(page, "Verify product suggestion 'LEGO® Bumblebee Robot & Vehicle' is visible", async () => {
       await R.visible(page, "LEGO® Bumblebee Robot & Vehicle");

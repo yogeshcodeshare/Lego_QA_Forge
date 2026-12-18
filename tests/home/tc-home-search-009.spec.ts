@@ -7,11 +7,13 @@ import * as R from '../../src/rules/qa-forge-rules';
 
 test.describe("search", () => {
   test("TC-HOME-SEARCH-009 Verify Behavior for Empty Search Input and Enter Press", { tag: ["@regression", "@home", "@search", "@p1"] }, async ({ page }) => {
+    // Arrange
     // 1. Open the home page
     await visualStep(page, "Open the home page", async () => {
       await R.open(page, "/saudi-en/");
     });
 
+    // Act
     // 2. Click the search icon
     await visualStep(page, "Click the search icon", async () => {
       await R.click(page, "Enter Keyword or Item");
@@ -22,6 +24,7 @@ test.describe("search", () => {
       await R.press(page, "Enter");
     });
 
+    // Assert
     // 4. Verify the page remains on the home page
     await visualStep(page, "Verify the page remains on the home page", async () => {
       await R.landsOnPath(page, "/saudi-en/");

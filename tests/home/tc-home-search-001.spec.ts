@@ -7,16 +7,19 @@ import * as R from '../../src/rules/qa-forge-rules';
 
 test.describe("search", () => {
   test("TC-HOME-SEARCH-001 Verify Search Icon and Input Box Appearance", { tag: ["@sanity", "@regression", "@home", "@search", "@p0"] }, async ({ page }) => {
+    // Arrange
     // 1. Open the home page
     await visualStep(page, "Open the home page", async () => {
       await R.open(page, "/saudi-en/");
     });
 
+    // Act
     // 2. Click the search icon
     await visualStep(page, "Click the search icon", async () => {
       await R.click(page, "Enter Keyword or Item");
     });
 
+    // Assert
     // 3. Verify the search input box with placeholder 'Enter Keyword or Item' is visible
     await visualStep(page, "Verify the search input box with placeholder 'Enter Keyword or Item' is visible", async () => {
       await R.visible(page, "Enter Keyword or Item");

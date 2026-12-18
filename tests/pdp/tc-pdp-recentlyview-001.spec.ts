@@ -7,11 +7,13 @@ import * as R from '../../src/rules/qa-forge-rules';
 
 test.describe("recently-view-recommended", () => {
   test("TC-PDP-RECENTLYVIEW-001 Recently Viewed Section Displays Previously Opened Products", { tag: ["@smoke", "@regression", "@pdp", "@recently-view-recommended", "@p0"] }, async ({ page }) => {
+    // Arrange
     // 1. Open the home page
     await visualStep(page, "Open the home page", async () => {
       await R.open(page, "/saudi-en/");
     });
 
+    // Act
     // 2. Open any product from the home page
     await visualStep(page, "Open any product from the home page", async () => {
       await R.openAnyProduct(page);
@@ -32,6 +34,7 @@ test.describe("recently-view-recommended", () => {
       await R.openAnyProduct(page);
     });
 
+    // Assert
     // 6. "Recently Viewed" lists the products opened before
     await visualStep(page, "\"Recently Viewed\" lists the products opened before", async () => {
       await R.sectionShowsOpened(page, "Recently Viewed");
