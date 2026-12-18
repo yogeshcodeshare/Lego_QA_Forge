@@ -1,6 +1,6 @@
 # LEGO KSA Web Automation Document
 
-> Built from the repository on 2026-12-18 (commit 323239c). Do not edit: run `npm run doc:automation`. Rules: docs/automation/RULES.md.
+> Built from the repository on 2026-12-18 (commit 9c5dd29). Do not edit: run `npm run doc:automation`. Rules: docs/automation/RULES.md.
 
 ## Contents
 
@@ -107,13 +107,15 @@ docs/                         Documents: recordings of features, this automation
 scripts/                      Command-line tools: run a suite, check test cases, summaries. (10 files)
   qa-forge/                   QA Forge tools (CLI, MCP server, notifications, this document). (7 files)
 specs/                        Test plans (AI planner format). (3 files)
-src/                          Framework code. (14 files)
+src/                          Framework code. (20 files)
   ai/                         AI helpers (optional summaries). (1 file)
   config/                     Configuration: base URL, environment, settings from .env. (1 file)
+  constants/                  Shared timeouts, assertion messages and tags. (1 file)
+  data/                       Test data made on the fly (factory) and data rows for data-driven tests. (2 files)
   fixtures/                   Fixtures: setup and cleanup for every test. (3 files)
   pages/                      Page objects. (6 files)
   rules/                      QA Forge rules library: reusable checks for generated tests. (1 file)
-  utils/                      Utilities: logger, visual steps. (2 files)
+  utils/                      Utilities: logger, visual steps, combined UI actions, error kinds. (4 files)
 test-data/                    Test data. (1 file)
 testcases/                    Test cases as JSON, one file per case. (24 files)
   checkout/                   (1 file)
@@ -225,8 +227,13 @@ tsconfig.json                 TypeScript settings (strict).
 
 | File | What it does |
 | --- | --- |
+| src/utils/errors.ts | The kinds of failure a test can meet, so reports (and QA Forge's triage) can tell "the site changed" from "this PC / CI is not set up" from "the test data is wrong". |
 | src/utils/logger.ts | Tiny scoped logger with no dependency. |
+| src/utils/ui.ts | A few combined actions sites need again and again. |
 | src/utils/visualStep.ts | Runs `body` as a named Playwright step and attaches a screenshot when it ends. |
+| src/constants/index.ts | Shared numbers and wording in one place, so a test never hard-codes a timeout or repeats a message. |
+| src/data/factory.ts | Test data made on the fly, without a package. |
+| src/data/rows.ts | Data-driven tests. |
 | src/config/env.ts | Qa-forge.project.json: project defaults written by the QA Forge extension. |
 | src/ai/llm.ts | Minimal LLM gateway for free-tier providers (Groq, OpenRouter) using built-in fetch. |
 
@@ -237,19 +244,19 @@ Only features found in the code are listed, with the number of files using them.
 | Feature | What we use it for | Files |
 | --- | --- | --- |
 | Fixtures (test.extend) | Page objects, sign-in, pop-ups and the production guard are given to each test (replaces BaseTest). | 1 |
-| getByRole | Find elements by role and accessible name (first choice). | 8 |
+| getByRole | Find elements by role and accessible name (first choice). | 9 |
 | getByLabel | Find form fields by their label. | 2 |
 | getByPlaceholder | Find inputs by their placeholder. | 1 |
 | getByText | Find elements by visible text. | 2 |
-| locator.filter / has / hasText | Narrow a locator to the right element. | 8 |
-| Auto-waiting actions | click, fill, selectOption … wait until the element is ready (no explicit waits). | 16 |
-| Web-first assertions | expect(locator).toBeVisible / toHaveText / toHaveURL … retry until true. | 8 |
+| locator.filter / has / hasText | Narrow a locator to the right element. | 10 |
+| Auto-waiting actions | click, fill, selectOption … wait until the element is ready (no explicit waits). | 17 |
+| Web-first assertions | expect(locator).toBeVisible / toHaveText / toHaveURL … retry until true. | 9 |
 | expect.soft | Report several failed checks in one test. | 1 |
 | expect.poll | Retry a custom check until it passes. | 2 |
 | test.step | Named steps in the report (visualStep adds a screenshot to each). | 2 |
 | testInfo.attach | Screenshots and notes attached to the report. | 1 |
 | Annotations | Reasons shown on a test (known bug, production guard). | 3 |
-| Tags | Suites, page, feature and priority on each test; runs pick tests by tag (--grep). | 13 |
+| Tags | Suites, page, feature and priority on each test; runs pick tests by tag (--grep). | 14 |
 | Network routing (route) | Production guard: blocks payment requests on the live site. | 1 |
 | storageState | Sign in once and reuse the session. | 1 |
 | addLocatorHandler | Closes pop-ups automatically when they cover the page. | 1 |
@@ -404,8 +411,9 @@ Fixed test data lives in `test-data/` (names below; values in the file). Account
 | npm run lint | `eslint .` |
 | npm run lint:fix | `eslint . --fix` |
 | npm run aaa | `tsx scripts/qa-forge/aaa.ts` |
+| npm run test:framework | `tsx --test src/framework.test.ts` |
 | npm run doc:automation | `tsx scripts/qa-forge/automation-doc.ts` |
-| npm run verify | `npm run typecheck && npm run lint && npm run testcases:validate && npm run aaa` |
+| npm run verify | `npm run typecheck && npm run lint && npm run testcases:validate && npm run aaa && npm run test:framework` |
 
 Reports: the HTML report (`npm run report`) with step screenshots, plus video and trace of failed tests; `results/results.json` for QA Forge (results, alerts, bug drafts); `npm run summary` for a plain summary.
 
@@ -428,6 +436,11 @@ Reports: the HTML report (`npm run report`) with step screenshots, plus video an
 9. **Production safety.** Tests that pay or place orders are tagged `@payment` and never run on production; tests that change real data are tagged `@destructive`. The production guard blocks payment requests on the live site anyway.
 10. **Independent tests.** Each test runs on its own, in any order and in parallel. No test depends on another test's result.
 11. **Clean code.** `npm run verify` (TypeScript strict, ESLint with the Playwright plugin, test case check) must pass before a change is merged.
+12. **Shared values and helpers, not copies.** Timeouts and assertion messages from `src/constants`; combined actions (pick a suggestion, custom drop-down, price as a number, a block that loads late) from `src/utils/ui.ts`; data made on the fly (unique e-mail, person, address) from `src/data/factory.ts`, on test environments only.
+13. **Clear failures.** Page objects throw the error kinds in `src/utils/errors.ts` (setup missing, site changed, bad data, production guard), so the report says what kind of problem it is and what to do.
+14. **Soft checks for one screen.** Independent checks of the same screen (fields of a form, parts of a card) use `expect.soft`, so one run reports every one that fails.
+15. **Data-driven tests.** Rows in `test-data/<name>.csv` or `.json`; `dataRows('<name>')` makes one test per row, all with the same test case id.
+16. **Test design.** Each rule gets a positive case, plus negative, boundary, equivalence, state and error cases where they apply; the test case records its `technique`.
 
 ## 16. How-to guides
 
