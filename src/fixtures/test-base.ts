@@ -3,12 +3,18 @@ import * as fs from 'fs';
 import * as path from 'path';
 import { env, hasUser } from '../config/env';
 import { HomePage, LoginPage, SearchResultsPage } from '../pages';
+import { ApiClient } from '../api/ApiClient';
+import { takeLogLines } from '../utils/logger';
 import { blockedRequest, PAY_PATH } from './production-guard';
 import { closeMarketingPopups } from './popups';
 
 type Pages = {
   homePage: HomePage;
   searchPage: SearchResultsPage;
+  /** GAP-8: the site's API (Playwright request, base address = BASE_URL); on production it only reads. */
+  api: ApiClient;
+  /** GAP-10: attaches what the page objects logged during the test to the report (automatic). */
+  testLog: void;
   loginPage: LoginPage;
   /**
    * G8: a value only the site team can give (a test OTP, a test card on staging, a CAPTCHA test key…).
@@ -114,6 +120,19 @@ export const test = base.extend<Pages, Workers>({
   searchPage: async ({ page }, use) => {
     await use(new SearchResultsPage(page));
   },
+  api: async ({ request }, use) => {
+    await use(new ApiClient(request));
+  },
+  testLog: [
+    // eslint-disable-next-line no-empty-pattern -- Playwright fixtures take their dependencies as the first argument
+    async ({}, use, testInfo) => {
+      takeLogLines(); // start clean
+      await use();
+      const lines = takeLogLines();
+      if (lines.length) await testInfo.attach('log', { body: lines.join('\n'), contentType: 'text/plain' });
+    },
+    { auto: true },
+  ],
   loginPage: async ({ page }, use) => {
     await use(new LoginPage(page));
   },
